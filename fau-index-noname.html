@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAU 相關專利拆解圖鑑</title>
+<meta name="claude:search" content="66 篇光纖陣列單元（FAU）相關專利的互動拆解圖鑑，沿光路分成七章排序。每篇專利都有可組合與拆解的動畫結構圖，並說明該專利要解決的痛點與解法。淺色版面，風格類似路線圖加工程爆炸圖。">
+<meta name="description" content="66 篇光纖陣列單元（FAU）相關專利，沿光路排成七章，每篇都有可組合／拆解的結構動畫與痛點說明。">
+<meta property="og:title" content="FAU 相關專利拆解圖鑑｜66 篇專利、七章">
+<meta property="og:description" content="從光纖排進 V 槽到可拔可換的 CPO FAU，每篇專利都有組合／拆解動畫與痛點說明。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0e1916);--ink:light-dark(#14231f,#e6efe9);--mute:light-dark(#566660,#9fb2aa);--line:light-dark(#dfe6e1,#25362f);--panel:light-dark(#f1f5ef,#14231e);--card:light-dark(#ffffff,#111f1b);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--chip:light-dark(#e6f5c8,#1d3a31)}
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Inter",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight","Noto Sans TC",sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+button{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.fx{max-width:1240px;margin:0 auto;padding:26px 20px 4px}
+.fx .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.fx .lb{font:800 13px "Inter Tight","Noto Sans TC",sans-serif;letter-spacing:.08em;color:var(--mute)}
+.fs{position:relative;flex:1 1 320px;max-width:480px}
+.fs svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--mute);fill:none;stroke-width:2}
+.fs input{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px 10px 36px;outline:none}
+.fs input:focus{border-color:var(--green)}
+.fres{font-size:14px;color:var(--mute)}.fres b{color:var(--ink)}
+.fres button,.fpill button{font:inherit;font-size:13px;color:var(--green);background:none;border:0;text-decoration:underline;cursor:pointer;padding:4px 2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{font:700 14px "Inter Tight","Noto Sans TC",sans-serif;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.chips button small{font-weight:600;color:var(--mute);margin-left:5px}
+.chips button:hover{border-color:var(--green)}
+.chips button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.chips button[aria-pressed="true"] small{color:var(--lime)}
+.fempty{margin:40px 0;padding:28px;border:1.5px dashed var(--line);border-radius:12px;text-align:center;color:var(--mute)}
+.ch.off,.card.off{display:none}
+.nav a.off{opacity:.3;pointer-events:none}
+.fpill{display:none;margin-left:auto;align-items:center;gap:6px;font-size:13px;color:var(--ink);background:var(--chip);border-radius:999px;padding:3px 6px 3px 12px;white-space:nowrap;flex:none}
+.fpill.on{display:flex}
+@media(max-width:600px){.fx{padding:20px 16px 0}.fs{flex-basis:100%;max-width:none}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:light-dark(#f4f8f2,#13211d);color:var(--ink);padding:44px 0 36px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(30px,4.6vw,50px);font-weight:900;max-width:980px;color:var(--ink)}
+.hero .lead{font-size:17px;max-width:760px;color:var(--mute);margin:16px 0 0}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:28px 0 8px;border-top:1px solid var(--line)}
+.figs div{padding:14px 18px 4px 0}
+.figs b{display:block;font:800 clamp(28px,3.6vw,42px)/1 "Inter Tight",sans-serif;color:light-dark(#00695a,#8fe0c9)}
+.figs span{font-size:14.5px;color:var(--mute)}
+.map{position:relative;margin-top:30px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.map::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:8px;border-radius:8px;background:light-dark(#00695a,#2f8d7a)}
+.st{position:relative;text-decoration:none;color:var(--ink);display:block}
+.st>span>span{display:block}
+.st .dot{width:62px;height:62px;border-radius:50%;background:var(--card);border:8px solid light-dark(#00695a,#2f8d7a);display:grid;place-items:center;font:800 22px "Inter Tight",sans-serif;color:light-dark(#00695a,#8fe0c9);margin-bottom:12px;transition:transform .2s}
+.st:hover .dot,.st:focus-visible .dot{transform:scale(1.08);border-color:var(--coral)}
+.st h3{font-size:17px;margin-bottom:4px}
+.st .cnt{font:700 13.5px "Inter Tight",sans-serif;color:light-dark(#00695a,#8fe0c9)}
+.st .bar{height:6px;background:light-dark(#dfe9e3,#22352f);border-radius:6px;margin:4px 0 8px;overflow:hidden}
+.st .bar i{display:block;height:100%;background:var(--coral);border-radius:6px}
+.st .chips,.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips span{font-size:12.5px;padding:1px 8px;border-radius:20px;background:light-dark(#e2efe7,#1d3a31);color:light-dark(#0b4f43,#cfe9df)}
+.disc{margin:22px 0 0;font-size:14px;font-weight:700;color:var(--ink)}
+.howto{margin-top:12px;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 22px}
+.howto i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--coral);vertical-align:-1px;margin-right:6px}
+.howto em{font-style:normal;display:inline-block;width:22px;border-top:2px dashed var(--coral);vertical-align:4px;margin-right:6px}
+@media(max-width:860px){.map{grid-template-columns:minmax(0,1fr)}.map::before{left:27px;right:auto;top:8px;bottom:8px;width:8px;height:auto}.st{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px}.st .dot{margin:0}.figs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <h1>66 篇 FAU 專利，沿著光路排成七章：最密集的是「可拔可換」</h1>
+  <p class="lead">從光纖怎麼排進 V 槽，到端面光學、對上晶片、玻璃波導中介、做成可插拔、組裝檢測設備，最後接出機殼。每篇都有可組合／拆解的結構動畫，並寫出它要解決的痛點。</p>
+  <div class="figs">
+   <div><b>17 篇</b><span>可拆式 FAU（第五章），最早可追溯到 2013 年 Luxtera，其中 11 篇在 2024–2025 年提出申請</span></div>
+   <div><b>12 篇</b><span>來自上詮，從 FAU 結構、對晶片、可插拔封裝到晶圓探頭都有；康寧 10 篇自成「玻璃波導中介」路線；天孚集團、SENKO 各 6 篇，台積電 5 篇，合聖 4 篇</span></div>
+   <div><b>6 篇</b><span>組裝與檢測設備（萬潤 2 篇、台積電、奇景、上詮、ADST）：可拆式普及後，瓶頸往設備移</span></div>
+  </div>
+  <nav class="map" id="map" aria-label="七章路線"></nav>
+  <p class="disc">本頁為專利技術整理，非投資建議。</p>
+  <div class="howto"><span><i></i>珊瑚色零件＝該專利的關鍵創新</span><span><em></em>虛線＝組合狀態下的光路</span><span>拆解後才顯示零件標籤；直接點結構圖也能切換組合／拆解</span><span style="color:var(--coral);font-weight:700">「新增」印章＝最新一次加入的專利（12/23）</span></div>
+ </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:4px;padding:8px 0;white-space:nowrap}
+.nav a{flex:none;padding:8px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.nav a:hover,.nav a:focus-visible{background:var(--chip)}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<div class="nav"><div class="wrap scroll" id="nav"></div></div>
+
+<style>
+.ch{padding:46px 0 10px}
+.ch h2{font-size:clamp(26px,3.4vw,38px);font-weight:900;max-width:960px}
+.ch .k{font:800 15px "Inter Tight",sans-serif;color:var(--coral);margin-bottom:8px}
+.ch .intro{max-width:820px;color:var(--mute);margin:12px 0 0}
+.card{position:relative;border-top:3px solid var(--green);margin:30px 0 8px;padding-top:18px}
+.stamp{position:absolute;top:14px;right:4px;transform:rotate(8deg);border:2.5px solid var(--coral);color:var(--coral);border-radius:8px;padding:2px 10px 3px;font:900 17px/1.2 "Noto Sans TC",sans-serif;letter-spacing:.08em;text-align:center;background:var(--bg)}
+.stamp small{display:block;font:700 11px/1.2 "Inter Tight",sans-serif;letter-spacing:0}
+.card.isnew .hd{padding-right:96px}
+.chips span.nw{background:light-dark(#ffe1db,#4a2620);color:light-dark(#b8402c,#ffb4a6)}
+.chips span.nw2{background:var(--coral);color:#fff}
+.stamp.s2{background:var(--coral);color:#fff;transform:rotate(-6deg)}
+.stamp.s3{font-size:14px;transform:rotate(-4deg)}
+.card.isnew .hd,.card:has(.s3) .hd{padding-right:110px}
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.hd .no{font:800 15px "Inter Tight",sans-serif;color:var(--coral)}
+.hd .co{font:800 15px "Inter Tight","Noto Sans TC",sans-serif;background:var(--chip);padding:2px 10px;border-radius:6px}
+.hd h3{font-size:clamp(20px,2.4vw,26px);font-weight:900;flex-basis:100%}
+.meta{font-size:13.5px;color:var(--mute);margin-top:6px}
+.meta b{font-weight:500;color:var(--ink)}
+.body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:26px;margin-top:16px}
+@media(max-width:980px){.body{grid-template-columns:minmax(0,1fr)}}
+.viz{background:var(--panel);border-radius:14px;padding:8px 8px 12px}
+.viz svg{display:block;width:100%;height:auto;overflow:visible;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:4px 6px 0}
+.ctl button{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--green);background:transparent;color:var(--ink);cursor:pointer;font-weight:700}
+.ctl button[aria-pressed=true]{background:var(--green);color:#fff}
+.ctl button:focus-visible,.ctl input:focus-visible,.st:focus-visible,.nav a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.ctl input{flex:1 1 140px;accent-color:var(--coral);height:44px}
+.txt h4{font-size:14px;margin:0 0 4px;color:var(--coral);font-family:"Inter Tight","Noto Sans TC",sans-serif;font-weight:800}
+.txt .pain{font-size:17px;font-weight:500;margin:0 0 16px}
+.txt p{margin:0 0 16px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:0 7px;border-radius:5px;border:1px solid var(--coral);color:var(--coral);margin-left:6px;vertical-align:2px}
+.note{border-left:4px solid var(--green);background:var(--panel);padding:10px 14px;border-radius:0 10px 10px 0;font-size:15px}
+@media(max-width:600px){
+.hero{padding:28px 0 24px}.figs{margin-top:20px}.figs div{padding:10px 0 2px}.figs b{font-size:30px}
+.map{gap:4px;margin-top:20px}.map::before{left:19px}.st{grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.st .dot{width:44px;height:44px;border-width:6px;font-size:17px}.st h3{font-size:15px;margin:0}.st .bar{margin:3px 0 0}
+.ch{padding-top:34px}.card{margin-top:24px}.hd h3{font-size:19px}.card.isnew .hd,.card:has(.s3) .hd{padding-right:78px}
+.stamp{font-size:14px;padding:1px 8px 2px;top:12px}.stamp small{font-size:10px}
+.viz{padding:2px 2px 10px;border-radius:12px;margin:0 -8px}.ctl{gap:6px}.ctl button{flex:1 1 0;padding:0 8px}.ctl input{flex-basis:100%}
+.txt .pain{font-size:16px}}
+.totop{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;min-width:52px;height:44px;padding:0 14px;border-radius:22px;border:0;background:var(--green);color:#fff;font:700 14px "Noto Sans TC",sans-serif;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.on{opacity:.92;pointer-events:auto}
+.totop:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.lbl{font-family:"Noto Sans TC",sans-serif;font-weight:500;fill:var(--ink);paint-order:stroke;stroke:var(--panel);stroke-linejoin:round}
+.ll{stroke:var(--ink);stroke-width:.8;opacity:.55}
+.beam{fill:none;stroke:#ff6f59;stroke-width:2.4;stroke-dasharray:6 5;animation:flow .9s linear infinite;stroke-linecap:round}
+.wb{fill:none;stroke:#ff6f59;stroke-opacity:.3;stroke-linecap:round}
+@keyframes flow{to{stroke-dashoffset:-22}}
+</style>
+<section class="fx" id="filter" aria-label="依公司篩選專利">
+ <div class="row"><span class="lb">找公司</span><label class="fs"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="搜尋公司、名稱或號碼，例：上詮、Corning" autocomplete="off" aria-label="搜尋公司、專利名稱或號碼"></label><span class="fres" id="fres" aria-live="polite"></span></div>
+ <div class="chips" id="chips" role="group" aria-label="選公司，只看他們的專利（可複選）"></div>
+</section>
+<main class="wrap" id="main"></main>
+<button class="totop" id="totop" type="button" aria-label="回到目錄">目錄</button>
+
+<style>
+.foot{background:var(--panel);color:var(--ink);margin-top:50px;padding:34px 0 40px;font-size:14.5px;border-top:1px solid var(--line)}
+.foot h2{font-size:22px;margin-bottom:10px}
+.foot ul{margin:0;padding-left:20px;max-width:900px;color:var(--mute)}
+.foot li{margin-bottom:6px}
+.credit{margin:22px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:15px;font-weight:700}
+.credit a{color:light-dark(#00695a,#8fe0c9)}
+</style>
+<footer class="foot">
+ <div class="wrap">
+  <h2>資料說明</h2>
+  <ul>
+   <li>資料來源：經濟部智慧財產局「全球專利檢索系統」（<a href="https://tiponet.tipo.gov.tw/gpss2/gpsskmc/gpssbkm?@@1733571510" style="color:inherit">tiponet.tipo.gov.tw/gpss2</a>），共 72 份公開本／公告本，對應 66 篇專利（元澄、Teramount 部分專利另有同族）。</li>
+   <li>閱讀範圍：7 篇中國專利有文字層，已讀全文；台灣專利為影像檔，以 OCR 讀前 6–12 頁（摘要、先前技術、發明內容、部分實施方式）；3 份美國公開本以英文 OCR 讀全文；台積電 TW202627551、TW202548213 與萬潤兩篇只有首頁摘要。申請專利範圍與圖式沒有逐頁讀。；12/15 新增的 10 份（Teramount 等）以英文 OCR 讀全文，中國同族有文字層；12/17 新增的 14 份中，9 份上詮與 2 份 SENKO 台灣案以 OCR 讀前 8 頁，2 份 SENKO 美國案以英文 OCR 讀全文，SENKO WO2022/174014 為 A3 版，只有首頁摘要與國際檢索報告；12/17 16 點新增的 4 份合聖台灣案以 OCR 讀前 14 頁（全文 49–62 頁）；12/17 16:49 那批 5 份中，有 4 份和先前已收的上詮檔案完全相同，只新增上詮 M645621（OCR 讀全文）；12/23 新增 7 份，Broadcom、Luxtera、台積電 2 份、Twinstar 以英文 OCR 讀全文，Mellanox 中國公開本與 Celestial AI 國際公開本有文字層（Celestial 全文 79 頁，讀摘要、背景與 FAU 組件相關段落）。</li>
+   <li>痛點有原文依據的直接改寫；標「推論」的是原文沒寫明痛點（Molex TW202622570、台積電三篇、萬潤保持機構），標「部分推論」的是從效果或方程式推回（康寧溫度補償、萬潤元件耦合設備、康寧 PM 混排的用途、SENKO 外部雷射光源連接器、合聖 TO-CAN 收發模組）。</li>
+   <li>結構圖是依文字描述重畫的示意圖，比例與外形不是原專利圖式，重點在零件關係與組裝順序。</li>
+   <li>Molex TW202623113、TW202623123 是可插拔模組籠座的屏蔽件，上詮 TW201251225 是線纜連接器防塵蓋，IPC 皆為 H01R（電連接器）；上詮 TW202627573 是 WDM 被動元件；合聖 TW202605432 是單纖 TO-CAN 收發模組；這幾篇與 FAU 只有間接關係。</li>
+   <li>本頁為專利技術整理，非投資建議。</li>
+  </ul>
+ </div>
+</footer>
+
+<script>
+{
+const C30=Math.cos(Math.PI/6),W=760,H=480;
+const cG='#d8d2c4',cGl='#9fd6ea',cSi='#4a5866',cLid='#b7c4cf',cF='#f2a93b',cLn='#5cc8b0',cM='#8a8f98',cPcb='#2f7a54',cK='#ff6f59',cP='#c9c2b2',cD='#3a4652';
+const G=(n,x0,p)=>Array.from({length:n},(_,i)=>x0+i*p);
+const A=(v,i)=>Array.isArray(v)?v[i]:v;
+function sh(hex,f){const n=parseInt(hex.slice(1),16),c=[n>>16,n>>8&255,n&255].map(v=>Math.round(f>0?v+(255-v)*f:v*(1+f)));return `rgb(${c})`}
+const proj=(p,k,ox,oy)=>[ox+(p[0]-p[2])*C30*k,oy+((p[0]+p[2])*.5-p[1])*k];
+function T(p,pt,t){let [x,y,z]=p;
+ for(const [R,s] of [[pt.r0,1],[pt.rot,t]]) if(R){const a=R.a*s,dy=y-R.c[0],dz=z-R.c[1];y=R.c[0]+dy*Math.cos(a)-dz*Math.sin(a);z=R.c[1]+dy*Math.sin(a)+dz*Math.cos(a)}
+ const e=pt.ex||[0,0,0];return [x+e[0]*t,y+e[1]*t,z+e[2]*t]}
+
+function mk(tf,k,out){
+ const S=a=>a.map(p=>tf(p).map(v=>v.toFixed(1)).join(',')).join(' ');
+ const d={
+  poly(a,f,st,op=1,sw=.6){out.push(`<polygon points="${S(a)}" fill="${f}" stroke="${st||'none'}" stroke-width="${sw}" stroke-linejoin="round"${op<1?` fill-opacity="${op}" stroke-opacity="${Math.min(1,op+.2)}"`:''}/>`)},
+  box(x,y,z,w,h,D,c,op=1){const X=x+w,Y=y+h,Z=z+D,s=sh(c,-.45);
+   d.poly([[x,Y,z],[X,Y,z],[X,Y,Z],[x,Y,Z]],sh(c,.2),s,op);
+   d.poly([[x,y,Z],[X,y,Z],[X,Y,Z],[x,Y,Z]],c,s,op);
+   d.poly([[X,y,z],[X,y,Z],[X,Y,Z],[X,Y,z]],sh(c,-.2),s,op)},
+  vbox(x,y,z,w,h,D,c,xs,g,gd,o={}){const X=x+w,Y=y+h,Z=z+D,s=sh(c,-.45),op=o.op??1,gb=o.gb??0,gc=o.gc||c;
+   if(!o.flip){
+    d.poly([[x,Y,z],[X,Y,z],[X,Y,Z],[x,Y,Z]],sh(c,.2),s,op);
+    xs.forEach((cx,i)=>{const Gg=A(g,i),Hh=A(gd,i),B=A(gb,i);
+     d.poly([[cx-Gg,Y,z],[cx-Gg,Y,Z],[cx-B,Y-Hh,Z],[cx-B,Y-Hh,z]],sh(gc,-.32),s,op,.3);
+     if(B>0)d.poly([[cx-B,Y-Hh,z],[cx-B,Y-Hh,Z],[cx+B,Y-Hh,Z],[cx+B,Y-Hh,z]],sh(gc,-.12),s,op,.3);
+     d.poly([[cx+B,Y-Hh,z],[cx+B,Y-Hh,Z],[cx+Gg,Y,Z],[cx+Gg,Y,z]],sh(gc,.08),s,op,.3)});
+    const f=[[x,y,Z],[X,y,Z],[X,Y,Z]];
+    for(let i=xs.length-1;i>=0;i--){const cx=xs[i],Gg=A(g,i),Hh=A(gd,i),B=A(gb,i);f.push([cx+Gg,Y,Z],[cx+B,Y-Hh,Z]);if(B>0)f.push([cx-B,Y-Hh,Z]);f.push([cx-Gg,Y,Z])}
+    f.push([x,Y,Z]);d.poly(f,c,s,op);
+   }else{
+    d.poly([[x,Y,z],[X,Y,z],[X,Y,Z],[x,Y,Z]],sh(c,.2),s,op);
+    const f=[[x,y,Z]];
+    xs.forEach((cx,i)=>{const Gg=A(g,i),Hh=A(gd,i),B=A(gb,i);f.push([cx-Gg,y,Z],[cx-B,y+Hh,Z]);if(B>0)f.push([cx+B,y+Hh,Z]);f.push([cx+Gg,y,Z])});
+    f.push([X,y,Z],[X,Y,Z],[x,Y,Z]);d.poly(f,c,s,op)}
+   d.poly([[X,y,z],[X,y,Z],[X,Y,Z],[X,Y,z]],sh(c,-.2),s,op)},
+  hexa(x0,x1,y0,y1,zb,f,c,o={}){const v=[[x0,y0,zb],[x1,y0,zb],[x1,y0,f(x1,y0)],[x0,y0,f(x0,y0)],[x0,y1,zb],[x1,y1,zb],[x1,y1,f(x1,y1)],[x0,y1,f(x0,y1)]],s=sh(c,-.45),F=i=>i.map(j=>v[j]);
+   d.poly(F([4,5,6,7]),sh(c,.2),s);d.poly(F([1,2,6,5]),sh(c,-.2),s);d.poly(F([3,2,6,7]),o.front||c,s)},
+  prz(tri,z0,z1,c,op=1){const s=sh(c,-.45);tri.forEach((a,i)=>{const b=tri[(i+1)%3];d.poly([[a[0],a[1],z0],[b[0],b[1],z0],[b[0],b[1],z1],[a[0],a[1],z1]],sh(c,i?-.15:.15),s,op)});d.poly(tri.map(a=>[a[0],a[1],z1]),c,s,op)},
+  tube(pts,r,c,o={}){out.push(`<polyline points="${S(pts)}" fill="none" stroke="${c}" stroke-width="${(2*r*k).toFixed(1)}" stroke-linecap="${o.cap||'round'}" stroke-linejoin="round"${o.op?` stroke-opacity="${o.op}"`:''}/>`);
+   if(o.hl!==false&&r*k>2.2)out.push(`<polyline points="${S(pts)}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="${(r*k*.5).toFixed(1)}" stroke-linecap="${o.cap||'round'}" transform="translate(${(-r*k*.35).toFixed(1)},${(-r*k*.35).toFixed(1)})"/>`)},
+  circ(p,r,f,st,sw=.6){const q=tf(p);out.push(`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${Math.max(.5,r*k).toFixed(1)}" fill="${f}" stroke="${st||'none'}" stroke-width="${sw}"/>`)},
+  ell(p,rx,ry,f,st){const q=tf(p);out.push(`<ellipse cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" rx="${(rx*k).toFixed(1)}" ry="${(ry*k).toFixed(1)}" fill="${f}" stroke="${st||'none'}" stroke-width=".6"/>`)},
+  fib(xs,y,z0,z1,r,c,o={}){xs.forEach(x=>{d.tube([[x,y,z0],[x,y,z1]],r,c,{cap:'butt'});d.circ([x,y,z1],r*(o.end||1),sh(c,.45),sh(c,-.4));d.circ([x,y,z1],r*.32,'#fff6d6')})},
+  lens(xs,y,z,r,c=cLn){xs.forEach(x=>{d.circ([x,y,z],r,c,sh(c,-.4));d.circ([x-r*.3,y+r*.3,z],r*.32,'#ffffff')})},
+  line(a,b,c,w=1.2,dash){out.push(`<line x1="${tf(a)[0].toFixed(1)}" y1="${tf(a)[1].toFixed(1)}" x2="${tf(b)[0].toFixed(1)}" y2="${tf(b)[1].toFixed(1)}" stroke="${c}" stroke-width="${w}"${dash?` stroke-dasharray="${dash}"`:''} stroke-linecap="round"/>`)},
+  pyr(x,y,z,s,h,c){const st=sh(c,-.45),ap=[x,y+h,z];d.poly([[x-s,y,z+s],[x+s,y,z+s],ap],c,st);d.poly([[x+s,y,z-s],[x+s,y,z+s],ap],sh(c,-.22),st)},
+  wire(a,b,h,c){const p=[];for(let i=0;i<=12;i++){const u=i/12;p.push([a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u+4*h*u*(1-u),a[2]+(b[2]-a[2])*u])}d.tube(p,.35,c,{hl:false})},
+  arrow(a,b,c){d.line(a,b,c,2);const p=tf(a),q=tf(b),an=Math.atan2(q[1]-p[1],q[0]-p[0]),L=8;out.push(`<polygon points="${q[0]},${q[1]} ${q[0]-L*Math.cos(an-.45)},${q[1]-L*Math.sin(an-.45)} ${q[0]-L*Math.cos(an+.45)},${q[1]-L*Math.sin(an+.45)}" fill="${c}"/>`)}
+ };return d}
+
+const q=(lab,at,ex,g,x={})=>Object.assign({lab,at,ex,g},x);
+const N=()=>{};
+
+const DG={
+intel(){const xs=G(6,15,4);return{parts:[
+ q('基板（與台面為單片結構）',[50,2,62],[0,0,0],d=>d.box(0,0,0,50,5,80,cG)),
+ q('第二台面＋狹槽：限制光纖、不讓它在 FAU 內彎折',[5,12,10],[0,0,0],d=>d.box(5,5,0,10,7,36,cK)),
+ q('第一台面＋V 形槽',[45,10,72],[0,0,0],d=>d.vbox(5,5,44,40,5,36,cP,xs,1.8,1.8)),
+ q('光纖：被覆段→裸纖',[25,12,-24],[0,22,0],d=>{d.box(15,5,-30,20,7,66,cF);d.fib(xs,10.3,36,81,1.4,'#f7c66f')}),
+ q('',[0,0,0],[0,0,0],d=>d.box(35,5,0,10,7,36,cK)),
+ q('軟環氧樹脂錐體：延伸出基板、吸收應力',[37,12,-10],[0,0,0],d=>d.box(12,4,-16,26,10,18,'#e3b341',.42)),
+ q('蓋子',[45,13.5,62],[0,40,0],d=>d.box(5,11.7,46,40,3,32,cLid,.88)),
+]}},
+tfcz(){const xs=G(10,8.5,6),inn=xs.slice(1,-1);return{parts:[
+ q('基座',[70,3,48],[0,0,0],d=>d.box(0,0,0,70,6,96,cG)),
+ q('光纖定位模組：平行 V 形槽',[65,9,20],[0,0,0],d=>d.vbox(5,6,0,60,6,58,cP,xs,2.6,2.6)),
+ q('避空區：放切割變形的端頭',[35,6,60],[0,0,0],d=>d.poly([[5,6.05,58],[65,6.05,58],[65,6.05,62],[5,6.05,62]],'#7a6f5f')),
+ q('精密限位台階：Z 向定位',[9,15,64],[0,0,0],d=>{d.box(5,6,62,8,9,4,cK);d.box(57,6,62,8,9,4,cK)}),
+ q('邊緣定位光纖（不通光）',[8.5,12.4,0],[0,22,0],d=>d.fib([8.5,62.5],12.4,-12,62,1.6,'#9aa3ab',{end:1.45})),
+ q('通光光纖',[56.5,12.4,0],[0,22,0],d=>d.fib(inn,12.4,-12,62,1.6,cF)),
+ q('透鏡陣列定位模組（底部 U 形槽）',[56,18,77],[0,10,26],d=>{d.box(14,6,68,42,16,9,cLn);d.lens(inn,12.4,77,1.7,'#bff0e4');d.poly([[30,6,77.05],[40,6,77.05],[40,9,77.05],[30,9,77.05]],'#1f2a33')}),
+ q('定位銷',[52,26,72],[0,40,26],d=>{d.tube([[18,4,72],[18,26,72]],1.3,cM);d.tube([[52,4,72],[52,26,72]],1.3,cM)}),
+],beams:[20.5,32.5,44.5].map(x=>[[x,12.4,62],[x,12.4,104]])}},
+corpm(){const xs=[7,14,21,29.5,38,45];return{parts:[
+ q('基板：兩種深度的 V 形槽',[52,5,30],[0,0,0],d=>d.vbox(0,0,0,52,9,60,cG,xs,[2.2,2.2,2.2,3.4,2.2,2.2],[2.2,2.2,2.2,4.6,2.2,2.2],{gc:cK})),
+ q('單模光纖 SMF（圓形截面）',[7,9.1,-15],[0,18,0],d=>d.fib([7,14,21,38,45],9.1,-15,60,1.6,cF)),
+ q('保偏光纖 PM：截面不圓→放進較深的槽',[29.5,9.1,-15],[0,34,0],d=>{d.tube([[29.5,9.1,-15],[29.5,9.1,60]],2.1,'#8b6cd1',{cap:'butt'});d.ell([29.5,9.1,60],3.1,1.9,'#c2b0f0',sh('#8b6cd1',-.4));d.circ([27.6,9.1,60],.5,'#3b2a6b');d.circ([31.4,9.1,60],.5,'#3b2a6b');d.circ([29.5,9.1,60],.5,'#fff6d6')}),
+ q('',[0,0,0],[0,0,0],d=>d.line([1,9.1,60.3],[51,9.1,60.3],cK,1.6,'4 3'),{vis:'a'}),
+]}},
+corct(){const xs=[12,20,50,58],wx=[27,31,35,39,43];return{parts:[
+ q('波導基板：整合波導延伸到邊緣＋基準標記',[70,3,30],[0,0,0],d=>{d.box(0,0,0,70,5,50,'#d7eef6');wx.forEach(x=>d.line([x,5.05,0],[x,5.05,50],'#3a9fd0',1.4));[[8,10],[62,10]].forEach(p=>{d.line([p[0]-3,5.05,p[1]],[p[0]+3,5.05,p[1]],cK,2);d.line([p[0],5.05,p[1]-3],[p[0],5.05,p[1]+3],cK,2)})},{ord:0}),
+ q('FAU 適配器：玻璃基板，貼在波導基板邊緣',[64,7,46],[0,0,0],d=>d.vbox(6,5,30,58,6,20,cGl,xs,.8,.8,{op:.85}),{ord:1}),
+ q('不透明層：V 槽切穿處成透明條紋，供視覺對位',[64,12,36],[0,12,0],d=>d.vbox(6,11,30,58,1.4,20,'#26313a',xs,2.2,1.4,{gb:.8}),{ord:2}),
+ q('對準銷（兩側，伸出基板邊緣）＋間隔銷',[58,13,62],[0,22,0],d=>{[12,58].forEach(x=>d.tube([[x,12.6,32],[x,12.6,68]],1.6,cM));[20,50].forEach(x=>d.tube([[x,12.6,30],[x,12.6,50]],1.6,'#c3c8cf'))},{ord:3}),
+ q('',[0,0,0],[0,0,0],d=>{[[8,5,10],[62,5,10],[12,12.4,40],[58,12.4,40]].forEach(c=>d.line([35,40,40],c,cK,1.4,'4 3'))},{vis:'a',ord:4}),
+ q('取放機台相機',[42,50,40],[0,18,0],d=>{d.tube([[35,43,40],[35,40,40]],3,'#25313a',{cap:'butt'});d.box(28,43,33,14,10,14,cD)},{ord:5}),
+ q('FAU：銷孔套上對準銷，光纖端面貼齊波導',[64,15,62],[0,0,34],d=>{d.box(6,-1,50,58,16,24,cLid);wx.forEach(x=>d.tube([[x,6,74],[x,6,100]],1,cF,{cap:'butt'}))},{ord:6}),
+],beams:[[[35,5.2,30],[35,5.2,50],[35,6,74]]]}},
+polish(){const f=(x,y)=>62+.12*x-.7*y,xs=G(6,10,6);return{parts:[
+ q('底板：第一傾斜面',[50,4,f(50,4)],[0,0,0],d=>d.hexa(0,50,0,8,0,f,cG,{front:cK})),
+ q('光纖',[10,9.6,0],[0,12,0],d=>xs.forEach(x=>d.fib([x],9.6,-15,f(x,9.6),1.6,cF))),
+ q('壓板：第二傾斜面（寬、高兩向皆有傾角）',[50,15,f(50,15)],[0,26,0],d=>d.hexa(0,50,11.2,19,0,f,cLid,{front:'#ff9b87'})),
+ q('研磨片：粗磨→半精磨→精磨',[56,20,72],[0,0,26],d=>d.box(-6,-8,70,62,34,3,cM,.85)),
+]}},
+focil(){const fx=G(6,20,5),gx=[5,...fx,59],g=[2.8,1.6,1.6,1.6,1.6,1.6,1.6,2.8];return{parts:[
+ q('載板：第二耦合槽，晶片固定其上',[64,3,20],[0,0,0],d=>d.vbox(0,0,0,64,5,62,cG,[5,59],2.8,2.8)),
+ q('晶片：訊號接收面',[46,8,54],[0,0,0],d=>{d.box(16,5,36,32,2.5,20,cSi);d.poly([[20,7.55,40],[44,7.55,40],[44,7.55,50],[20,7.55,50]],'#3fa66b')}),
+ q('定位柱：圓柱，躺在 V/U 型耦合槽內',[59,7,64],[0,14,0],d=>[5,59].forEach(x=>d.tube([[x,6.8,1],[x,6.8,61]],2,cK))),
+ q('長條鏡片：導柱插對位槽、嵌面貼安裝槽',[50,12,43],[0,22,0],d=>{d.box(14,7.8,38,36,6,5,cLn);d.lens(fx,9.6,43,1.4,'#bff0e4')}),
+ q('裸纖段',[45,9.6,10],[0,30,0],d=>d.fib(fx,9.6,-14,38,1.3,cF)),
+ q('蓋板：導槽＋階梯安裝槽＋第一耦合槽（朝下）',[64,16,22],[0,44,0],d=>d.vbox(0,9.6,0,64,6,46,cLid,gx,g,g,{flip:true,op:.9})),
+],beams:[25,35,45].map(x=>[[x,9.6,38],[x,9.6,40.5],[x,7.7,40.5]])}},
+nil(){const xs=G(6,7.5,7);return{parts:[
+ q('V 形槽板：凹槽＋兩端突出部',[56,8,20],[0,0,0],d=>{d.box(-6,0,0,6,12,50,cG);d.vbox(0,0,0,50,8,50,cG,xs,2.2,2.2);d.box(50,0,0,6,12,50,cG)}),
+ q('光纖',[7.5,8.4,-15],[0,16,0],d=>d.fib(xs,8.4,-15,50,1.6,cF)),
+ q('光學元件板：第一表面透鏡＋導銷',[-6,10,54],[0,0,24],d=>{[-3,53].forEach(x=>d.tube([[x,6,54],[x,6,49]],1.4,cM));d.lens(xs,8.4,54,2,'#5cc8b0');d.box(-6,0,54,62,12,4,cGl,.55)}),
+ q('第二表面：稜鏡',[56,11,58],[0,0,24],d=>xs.forEach(x=>d.poly([[x-2.2,5.4,58.05],[x+2.2,5.4,58.05],[x+2.2,11.4,58.05]],cK,sh(cK,-.4)))),
+ q('奈米壓印工作模具（製程用）',[52,30,60],[0,16,24],d=>{d.box(-6,24,52,62,8,8,'#5b6770');xs.forEach(x=>d.circ([x,24,60],1.2,'#2b3440'))},{vis:'e'}),
+],beams:[14.5,28.5,42.5].map(x=>[[x,8.4,50],[x,8.4,58],[x,8.4,80]])}},
+htest(){return{parts:[
+ q('光源＋鏡頭（準直光）',[9,16,20],[-16,-8,0],d=>{d.box(2,4,14,14,12,12,cD);d.tube([[16,10,20],[21,10,20]],3.2,cLn,{cap:'butt'})}),
+ q('可動稜鏡：改變光路，位置與角度自動控制',[46,-14,28],[0,-12,0],d=>d.prz([[46,-4],[58,-4],[58,-16]],12,28,cK,.85)),
+ q('接收器：看投影區域偏上或偏下',[96,-6,28],[12,-6,0],d=>d.box(84,-18,14,12,16,12,cD)),
+ q('光學基板（玻璃晶圓）',[100,2,30],[0,0,0],d=>d.box(30,0,0,70,4,40,cGl,.6)),
+ q('待測稜鏡：第一面入光、第二面反射、第三面出光',[58,12,28],[0,28,0],d=>d.prz([[44,4],[58,4],[44,18]],12,28,'#9fd6ea',.85)),
+],beams:[[[21,10,20],[52,10,20],[52,-10,20],[84,-10,20]]]}},
+focis(){const xs=G(6,17.5,5);return{parts:[
+ q('矽晶片：線路',[60,3,35],[0,0,0],d=>{d.box(0,0,0,60,6,70,cSi);xs.forEach(x=>d.line([x,6.05,46],[x,6.05,68],'#8fd3ff',1.4))}),
+ q('第二耦合部（晶片側）',[55,8,34],[0,0,0],d=>[[5,10],[55,10],[5,34],[55,34]].forEach(p=>d.pyr(p[0],6,p[1],2,3,cK))),
+ q('光纖：併纖段＋裸纖段',[30,9,-20],[0,16,0],d=>{d.box(15,6,-30,30,3.5,22,cF);d.fib(xs,7.6,-8,44,1.5,'#f7c66f')}),
+ q('蓋板：底面 U/V 導槽＋第一耦合部',[60,12,20],[0,34,0],d=>d.vbox(0,6,0,60,7,44,cLid,xs,2,2,{flip:true,op:.9})),
+],beams:[22.5,37.5].map(x=>[[x,7.6,44],[x,6.4,56],[x,6.4,68]])}},
+beepi(){const fx=[26,32,38,44],gz=34;return{parts:[
+ q('固定基板',[70,2,50],[0,0,0],d=>d.box(0,0,0,70,4,60,'#5b6770')),
+ q('',[0,0,0],[0,40,0],d=>d.box(2,4,24,5,28,10,cM)),
+ q('光子積體電路晶片：光波導＋光柵耦合器',[62,6,50],[0,0,0],d=>{d.box(8,4,8,54,5,44,cSi);fx.forEach(x=>{d.line([x,9.05,50],[x,9.05,gz+2],'#8fd3ff',1.3);for(let i=0;i<4;i++)d.line([x-1.6,9.05,gz-1+i*1.2],[x+1.6,9.05,gz-1+i*1.2],cK,1.1)})}),
+ q('介電結構：第一定位件（孔洞）',[62,11,20],[0,8,0],d=>{d.box(8,9,8,54,3,44,'#bfe3ee',.5);[14,56].forEach(x=>d.poly([[x-2,12.05,32],[x+2,12.05,32],[x+2,12.05,36],[x-2,12.05,36]],'#1f2a33',cK,1,1))}),
+ q('光纖座：底面定位柱，內有反射鏡與微透鏡',[60,20,40],[0,22,0],d=>{[14,56].forEach(x=>d.tube([[x,12,34],[x,9.6,34]],1.6,cK));fx.forEach(x=>d.tube([[x,18,-25],[x,18,24]],1.1,cF,{cap:'butt'}));d.box(10,12,24,50,10,16,cG)}),
+ q('固定支架＋固定件（螺絲或簧片）往下壓',[66,34,30],[0,40,0],d=>{d.box(63,4,24,5,28,10,cM);d.box(2,32,24,66,4,10,cM)}),
+ q('',[0,0,0],[0,30,0],d=>d.tube([[35,32,29],[35,22,29]],1.6,cK)),
+],beams:fx.map(x=>[[x,18,26],[x,18,gz],[x,9.3,gz]])}},
+pwi(){const fx=[42,44,46,48],fiber=x=>{const p=[[x,26,-25],[x,26,26]];for(let i=1;i<=6;i++){const a=i/6*Math.PI/2;p.push([x,18+8*Math.cos(a),26+8*Math.sin(a)])}p.push([x,15,34]);return p};return{parts:[
+ q('殼體',[80,1,30],[0,0,0],d=>d.box(0,0,0,80,3,64,'#6e7f8c')),
+ q('基板',[76,4,50],[0,0,0],d=>d.box(4,3,4,72,3,56,cPcb)),
+ q('電子元件',[16,10,34],[0,0,0],d=>d.box(16,6,26,16,4,16,cD)),
+ q('光通訊單元（雷射／PD）',[50,8,40],[0,0,0],d=>{d.box(40,6,28,10,3,12,cSi);d.circ([45,9.05,34],1,'#ff6f59')}),
+ q('金屬線（打線）',[36,16,33],[0,0,0],d=>[29,32,35,38].forEach(z=>d.wire([32,10,z],[40,9,z],6,'#c9a227'))),
+ q('彎折光纖陣列：與晶片、打線保持間隔',[50,26,26],[0,22,0],d=>{fx.forEach(x=>d.tube(fiber(x),.9,cF));d.box(40,17,24,10,10,8,cK)}),
+ q('殼體上蓋',[80,32,10],[0,30,0],d=>d.box(0,30,0,80,2.5,64,'#9fb0bd',.35)),
+],beams:[[[45,15,34],[45,9.3,34]]]}},
+huawei(){const fx=G(6,24,4.4);return{parts:[
+ q('封裝基板',[70,2,40],[0,0,0],d=>d.box(0,0,0,70,4,70,cPcb)),
+ q('光引擎（光電轉換）',[60,7,50],[0,0,0],d=>{d.box(10,4,10,50,6,50,cSi);d.poly([[30,10.05,30],[40,10.05,30],[40,10.05,40],[30,10.05,40]],'#8fd3ff')}),
+ q('',[0,0,0],[0,46,0],d=>d.box(14,10,17,3,18,36,'#7a828c')),
+ q('耦合座＋導向柱',[52,13,48],[0,0,0],d=>{d.box(18,10,20,34,6,30,cG);d.tube([[22,16,35],[22,24,35]],1.6,cK);d.tube([[48,16,35],[48,24,35]],1.6,cK)}),
+ q('FAU：導向孔，可直接拔插',[18,21,0],[0,24,0],d=>{fx.forEach(x=>d.tube([[x,21,20],[x,21,-28]],1.1,cF,{cap:'butt'}));d.box(18,17,20,34,8,30,cLid);[22,48].forEach(x=>d.circ([x,25.05,35],1.7,'#1f2a33'))}),
+ q('限位件＋彈性臂',[56,28,40],[0,46,0],d=>{d.box(53,10,17,3,18,36,'#7a828c');d.box(14,10,53,42,18,3,'#7a828c');d.tube([[35,28,55],[35,28.5,50],[35,25.6,46]],1.1,cK)}),
+],beams:[[[35,17,35],[35,10.3,35]]]}},
+tfcc(){const fx=[30,33,36,39];return{parts:[
+ q('基板',[70,2,40],[0,0,0],d=>d.box(0,0,0,70,4,70,cPcb)),
+ q('',[0,0,0],[0,18,0],d=>{d.box(13,4,13,8,12,44,cP);d.box(21,4,13,28,12,8,cP)}),
+ q('光晶片',[45,6,45],[0,0,0],d=>d.box(25,4,25,20,4,20,cSi)),
+ q('第二透鏡（貼在光晶片上）',[41,10,41],[0,9,0],d=>{d.box(29,8,29,12,2.5,12,cLn);[[32,32],[35,35],[38,38]].forEach(p=>d.circ([p[0],10.55,p[1]],1.2,'#bff0e4'))}),
+ q('第二安裝單元：固定在基板、圍住晶片',[57,12,40],[0,18,0],d=>{d.box(49,4,13,8,12,44,cP);d.box(21,4,49,28,12,8,cP)}),
+ q('第一安裝單元＋光纖＋第一透鏡（可拆）',[57,22,30],[0,34,0],d=>{d.tube([[16,16,16],[16,11,16]],1.4,cK);d.tube([[54,16,54],[54,11,54]],1.4,cK);d.box(13,16,13,44,7,44,'#ffb4a6');fx.forEach(x=>d.tube([[x,25,-25],[x,25,30]],1.1,cF,{cap:'butt'}));d.box(28,23,30,14,5,8,cLn)}),
+],beams:[[[35,25,32],[35,25,34],[35,10.7,34]]]}},
+gaoan(){const fx=G(6,18.5,4.6),gx=[12.5,...fx,47.5];return{parts:[
+ q('固定座（含光器件）',[66,20,-7],[0,0,0],d=>{d.box(-6,-4,-14,72,34,14,cSi);d.poly([[18,4,.05],[42,4,.05],[42,14,.05],[18,14,.05]],'#8fd3ff')},{ord:0}),
+ q('一級：錐頭銷軸 ↔ 半圓＋V 形銷孔',[54,8,13],[0,0,0],d=>[6,54].forEach(x=>{d.tube([[x,8,0],[x,8,11]],1.8,cK);d.tube([[x,8,11],[x,8,14]],.9,cK)}),{ord:1}),
+ q('二級：半圓槽＋V 形槽＋第二銷軸',[47.5,11,30],[0,22,52],d=>[12.5,47.5].forEach(x=>d.tube([[x,11,8],[x,11,46]],1.6,cK)),{ord:[2.5,7.5]}),
+ q('三級：基片 V 槽排光纖（FAU 組件）',[10,8,40],[0,32,70],d=>{d.vbox(10,6,4,40,5,52,cG,gx,[2,1.6,1.6,1.6,1.6,1.6,1.6,2],[2,1.6,1.6,1.6,1.6,1.6,1.6,2]);fx.forEach(x=>d.tube([[x,11.4,4],[x,11.4,100]],1.3,cF,{cap:'butt'}))},{ord:[3,8]}),
+ q('蓋板',[44,16,30],[0,48,70],d=>d.box(16,12.8,6,28,3.5,40,cLid),{ord:[4,9]}),
+ q('插拔座（半透明）：空腔、槽口、75–85° 斜面；FAU 整顆插在裡面',[60,20,40],[0,0,34],d=>{d.box(0,0,0,60,6,50,cP);d.box(0,6,0,10,14,50,cP,.5);d.box(50,6,0,10,14,50,cP,.5);d.box(0,20,0,60,6,50,cP,.38);d.poly([[22,26.05,10],[38,26.05,10],[38,26.05,40],[22,26.05,40]],'#3d3a33',null,.35)},{ord:5}),
+]}},
+senko(){const lx=G(6,15,6),ly=[13,21,29];return{parts:[
+ q('2D 光纖陣列',[15,29,-30],[0,0,-34],d=>ly.forEach(y=>lx.forEach(x=>d.tube([[x,y,-30],[x,y,0]],.9,cF,{cap:'butt'})))),
+ q('光纖區塊：2D 微透鏡陣列（光學區）',[49,33,40],[0,0,-34],d=>{d.box(5,5,0,50,32,40,cG);d.poly([[11,8,40.05],[49,8,40.05],[49,33,40.05],[11,33,40.05]],'#eaf6f2',cK,1,1);ly.forEach(y=>d.lens(lx,y,40,2.1))}),
+ q('被動對準、可拆卸耦合特徵（對稱配置）',[8,21,47],[0,0,-34],d=>[8,52].forEach(x=>d.tube([[x,21,40],[x,21,47]],1.8,cK))),
+ q('插座（外部組件端）',[60,38,56],[0,0,0],d=>{d.box(0,0,52,60,42,6,cSi,.9);[8,52].forEach(x=>d.circ([x,21,58],2,'#111'));d.poly([[12,9,58.05],[48,9,58.05],[48,33,58.05],[12,33,58.05]],'#8fd3ff',null,.35)}),
+],wide:[[21,21],[33,21],[45,13],[27,29]].map(p=>[[p[0],p[1],40],[p[0],p[1],52]]),wr:3.6}},
+pivot(){const fx=G(5,27,4),rot={c:[13,12],a:-.75};return{parts:[
+ q('封裝基板',[70,2,45],[0,0,0],d=>d.box(0,0,0,70,4,72,cPcb)),
+ q('晶片（PIC）',[54,6,55],[0,0,0],d=>d.box(16,4,26,38,3,32,cSi)),
+ q('基座組件（樞轉孔）',[8,18,8],[0,0,0],d=>{d.box(6,4,6,7,14,12,cM);d.circ([13,13,12],1.6,'#222')}),
+ q('樞轉插座',[56,12,40],[0,0,0],d=>{d.box(14,9,8,42,4,52,cP);d.poly([[22,13.05,18],[48,13.05,18],[48,13.05,56],[22,13.05,56]],'#3d3a33')},{rot}),
+ q('FAU 組件',[48,19,40],[0,16,-4],d=>{d.box(22,13,20,26,6,34,cLid);fx.forEach(x=>d.tube([[x,16,54],[x,16,88]],1.1,cF,{cap:'butt'}))},{rot}),
+ q('',[0,0,0],[0,0,0],d=>{d.box(57,4,6,7,14,12,cM);d.circ([64,13,12],1.6,'#222')}),
+ q('樞轉元件（插銷）',[66,13,12],[0,0,0],d=>d.tube([[2,13,12],[68,13,12]],1.1,cK)),
+]}},
+adst(){const fx=G(5,32,4);return{parts:[
+ q('治具',[80,4,40],[0,0,0],d=>d.box(0,0,0,80,8,70,'#5b6770')),
+ q('光子積體電路（PIC）',[66,10,50],[0,0,0],d=>d.box(14,8,14,52,4,46,cSi)),
+ q('環氧樹脂',[53,12,52],[0,0,0],d=>[[27,32],[53,32],[27,52],[53,52]].forEach(p=>d.ell([p[0],12.05,p[1]],2.6,1.4,'#e3b341','#9a7a1e'))),
+ q('收容器（receptacle）',[55,15,40],[0,10,0],d=>{d.box(25,12,30,30,6,24,cP);[[27,32],[51,32],[27,50],[51,50]].forEach(p=>d.box(p[0],18,p[1],2.5,1.4,2.5,'#9b917c'))}),
+ q('',[0,0,0],[0,36,0],d=>d.box(21,19,34,5,15,16,cD)),
+ q('光纖陣列',[30,22.5,-8],[0,22,0],d=>{fx.forEach(x=>d.tube([[x,22.5,32],[x,22.5,-12]],1,cF,{cap:'butt'}));d.box(27,19.5,32,26,6,20,cLid)}),
+ q('夾爪：三軸移動',[59,36,42],[0,36,0],d=>{d.box(54,19,34,5,15,16,cD);d.box(21,34,34,38,4,16,cD);d.arrow([62,40,42],[72,40,42],cD);d.arrow([62,40,42],[62,48,42],cD);d.arrow([62,40,42],[62,40,52],cD)}),
+ q('收容器固定單元：往上拉住收容器直到膠固化',[50,40,58],[0,44,8],d=>{d.box(30,12,55,4,28,3,cK);d.box(46,12,55,4,28,3,cK);d.box(30,40,55,20,3,3,cK);d.arrow([40,44,56],[40,53,56],cK)}),
+]}},
+tfcmt(){const xs=G(8,10.5,5);return{parts:[
+ q('光纖套管',[28,17,-58],[0,0,-48],d=>d.tube([[28,11,-24],[28,11,-60]],6,'#2b2d31',{cap:'butt'})),
+ q('第一連接單元（套管通孔）',[56,18,-12],[0,0,-30],d=>d.box(0,0,-24,56,22,24,'#9aa6b2')),
+ q('第二連接單元：側部圍成安裝腔＋導引孔',[3,18,40],[0,0,0],d=>{d.box(0,0,0,56,6,50,'#cfd5dc');d.box(0,6,0,6,14,50,'#cfd5dc');d.circ([3,13,50.05],1.8,'#222')}),
+ q('第二凹槽：容納被覆層',[50,10,8],[0,0,0],d=>d.vbox(6,6,0,44,5,22,'#cfd5dc',xs,2.3,2.4,{gb:1.6})),
+ q('第一凹槽：取代圓孔、定位裸纖',[50,10,40],[0,0,0],d=>d.vbox(6,6,22,44,5,28,cK,xs,1.9,1.9)),
+ q('光纖：被覆段＋裸纖段',[10.5,12,-20],[0,16,0],d=>{xs.forEach(x=>d.tube([[x,11.8,0],[x,11.8,22]],2.1,'#e0962b',{cap:'butt'}));d.fib(xs,11.3,22,50,1.4,cF)}),
+ q('蓋板：放入安裝腔，點膠一次固化',[50,17,36],[0,32,0],d=>d.box(6,12.8,24,44,5,24,cLid,.9)),
+ q('',[0,0,0],[0,0,0],d=>{d.box(50,6,0,6,14,50,'#cfd5dc');d.circ([53,13,50.05],1.8,'#222')}),
+]}},
+nonc(){const xs=G(8,13.5,5),clip=(z)=>d=>{d.box(3,2,z,54,3,10,cK);d.box(3,5,z,3,20,10,cK);d.box(54,5,z,3,20,10,cK);d.box(3,25,z,54,3,10,cK)};return{parts:[
+ q('插芯 A',[5,22,-30],[0,0,-30],d=>{xs.forEach(x=>d.tube([[x,15,-75],[x,15,-40]],.9,cF,{cap:'butt'}));d.box(5,5,-40,50,20,40,'#cfd5dc')}),
+ q('透鏡元件：擴束並準直',[50,20,1.5],[0,12,-16],d=>{d.box(10,8,0,40,14,1.5,cLn);d.lens(xs,15,1.5,1.7,'#c8f3ea')}),
+ q('控距卡扣：超出端面，保持間隙',[57,27,0],[0,0,-30],clip(-6)),
+ q('定位插針',[53,15,20],[0,0,-30],d=>[7,53].forEach(x=>d.tube([[x,15,-34],[x,15,22]],1.2,cM))),
+ q('',[0,0,0],[0,0,30],clip(4)),
+ q('',[0,0,0],[0,12,16],d=>d.box(10,8,6.5,40,14,1.5,cLn,.85)),
+ q('插芯 B（對側）',[55,15,45],[0,0,30],d=>{d.box(5,5,8,50,20,40,'#cfd5dc');xs.forEach(x=>d.tube([[x,15,48],[x,15,80]],.9,cF,{cap:'butt'}))}),
+],wide:xs.filter((x,i)=>i%2).map(x=>[[x,15,1.5],[x,15,6.5]]),wr:2}},
+molexc(){return{parts:[
+ q('光纜',[26,21,-60],[0,0,-30],d=>d.tube([[26,15,-24],[26,15,-70]],6,'#2b2d31',{cap:'butt'})),
+ q('線纜端殼體',[46,24,-10],[0,0,-30],d=>d.box(6,0,-24,40,30,34,cP)),
+ q('',[0,0,0],[0,0,-30],d=>d.box(8,3,10,36,3,48,cP)),
+ q('夾頭',[15,21,12],[0,22,-40],d=>d.box(15,9,12,22,12,10,cM)),
+ q('光纖插芯：以對接角度倚靠彎曲面',[39,21,50],[0,30,-30],d=>{d.box(13,8.5,22,26,13,34,'#cfd5dc');G(6,16,4).forEach(x=>d.circ([x,15,56.05],.8,'#333'))},{r0:{c:[15,39],a:.07}}),
+ q('插芯保險桿＋彎曲表面',[41,7,50],[0,0,-30],d=>{d.tube([[11,22.8,50],[41,22.8,50]],1.1,cK);d.tube([[11,7.2,50],[41,7.2,50]],1.1,cK);d.tube([[11,22.8,30],[41,22.8,30]],1.1,cK)}),
+ q('接口端：上壁／下壁＋兩側溝槽狀凹部',[44,27,40],[0,0,-30],d=>{d.poly([[44,6,12],[44,6,56],[44,24,56],[44,24,12]],'#1f2a33',null,.45);d.box(8,24,10,36,3,48,cP)}),
+ q('互連適配器',[52,30,74],[0,0,0],d=>d.box(0,-2,62,52,34,26,cSi,.78)),
+]}},
+molexs(){const X=[14,26,38,50];return{parts:[
+ q('',[0,0,0],[0,0,0],d=>d.box(0,0,0,3,30,60,'#b9c0c8')),
+ q('第一彈片（殼內）',[14,28,56],[0,16,28],d=>X.forEach(x=>d.poly([[x,29.8,60],[x+7,29.8,60],[x+7,27.5,48],[x,27.5,48]],'#ffb4a6','#a6493b'))),
+ q('外殼本體：頂壁大窗口（讓散熱模組伸入）＋開孔',[70,32,24],[0,0,0],d=>{d.box(0,30,0,70,3,60,'#b9c0c8');d.poly([[8,33.05,6],[62,33.05,6],[62,33.05,44],[8,33.05,44]],'#1f2a33');X.forEach(x=>d.poly([[x+2,33.05,49],[x+5,33.05,49],[x+5,33.05,52],[x+2,33.05,52]],'#1f2a33'))}),
+ q('',[0,0,0],[0,0,0],d=>d.box(67,0,0,3,30,60,'#b9c0c8')),
+ q('屏蔽件：彎折部夾住插口，勾部穿出窗口後沒入開孔',[56,35,55],[0,16,28],d=>{X.forEach(x=>d.poly([[x,33.3,60],[x+7,33.3,60],[x+7,34.8,53],[x,34.8,53]],'#ff9b87','#a6493b'));d.tube([[11,31.5,61],[59,31.5,61]],1.8,'#ff9b87');X.forEach(x=>d.tube([[x+3.5,29.5,43],[x+3.5,33.6,43],[x+3.5,33.6,50.5],[x+3.5,32.2,51]],.7,cK,{hl:false}))}),
+]}},
+molexs2(){const X=[14,26,38,50],S=[24,46];return{parts:[
+ q('',[0,0,0],[0,0,0],d=>d.box(0,0,0,3,30,60,'#b9c0c8')),
+ q('第一彈片（殼內）：末端緣沒入內壁凹部',[14,28,56],[0,16,28],d=>{X.forEach(x=>d.poly([[x,29.8,60],[x+7,29.8,60],[x+7,27.5,46],[x,27.5,46]],'#ffb4a6','#a6493b'));d.poly([[12,27.5,46],[59,27.5,46],[59,27.5,42],[12,27.5,42]],'#ffb4a6','#a6493b')}),
+ q('外殼本體：沿插接方向的兩條細縫',[70,32,24],[0,0,0],d=>{d.box(0,30,0,70,3,60,'#b9c0c8');S.forEach(x=>d.poly([[x,33.05,34],[x+1.2,33.05,34],[x+1.2,33.05,46],[x,33.05,46]],'#1f2a33'))}),
+ q('',[0,0,0],[0,0,0],d=>d.box(67,0,0,3,30,60,'#b9c0c8')),
+ q('折片部：穿過細縫反折貼外壁，可沿細縫滑動',[47,35,38],[0,16,28],d=>S.forEach(x=>{d.tube([[x+.6,28,43],[x+.6,33.6,43],[x+.6,33.6,37]],.6,cK,{hl:false});d.poly([[x-2,33.4,43],[x+3.2,33.4,43],[x+3.2,33.4,37],[x-2,33.4,37]],cK,sh(cK,-.4))})),
+ q('第二彈片＋彎折部（夾住插口）',[56,35,56],[0,16,28],d=>{X.forEach(x=>d.poly([[x,33.3,60],[x+7,33.3,60],[x+7,34.8,50],[x,34.8,50]],'#ff9b87','#a6493b'));d.tube([[11,31.5,61],[59,31.5,61]],1.8,'#ff9b87')}),
+]}},
+fox(){return{parts:[
+ q('端子組件',[24,12,-30],[0,0,-34],d=>{d.box(10,6,-40,14,6,45,'#c9a227');d.box(36,6,-40,14,6,45,'#c9a227')}),
+ q('插頭絕緣本體：長面第一～三鍵槽',[8,22,10],[0,0,0],d=>{d.vbox(0,0,0,60,22,50,'#3a3f45',[8,27,50.5],[2,5,2.5],[3,1.5,3],{gb:[2,5,2.5],gc:cK});[[8,26],[34,52]].forEach(a=>{d.poly([[a[0],5,50.05],[a[1],5,50.05],[a[1],15,50.05],[a[0],15,50.05]],'#0d0f12');d.line([a[0]+3,10,50.1],[a[1]-3,10,50.1],'#c9a227',2)})}),
+ q('第二鍵槽：比第五鍵槽寬、但凹得淺',[27,21,30],[0,0,0],N),
+ q('插座連接器',[64,26,70],[0,0,30],d=>d.box(-4,-4,56,68,30,22,'#7a828c',.55)),
+]}},
+cbridge(){return{parts:[
+ q('封裝基板（凹部容納光子橋）',[90,3,40],[0,0,0],d=>{d.box(0,0,0,90,6,50,cPcb);d.poly([[28,6.05,12],[62,6.05,12],[62,6.05,38],[28,6.05,38]],'#173f2d');[[8,10],[16,10],[24,10],[8,36],[16,36],[24,36],[66,10],[74,10],[82,10],[66,36],[74,36],[82,36]].forEach(p=>d.circ([p[0],7,p[1]],1.3,'#c9a227','#7a6016'))}),
+ q('玻璃基光子橋：表面內的光波導',[62,7,30],[0,10,0],d=>{d.box(28,4,15,34,3,20,cGl,.85);[19,23,27,31].forEach(z=>d.line([28,7.05,z],[62,7.05,z],'#1f7fb5',1.6))}),
+ q('光子電路（PIC）1',[4,14,8],[0,26,0],d=>d.box(4,8,6,36,6,38,cSi)),
+ q('光子電路（PIC）2',[86,14,40],[0,26,0],d=>d.box(50,8,6,36,6,38,cSi)),
+ q('焊球／凸塊／銅柱（電連接）',[24,7,36],[0,0,0],N),
+],beams:[[[26,8.2,25],[30,7.2,25],[60,7.2,25],[64,8.2,25]]]}},
+cfanout(){const n=5,wg=i=>{const x0=36+i*2,x1=12+i*14,p=[[x0,5.05,0],[x0,5.05,10]];for(let k=1;k<=10;k++){const u=k/10,s=(1-Math.cos(Math.PI*u))/2;p.push([x0+(x1-x0)*s,5.05,10+30*u])}p.push([x1,5.05,50]);return p};return{parts:[
+ q('PIC：埠多、間距小，邊緣對接玻璃基板',[50,6,-8],[0,0,-18],d=>{d.box(26,0,-16,28,5.4,16,cSi);for(let i=0;i<n;i++)d.line([36+i*2,5.45,-12],[36+i*2,5.45,0],'#8fd3ff',1)}),
+ q('玻璃基板：離子交換波導',[80,3,40],[0,0,0],d=>{d.box(0,0,0,80,5,50,'#d7eef6');for(let i=0;i<n;i++){const p=wg(i);d.tube(p.slice(0,3),.45,'#1f7fb5',{hl:false});d.tube(p.slice(2,12),.85,cK,{hl:false});d.tube(p.slice(11),.45,'#1f7fb5',{hl:false})}}),
+ q('彎曲區段：較寬、曲率漸變（歐拉／貝茲曲線）',[20,5,30],[0,0,0],N),
+ q('光纖連接器：間距大',[70,13,57],[0,0,20],d=>{d.box(6,0,50,68,10,14,cLid);for(let i=0;i<n;i++)d.tube([[12+i*14,5,64],[12+i*14,5,92]],1,cF,{cap:'butt'})}),
+],beams:[[[40,5.6,-10],[40,5.2,10],[54,5.2,40],[54,5.2,64]]]}},
+cmode(){const xs=G(5,20,5);return{parts:[
+ q('玻璃基板＋整合波導（延伸到邊緣）',[60,5,20],[0,0,0],d=>{d.box(0,0,0,60,10,50,'#d7eef6');xs.forEach(x=>d.line([x,10.05,0],[x,10.05,50],'#1f7fb5',1.8))}),
+ q('模態修改元件：頂部包覆材料蓋住波導末端',[48,13,42],[0,14,0],d=>d.box(12,10,36,36,3,14,cK,.6)),
+ q('FAU：光纖端面貼齊基板邊緣',[50,12,62],[0,0,22],d=>{d.box(10,2,50,40,13,16,cLid);xs.forEach(x=>d.tube([[x,9.6,66],[x,9.6,94]],1,cF,{cap:'butt'}))}),
+],beams:[25,30,35].map(x=>[[x,9.8,30],[x,9.8,50],[x,9.6,66]])}},
+ctemp(){const xs=G(5,18,6);const wg=i=>q(i===2?'第二光學組件的波導：室溫間距刻意不同，工作溫度剛好對齊':'',[xs[i],6,30],[(i-2)*1.6,0,20],d=>d.line([xs[i],6.05,2],[xs[i],6.05,42],i===2?cK:'#1f7fb5',2));return{parts:[
+ q('第一光學組件（FAU／MT，熱膨脹係數 α1）',[5,12,-20],[0,0,0],d=>{xs.forEach(x=>d.tube([[x,6,-60],[x,6,-30]],1,cF,{cap:'butt'}));d.box(5,0,-30,50,12,30,cLid);xs.forEach(x=>d.circ([x,6,0.05],1.2,'#fff6d6',sh(cF,-.4)))}),
+ q('第二光學組件主體（波導基板，α2）',[60,3,30],[0,0,20],d=>d.box(0,0,2,60,6,40,'#d7eef6')),
+ ...[0,1,2,3,4].map(wg),
+]}},
+cpins(){const fx=G(5,22,4);return{parts:[
+ q('FAU 基座：接腳接納凹槽＋光纖',[0,4,10],[0,-2,-34],d=>{d.vbox(0,0,4,60,5,36,cG,[6,...fx,54],[2.4,1.3,1.3,1.3,1.3,1.3,2.4],[2.4,1.3,1.3,1.3,1.3,1.3,2.4]);fx.forEach(x=>d.tube([[x,5.2,-28],[x,5.2,40]],1,cF,{cap:'butt'}))},{ord:0}),
+ q('',[0,0,0],[0,0,0],d=>[6,54].forEach(x=>d.tube([[x,6.4,20],[x,6.4,40]],1.8,cM)),{ord:1}),
+ q('蓋：延伸蓋住接腳凹槽',[60,10,20],[0,14,-34],d=>d.box(0,7.4,4,60,4,36,cLid,.9),{ord:2}),
+ q('波導晶片：兩側 V 槽承接接腳',[60,3,60],[0,0,0],d=>{d.vbox(0,0,40,60,6,30,'#d7eef6',[6,54],2.2,2.2);fx.forEach(x=>d.line([x,6.05,40],[x,6.05,70],'#1f7fb5',1.6))},{ord:3}),
+ q('接腳：一半在晶片 V 槽、一半插進 FAU 基座',[54,7,58],[0,0,0],d=>[6,54].forEach(x=>d.tube([[x,6.4,40],[x,6.4,66]],1.8,cM)),{ord:4}),
+ q('鎖：跨在接合處，把接腳與 FAU 壓住',[64,14,40],[0,26,-10],d=>{d.box(-3,11.6,30,66,3,16,cK);d.box(-3,0,30,3,14.6,16,cK);d.box(60,0,30,3,14.6,16,cK)},{ord:5}),
+],beams:[26,34].map(x=>[[x,5.4,34],[x,5.8,58]])}},
+ceb(){const lx=G(6,15,6);return{parts:[
+ q('封裝基板',[65,-2,30],[0,0,0],d=>d.box(-5,-4,-40,70,4,80,cPcb)),
+ q('PIC（邊緣耦合）',[60,4,-30],[0,0,0],d=>d.box(0,0,-40,60,6,40,cSi)),
+ q('PIC 微透鏡陣列',[52,6,3],[0,0,0],d=>{d.box(8,0,0,44,8,3,cLn);d.lens(lx,4,3,1.7,'#c8f3ea')}),
+ q('可回焊插座',[6,10,30],[0,0,0],d=>d.box(0,0,3,6,12,30,cP)),
+ q('對準特徵：控制兩組透鏡的角度對準',[57,14,20],[0,0,0],d=>[3,57].forEach(x=>d.tube([[x,13.4,6],[x,13.4,32]],1.4,cK))),
+ q('FAU＋FAU 微透鏡陣列（與 PIC 透鏡相隔一段距離）',[52,12,40],[0,22,24],d=>{lx.forEach(x=>d.tube([[x,4,34],[x,4,70]],1,cF,{cap:'butt'}));d.box(8,0,7,44,8,3,cLn,.85);d.box(8,0,10,44,8,24,cLid);d.box(0,8,10,60,4,24,cLid)}),
+ q('',[0,0,0],[0,0,0],d=>d.box(54,0,3,6,12,30,cP)),
+],wide:lx.filter((x,i)=>i%2===0).map(x=>[[x,4,3],[x,4,7]]),wr:2.4}},
+chd(){const xs=G(17,8,3.3),isP=i=>i%5===4;return{parts:[
+ q('連接器基板（可拆）：表面 V 槽排兩種直徑的光纖',[65,4,10],[0,0,-30],d=>d.vbox(5,0,0,60,8,38,cG,xs,xs.map((x,i)=>isP(i)?1.5:1.1),xs.map((x,i)=>isP(i)?1.5:1.1)),{ord:0}),
+ q('信號光纖（第一直徑）',[8,8.4,-20],[0,0,-30],d=>xs.forEach((x,i)=>{if(!isP(i))d.tube([[x,8.3,-30],[x,8.3,38]],.8,cF,{cap:'butt'})}),{ord:1}),
+ q('保偏光纖 PMF（第二直徑；每 4 根信號光纖配 1 根）',[xs[14],8.6,-20],[0,0,-30],d=>xs.forEach((x,i)=>{if(isP(i))d.tube([[x,8.6,-30],[x,8.6,38]],1.2,'#8b6cd1',{cap:'butt'})}),{ord:2}),
+ q('SiP 晶片',[70,3,64],[0,0,0],d=>d.box(0,0,40,70,6,30,cSi),{ord:3}),
+ q('玻璃橋：含波導，與 SiP 永久接合；光纖端面對齊波導',[65,8,52],[0,0,0],d=>{d.box(5,6,40,60,3,20,cGl,.85);xs.forEach((x,i)=>d.line([x,9.05,40],[x,9.05,60],isP(i)?'#8b6cd1':'#1f7fb5',1))},{ord:4}),
+],beams:[[[xs[2],8.3,30],[xs[2],8.3,38],[xs[2],8,46]]]}},
+tsgroove(){const xs=G(6,12,6);return{parts:[
+ q('FAU 基底',[50,3,40],[0,0,0],d=>d.box(0,0,0,50,8,60,cG)),
+ q('第一凹槽：第一側寬 W1、第二側寬 W2，寬度不同',[45,8,10],[0,0,0],d=>xs.forEach(x=>{d.poly([[x-2.6,8.05,0],[x+2.6,8.05,0],[x+1.1,8.05,60],[x-1.1,8.05,60]],sh(cK,-.15),sh(cK,-.45));d.line([x,8.06,0],[x,8.06,60],sh(cK,-.5),.8);d.poly([[x-1.1,8,60.05],[x+1.1,8,60.05],[x,6.9,60.05]],'#3d3a33')})),
+ q('光纖',[12,9,-18],[0,18,0],d=>d.fib(xs,8.7,-20,60,1.05,cF)),
+ q('蓋板',[50,12,30],[0,32,0],d=>d.box(0,9.8,10,50,3,50,cLid,.85)),
+]}},
+intelgrin(){const xs=G(5,16,7);return{parts:[
+ q('PIC：光斑尺寸轉換器（SSC）＋標準 V 形槽',[60,5,30],[0,0,0],d=>{d.box(0,0,0,60,8,50,cSi);xs.forEach(x=>d.line([x,8.05,10],[x,8.05,50],'#8fd3ff',1.4));d.vbox(0,0,50,60,8,14,cSi,xs,1.9,1.9)}),
+ q('GRIN 透鏡：直徑同單模光纖，長度為整數個週期',[44,10,56],[0,12,30],d=>xs.forEach(x=>{d.tube([[x,8.6,51],[x,8.6,64]],1.5,cK,{cap:'butt'});d.tube([[x,8.6,51],[x,8.6,64]],.55,'#ffe2da',{cap:'butt',hl:false})})),
+ q('可拆式 GRIN FAU 區塊＋單模光纖',[58,16,76],[0,12,30],d=>{d.box(2,3,64,56,12,18,cLid);xs.forEach(x=>d.tube([[x,8.6,82],[x,8.6,108]],1,cF,{cap:'butt'}))}),
+],beams:xs.filter((x,i)=>i%2===0).map(x=>[[x,8.2,20],[x,8.2,50]])}},
+tspins(){const zs=[30,33,36,39,42];return{parts:[
+ q('封裝基板',[80,2,60],[0,0,0],d=>d.box(0,0,0,80,4,70,cPcb)),
+ q('光引擎（PIC＋EIC）',[10,8,55],[0,0,0],d=>d.box(10,4,10,40,6,50,cSi)),
+ q('',[0,0,0],[0,16,0],d=>{d.box(40,4,14,36,3,42,cP);d.box(40,7,14,36,12,4,cP)}),
+ q('元件晶粒（含波導）＋膠固定的導引銷',[30,15,22],[0,0,0],d=>{d.box(18,10,22,30,4,26,'#5b6770');zs.forEach(z=>d.line([20,14.05,z],[48,14.05,z],'#8fd3ff',1.2));[26,46].forEach(z=>d.tube([[36,14.8,z],[62,14.8,z]],1.4,cM))}),
+ q('可拆式 FAU：插芯（銷孔）＋外殼＋光纖',[66,18,48],[34,0,0],d=>{zs.forEach(z=>d.tube([[78,12.5,z],[112,12.5,z]],1,cF,{cap:'butt'}));d.box(52,8,24,14,9,26,'#cfd5dc');d.box(68,7,22,12,11,30,cP);d.poly([[52,17,30],[60,17,30],[56,19,32]],cK)}),
+ q('彈簧推力件＋斜面限位特徵',[66,16,24],[34,0,0],d=>{const p=[];for(let i=0;i<=8;i++)p.push([66+i*0.25,12.5+(i%2?2:-2),25]);d.tube(p,.5,cK,{hl:false})}),
+ q('插芯插座（空腔）',[76,22,40],[0,16,0],d=>{d.box(40,7,52,36,12,4,cP);d.box(40,19,14,36,3,42,cP,.8)}),
+],beams:[[[22,14.2,36],[52,13,36],[60,12.8,36]]]}},
+tsinspect(){return{parts:[
+ q('檢查設備平台',[100,2,40],[0,0,0],d=>d.box(0,0,0,100,4,50,'#5b6770')),
+ q('左側六軸對準單元',[8,18,14],[-14,0,0],d=>{d.box(6,4,12,22,14,24,cD);d.tube([[28,12,24],[40,12,24]],1.6,cK)}),
+ q('FAU（待測）',[58,14,16],[0,0,0],d=>{d.tube([[50,11,18],[50,11,-15]],2.4,cF,{cap:'butt'});d.box(40,4,16,20,4,18,cM);d.box(42,8,18,16,6,14,cLid)}),
+ q('右側六軸對準單元',[94,18,30],[14,0,0],d=>{d.tube([[60,12,24],[72,12,24]],1.6,cK);d.box(72,4,12,22,14,24,cD)}),
+ q('光束分析儀：量出光品質',[56,16,46],[0,0,16],d=>d.box(42,4,40,16,14,6,cD)),
+ q('高解析 CCD：拍 FAU 影像',[38,44,24],[0,18,0],d=>{d.tube([[50,34,25],[50,30,25]],2.5,'#25313a',{cap:'butt'});d.box(44,34,19,12,10,12,cD)}),
+ q('紅外線 CCD：量纖芯間距位置',[74,38,30],[8,18,0],d=>{d.tube([[66,30,30],[62,26,32]],2.2,'#4a2222',{cap:'butt'});d.box(64,30,24,12,8,12,'#6b2f2f')}),
+],beams:[[[50,11,32],[50,11,40]]]}},
+wrhold(){return{parts:[
+ q('光纖陣列元件',[16,8,10],[0,0,0],d=>{d.tube([[25,7,16],[25,7,-20]],2.6,cF,{cap:'butt'});d.box(16,4,16,18,6,18,cLid)}),
+ q('保持組件：保持件夾住光纖陣列元件',[40,14,20],[0,14,0],d=>{d.box(10,10,12,30,4,26,cK);d.box(10,2,12,5,8,26,cK);d.box(35,2,12,5,8,26,cK)}),
+ q('對接組件：對接件可相對移動，選擇對接或不對接',[34,8,44],[0,0,16],d=>{d.box(18,3,36,14,8,8,cM);d.tube([[25,7,44],[25,7,60]],1.4,'#2b2d31')}),
+ q('量測單元',[42,14,68],[0,0,16],d=>d.box(8,0,60,34,14,14,cD)),
+],beams:[[[25,7,34],[25,7,40]]]}},
+wrcouple(){return{parts:[
+ q('機台',[120,2,40],[0,0,0],d=>d.box(0,0,0,120,4,50,'#5b6770')),
+ q('第二載台：承載光纖陣列元件',[8,10,36],[0,0,0],d=>d.box(8,4,14,22,6,22,cM)),
+ q('塗膠站：第一膠閥',[66,34,25],[0,0,0],d=>{d.box(48,4,14,22,6,22,cM);d.tube([[59,32,25],[59,18,25]],1.6,'#e3b341');d.box(54,32,20,10,8,10,cD)}),
+ q('第一載台：承載積體電路元件',[112,10,36],[0,0,0],d=>{d.box(88,4,14,24,6,22,cM);d.box(92,10,18,16,3,14,cSi)}),
+ q('軌道',[120,40,28],[0,0,0],d=>d.box(0,38,22,120,3,6,cD)),
+ q('保持機構帶著光纖陣列元件依序移動',[24,30,30],[80,-3,0],d=>{d.tube([[19,38,25],[19,26,25]],1.4,cK);d.box(13,20,20,12,6,10,cK);d.box(14,14,21,10,4,8,cLid)}),
+],beams:[[[19,32,30],[59,32,30],[99,32,30]]]}},
+tmwbb(){const arc=[];for(let i=0;i<=10;i++){const a=Math.PI*i/10;arc.push([35,15+2.2*Math.sin(a),31+10*i/10])}return{parts:[
+ q('PIC：矽波導末端做成倒錐',[70,3,40],[0,0,0],d=>{d.box(0,0,0,70,6,50,cSi);d.line([35,6.05,0],[35,6.05,22],'#8fd3ff',1.8);d.poly([[34,6.06,22],[36,6.06,22],[35,6.06,30]],'#8fd3ff')}),
+ q('聚合物正錐波導：再把光斑放大',[39,9,22],[0,6,0],d=>d.box(31,6,20,8,2.5,12,'#9fe1cb',.85)),
+ q('寬頻光子凸塊（WBB）本體',[42,14,42],[0,12,0],d=>{d.box(28,6,30,14,10,12,'#bfe9df',.45);d.poly([[30,6.5,33],[40,6.5,33],[40,12,38],[30,12,38]],'#c3c8cf','#6b7078');d.tube(arc,.6,cK,{hl:false})}),
+ q('光子插頭（外接光纖）',[48,30,30],[0,22,0],d=>{[30,33,36,39].forEach(x=>d.tube([[x,30,26],[x,30,-15]],1,cF,{cap:'butt'}));d.box(22,26,26,26,8,20,cLid)}),
+],beams:[[[35,6.3,8],[35,6.3,30],[35,9,36],[35,16,36],[35,26,36]]]}},
+tmback(){return{parts:[
+ q('基板（MCM）',[80,2,50],[0,0,0],d=>d.box(0,0,0,80,5,60,cPcb)),
+ q('微凸塊',[14,6,46],[0,0,0],d=>[14,22,58,66].forEach(x=>[16,28,40].forEach(z=>d.circ([x,6,z],1.2,'#c9a227','#7a6016')))),
+ q('空腔內壓印成形的曲面鏡＋傾斜鏡',[50,9,36],[0,10,0],d=>d.box(30,7,22,20,3,16,cK,.75)),
+ q('覆晶的矽光晶片（元件面朝下）',[70,14,48],[0,10,0],d=>{d.box(10,7,10,60,10,40,cSi,.82);d.line([40,7.6,30],[40,7.6,48],'#8fd3ff',1.6)}),
+ q('抗反射鍍膜（晶片背面）',[56,17,22],[0,10,0],d=>d.poly([[24,17.06,18],[56,17.06,18],[56,17.06,42],[24,17.06,42]],'#8fd3ff',null,.45)),
+ q('光子插頭：從晶片背面耦合（可拆）',[56,24,30],[0,32,0],d=>{[34,38,42,46].forEach(x=>d.tube([[x,21,18],[x,21,-20]],1,cF,{cap:'butt'}));d.box(24,17,18,32,8,24,cLid)}),
+],beams:[[[40,21,30],[40,9.2,30],[40,8.2,36],[40,8,46]]]}},
+tmnant(){const f=(x,y)=>50-(y-6)*16;return{parts:[
+ q('基板（隔離層）',[60,3,30],[0,0,0],d=>d.box(0,0,0,60,6,60,'#d7eef6')),
+ q('高折射率波導：第一段',[32,7.2,8],[0,0,0],d=>d.box(28,6,0,4,1.2,30,cSi)),
+ q('第二段：厚度漸縮、寬度維持',[32,7,40],[0,0,0],d=>d.hexa(28,32,6,7.2,30,f,cK,{front:sh(cK,-.1)})),
+ q('低折射率波導（SiON，約 2–10 µm）',[36,12,52],[0,14,0],d=>d.box(24,6,24,12,6,36,'#9fe1cb',.5)),
+ q('光纖',[30,11.5,80],[0,0,18],d=>d.tube([[30,9,60],[30,9,92]],2.6,cF,{cap:'butt'})),
+],beams:[[[30,6.6,4],[30,6.6,38],[30,9,54],[30,9,74]]]}},
+tmfiberless(){return{parts:[
+ q('多晶片模組（MCM）',[90,2,60],[0,0,0],d=>d.box(0,0,0,90,4,70,cPcb)),
+ q('交換晶片',[32,10,30],[0,0,0],d=>d.box(32,4,22,26,6,26,cD)),
+ q('PIC（含雷射源）',[86,6,50],[0,0,0],d=>{d.box(64,4,20,22,4,30,cSi);d.box(66,8,22,5,3,5,'#d85a30')}),
+ q('無光纖耦合器：晶圓級自對準光學，覆晶貼上',[82,13,30],[0,10,0],d=>d.box(68,8,32,14,5,14,cK)),
+ q('機械對準器：一對平行圓柱棒',[94,11,44],[0,10,0],d=>[34,44].forEach(z=>d.tube([[82,10.5,z],[94,10.5,z]],1.2,cM))),
+ q('光纖陣列連接器：封裝最後才插上',[104,15,47],[22,10,0],d=>{[35,38,41,44].forEach(z=>d.tube([[104,10.5,z],[126,10.5,z]],.9,cF,{cap:'butt'}));d.box(94,6,31,10,9,16,cLid)}),
+],beams:[[[69,9.5,25],[75,10.5,39],[104,10.5,39]]]}},
+tmdetach(){const fx=[32,36,40,44,48];return{parts:[
+ q('多晶片模組（MCM）',[80,2,60],[0,0,0],d=>d.box(0,0,0,80,4,70,cPcb)),
+ q('PIC',[70,6,50],[0,0,0],d=>d.box(10,4,10,60,5,40,cSi)),
+ q('光子凸塊：精細對準特徵',[50,11,40],[0,0,0],d=>{d.box(30,9,30,20,2,10,cK);[[31,34],[49,34]].forEach(p=>d.pyr(p[0],11,p[1],1,1.6,sh(cK,-.2)))}),
+ q('',[0,0,0],[0,0,0],d=>d.box(22,9,18,4,12,30,cP)),
+ q('可拆插頭：插頭晶粒＋透光間隔片夾住光纖',[52,19,10],[0,8,-38],d=>{d.box(28,12.5,22,24,2.5,24,cGl,.7);fx.forEach(x=>d.tube([[x,15.8,44],[x,15.8,-12]],.9,cF,{cap:'butt'}));d.box(28,16.8,22,24,3,24,'#9aa3ab')}),
+ q('收容器：永久裝在 PIC 上方',[58,22,30],[0,0,0],d=>{d.box(54,9,18,4,12,30,cP);d.box(22,21,18,36,2.5,30,cP,.55)}),
+],beams:[[[40,15.8,42],[40,11.2,36]]]}},
+fstack(){const xs=G(6,19,6);return{parts:[
+ q('晶片端透鏡組：抵住第二承靠平台',[14,14,-6],[0,0,-26],d=>{d.box(14,4,-8,42,11,4,'#5cc8b0');d.lens(xs,9.6,-4,1.4,'#c8f3ea')}),
+ q('基板：透鏡承靠平台＋兩條滑軌',[70,3,30],[0,0,0],d=>{d.box(0,0,-10,70,4,70,cG);[16,52].forEach(x=>d.box(x,4,0,2.5,2,46,cM));d.box(0,4,50,70,6,3,cG)}),
+ q('光纖陣列模組（下）：凸肋卡進滑軌',[56,8,10],[0,10,0],d=>{d.box(12,6,0,46,3,46,cG);xs.forEach(x=>d.tube([[x,10,-30],[x,10,46]],.9,cF,{cap:'butt'}));[[14,8],[56,8],[14,38],[56,38]].forEach(p=>d.pyr(p[0],9,p[1],1.1,1.6,cK))}),
+ q('光纖陣列模組（上，翻轉疊合）：被動對準部凹凸互扣',[56,16,20],[0,24,0],d=>{xs.forEach(x=>d.tube([[x+3,12.4,-30],[x+3,12.4,46]],.9,cF,{cap:'butt'}));d.box(12,13.4,0,46,3,46,cG,.6)}),
+ q('對接端透鏡組：抵住承靠平台、定在焦距上',[56,15,57],[0,6,16],d=>{d.box(14,7,53,42,10,4,cLn);d.lens(xs,10,57,1.4,'#c8f3ea');d.lens(xs.map(x=>x+3),12.4,57,1.4,'#c8f3ea')}),
+],beams:[[[25,10,46],[25,10,53],[25,10,70]],[[34,12.4,46],[34,12.4,53],[34,12.4,70]]]}},
+fwdm(){const hz=y=>20+(40-y)*24/40,ys=[6,14,22,30],cols=['#d85a30','#ef9f27','#5dcaa5','#378add'];return{parts:[
+ q('透鏡組＋全反射膜（第一側面）',[46,44,12],[0,12,0],d=>{d.box(14,40,10,32,4,6,cLn);[20,26,32,38].forEach(x=>d.circ([x,44.05,13],1.5,'#c8f3ea',sh(cLn,-.4)))}),
+ q('本體（透光）',[50,30,14],[0,0,0],d=>d.box(10,0,10,40,40,10,cGl,.5)),
+ q('帶通濾波片：每片只讓一種波長通過',[52,18,21],[0,0,10],d=>ys.forEach((y,i)=>d.box(12,y,20,36,6,1.4,cols[i],.85))),
+ q('三稜鏡：斜邊全反射，從底邊分波輸出',[54,6,40],[0,0,22],d=>{const s='#5b8fa8';d.poly([[10,0,20],[50,0,20],[50,0,44],[10,0,44]],'#cfe9f3',s,.5);d.poly([[10,40,20],[50,40,20],[50,0,44],[10,0,44]],'#bfe3ee',s,.45);d.poly([[50,40,20],[50,0,20],[50,0,44]],'#9fd6ea',s,.55)}),
+],beams:ys.map(y=>[[30,y+3,15],[30,y+3,hz(y+3)],[30,0,hz(y+3)]])}},
+frelfa(){const fz=[26,30,34];return{parts:[
+ q('中介層',[80,2,50],[0,0,0],d=>d.box(0,0,0,80,4,60,cG)),
+ q('光學晶片：波導從側邊出光',[70,8,48],[0,0,0],d=>{d.box(30,4,10,40,6,40,cSi);fz.forEach(z=>d.line([30,7,z],[60,7,z],'#8fd3ff',1.2))}),
+ q('光波導元件：內部反射面把光轉成向上',[16,10,40],[0,6,0],d=>{d.box(16,4,20,13,8,20,cLn,.8);d.poly([[16,4.5,20],[29,11.5,20],[29,11.5,40],[16,4.5,40]],'#e8fbf6','#3f9d8a',.8)}),
+ q('光纖陣列連接器（ReLFACon）：光波導透鏡的斜面把光轉成水平',[56,22,24],[0,22,0],d=>{d.box(16,12,20,13,3,20,cLn);fz.forEach(z=>d.tube([[29,17,z],[100,17,z]],1,cF,{cap:'butt'}));d.box(14,15,14,42,6,32,cLid,.9)}),
+],beams:[[[30,7,30],[22,7,30],[22,17,30],[40,17,30],[96,17,30]]]}},
+sstamp(){const xs=G(5,23,6);return{parts:[
+ q('PIC：光柵耦合器',[70,3,40],[0,0,0],d=>{d.box(0,0,0,70,5,50,cSi);xs.forEach(x=>{for(let i=0;i<4;i++)d.line([x-1.6,5.05,34+i*1.2],[x+1.6,5.05,34+i*1.2],cK,1.1)})}),
+ q('光纖：平躺貼近晶片表面',[23,9.5,-20],[0,18,0],d=>xs.forEach(x=>d.tube([[x,9.5,-40],[x,9.5,33]],1,cF,{cap:'butt'}))),
+ q('衝壓金屬連接器：定位槽與鏡面一次成形',[56,13,10],[0,18,0],d=>{d.box(14,6,-6,42,10,39,'#b9bec6',.88);d.poly([[16,6.4,33],[54,6.4,33],[54,15.6,38],[16,15.6,38]],cK,sh(cK,-.4),.9)}),
+],beams:xs.filter((x,i)=>i%2===0).map(x=>[[x,9.5,26],[x,9.5,35],[x,5.2,36]])}},
+fuv(){return{parts:[
+ q('矽基板／PIC',[70,3,40],[0,0,0],d=>d.box(0,0,0,70,5,50,cSi)),
+ q('金屬反射層（鏡面）',[58,6,38],[0,3,0],d=>d.box(12,5,10,46,.8,30,cK)),
+ q('UV 膠',[58,7,22],[0,8,0],d=>d.box(12,5.8,10,46,1.4,30,'#e3b341',.55)),
+ q('FAU（透光材質）',[56,14,12],[0,16,0],d=>{G(6,20,6).forEach(x=>d.tube([[x,11,-25],[x,11,12]],1,cF,{cap:'butt'}));d.box(14,7.2,12,42,8,26,cGl,.7)}),
+ q('UV 燈：光穿過 FAU、再被反射層打回膠層',[46,42,24],[0,12,0],d=>{d.box(25,36,18,20,6,14,cD);d.box(27,35,20,16,1,10,'#b39ddb')}),
+],beams:[[[30,35,25],[30,6,25],[38,30,25]],[[40,35,25],[40,6,25],[48,30,25]]]}},
+fplug(){return{parts:[
+ q('基板',[90,2,60],[0,0,0],d=>d.box(0,0,0,90,4,70,cPcb)),
+ q('',[0,0,0],[0,0,0],d=>{d.box(6,4,6,78,6,4,cP);d.box(6,4,10,4,6,50,cP)}),
+ q('電子晶粒（EIC）',[34,10,46],[0,0,0],d=>d.box(30,4,24,24,5,22,cD)),
+ q('光學晶粒（PIC）＋FAU 連接器',[74,13,28],[0,0,0],d=>{d.box(58,4,24,16,4,22,cSi);d.box(62,8,30,10,4,10,cLid);d.tube([[72,10,35],[84,10,35]],.9,cF,{cap:'butt'})}),
+ q('承載環：插座裝在缺口',[84,10,58],[0,0,0],d=>{d.box(80,4,10,4,6,16,cP);d.box(80,4,44,4,6,16,cP);d.box(80,4,26,6,9,18,cK);d.box(6,4,60,78,6,4,cP)}),
+ q('接頭＋外部光纖：從封裝側邊插拔',[110,9,32],[34,6,0],d=>{d.box(86,5,29,10,8,12,cLid);[32,35,38].forEach(z=>d.tube([[96,9,z],[124,9,z]],.9,cF,{cap:'butt'}))}),
+ q('蓋板（延伸到光學晶粒上方，中央開窗）',[84,13,14],[0,20,0],d=>d.box(6,10,6,78,3,58,'#9fb0bd',.42)),
+ q('散熱片（接觸電子晶粒）',[54,19,40],[0,32,0],d=>d.box(32,9,25,20,10,20,cM,.9)),
+],beams:[[[66,10,35],[90,9,35],[120,9,35]]]}},
+shd(){const lx=G(5,14,8),ly=[12,20,28];return{parts:[
+ q('光纖（從背面通道進入）',[14,28,-26],[0,0,-30],d=>ly.forEach(y=>lx.forEach(x=>d.tube([[x,y,-30],[x,y,0]],.8,cF,{cap:'butt'})))),
+ q('光纖塊',[55,34,12],[0,0,-30],d=>d.box(5,5,0,50,30,30,cG)),
+ q('載體：小透鏡平面陣列',[55,30,34],[0,0,-30],d=>{d.box(5,5,30,50,30,4,cLid);ly.forEach(y=>d.lens(lx,y,34,2,cLn))}),
+ q('彈性平均特徵：穿插在小透鏡之間',[42,24,36],[0,0,-30],d=>[16,24].forEach(y=>G(4,18,8).forEach(x=>d.box(x-.9,y-.9,34,1.8,1.8,2.2,cK)))),
+ q('外部組件（插座）',[60,38,51],[0,0,0],d=>d.box(0,0,46,60,40,5,cSi,.85)),
+],wide:[[22,20],[38,20],[30,12]].map(p=>[[p[0],p[1],34],[p[0],p[1],46]]),wr:2.4}},
+fprobe(){return{parts:[
+ q('晶圓（未切割）上的光學晶片',[90,3,50],[0,0,0],d=>{d.box(0,0,0,90,4,60,'#9aa3ab');for(let x=6;x<84;x+=14)for(let z=6;z<54;z+=12)d.poly([[x,4.05,z],[x+10,4.05,z],[x+10,4.05,z+8],[x,4.05,z+8]],'#7d868e','#5e666d')}),
+ q('光纖＋光纖定位區',[45,10.5,-22],[0,14,0],d=>d.tube([[45,10.5,-30],[45,10.5,14]],1.6,cF,{cap:'butt'})),
+ q('探頭本體（厚 0.4–0.8 mm）',[60,13,30],[0,14,0],d=>d.box(32,8,10,26,5,40,cGl,.75)),
+ q('模場轉換波導 → 光波導',[58,13.1,36],[0,14,0],d=>{d.poly([[43.5,13.06,14],[46.5,13.06,14],[45.6,13.06,30],[44.4,13.06,30]],'#1f7fb5');d.line([45,13.07,30],[45,13.07,46],'#1f7fb5',1.6)}),
+ q('發射端刻面：全反射後向下打進晶片',[46,10,49],[0,14,0],d=>d.poly([[40,8,46],[50,8,46],[50,13,50],[40,13,50]],cK,sh(cK,-.4))),
+],beams:[[[45,10.5,20],[45,11,46],[45,10,48],[45,4.3,48]]]}},
+fpa(){const xs=G(5,20,7.5);return{parts:[
+ q('光纖陣列模組 1：抵住停止框部後膠合',[46,12,-20],[0,0,-22],d=>{xs.forEach(x=>d.tube([[x,8,-50],[x,8,-30]],.9,cF,{cap:'butt'}));d.box(14,3,-30,32,10,34,cG)}),
+ q('第一對接器：框體＋停止框部',[50,16,10],[0,0,0],d=>{d.box(10,0,0,40,16,40,cP,.8);d.line([12,14,34],[48,14,34],sh(cP,-.5),1.6)}),
+ q('對準部：上板凹凸互扣',[42,17,38],[0,0,0],d=>[18,42].forEach(x=>d.pyr(x,16,37,1.8,2.4,cK))),
+ q('第二對接器',[50,16,60],[0,0,26],d=>{d.box(10,0,40,40,16,32,cP,.8);[18,42].forEach(x=>d.poly([[x-1.8,16.05,40.5],[x+1.8,16.05,40.5],[x+1.8,16.05,44],[x-1.8,16.05,44]],'#1f2a33',cK,1,1))}),
+ q('光纖陣列模組 2',[46,12,94],[0,0,26],d=>{d.box(14,3,48,32,10,36,cG);xs.forEach(x=>d.tube([[x,8,84],[x,8,106]],.9,cF,{cap:'butt'}))}),
+],beams:[[[35,8,-28],[35,8,82]]]}},
+fmold(){return{parts:[
+ q('母模',[60,4,36],[0,0,0],d=>d.box(0,0,0,60,10,40,'#5b6770')),
+ q('光纖（剝除外皮的端部）',[30,10,-20],[0,0,0],d=>[26,30,34].forEach(x=>d.tube([[x,10,-35],[x,10,18]],.9,cF,{cap:'butt'}))),
+ q('一體成型的光纖接頭（前端凸透鏡部）',[42,16,30],[0,14,0],d=>{d.box(18,6,8,24,8,24,cP,.85);[26,30,34].forEach(x=>d.circ([x,10,32.05],1.8,cLn,sh(cLn,-.4)))}),
+ q('公模',[60,20,20],[0,26,0],d=>d.box(0,10,0,60,10,40,'#7a828c',.55)),
+ q('定位件：穿過開孔伸進模穴夾住光纖',[36,28,16],[0,40,0],d=>[24,36].forEach(x=>d.tube([[x,28,14],[x,11,14]],1.3,cK))),
+]}},
+sels(){return{parts:[
+ q('模組 PCB',[70,2,44],[0,0,0],d=>d.box(0,0,0,70,3,50,cPcb)),
+ q('模組端光電插座',[50,13,16],[0,0,0],d=>{d.box(44,3,13,14,11,24,cP);d.circ([58.05,8,25],1.6,'#1f2a33');[19,31].forEach(z=>d.poly([[58.05,5,z-1.2],[58.05,5,z+1.2],[58.05,7,z+1.2],[58.05,7,z-1.2]],'#c9a227'))}),
+ q('光接點（較長）：最後才斷',[62,8,25],[30,12,0],d=>d.tube([[64,8,25],[50,8,25]],1.2,cK)),
+ q('電接點（較短）：拔出時先斷、讓雷射先關閉',[60,6,31],[30,-2,12],d=>[19,31].forEach(z=>d.tube([[62,6,z],[57,6,z]],.6,'#c9a227'))),
+ q('外部雷射光源線纜端插頭（盲插）＋側套式彈簧',[86,8,25],[40,0,0],d=>{d.box(58,3,15,14,10,20,cLid);d.tube([[72,8,25],[104,8,25]],2.4,'#2b2d31',{cap:'butt'});const p=[];for(let i=0;i<=10;i++)p.push([76+i*1.4,8+(i%2?3:-3),25]);d.tube(p,.45,cM,{hl:false})}),
+],beams:[[[96,8,25],[50,8,25]]]}},
+svsff(){return{parts:[
+ q('VSFF 連接器：同時有卡扣凹槽與可按壓卡扣',[8,20,-6],[0,0,-28],d=>{d.box(10,4,-12,22,16,40,'#3a3f45');d.poly([[14,20.05,10],[28,20.05,10],[28,20.05,16],[14,20.05,16]],'#111');d.poly([[14,20,18],[28,20,18],[28,23,24],[14,23,24]],cK,sh(cK,-.4))}),
+ q('套圈：雙芯上下排列（或 MT）',[21,11,28],[0,0,-28],d=>[8,14].forEach(y=>d.circ([21,y,28.05],1.6,'#f3eee2','#7a6f5f'))),
+ q('適配器：同時有卡扣臂與卡扣凹槽，兩大陣營都能插',[44,26,50],[0,0,0],d=>{d.box(6,0,30,30,26,30,cP,.65);d.poly([[12,26,30],[30,26,30],[30,24,40],[12,24,40]],sh(cK,.2),sh(cK,-.4))}),
+]}},
+smt2(){return{parts:[
+ q('四工適配器：正面四個插口',[66,20,40],[0,0,0],d=>{d.box(0,0,30,66,18,22,'#7a828c');[8,24,40,56].forEach(x=>d.poly([[x-5,4,52.05],[x+5,4,52.05],[x+5,14,52.05],[x-5,14,52.05]],'#1f2a33'))},{ord:0}),
+ q('套圈：只有兩芯的微型 MT',[24,10,45],[0,0,26],d=>[8,24].forEach(x=>{d.box(x-3.5,6,44,7,6,8,'#ede7d8');[x-1.5,x+1.5].forEach(xx=>d.circ([xx,9,52.05],.7,cF,'#7a6016'))}),{vis:'e',ord:1}),
+ q('微型 MT 連接器：插進插口，每組 Tx-Rx 各自插拔',[14,14,66],[0,0,26],d=>[8,24].forEach(x=>d.box(x-5,4,52,10,10,30,cP)),{ord:2}),
+ q('遠端釋放器（推拉尾套）：不用碰到連接器本體就能拔',[28,16,96],[0,0,34],d=>[8,24].forEach(x=>{d.tube([[x,9,82],[x,9,110]],2.4,'#2b2d31',{cap:'butt'});d.tube([[x,14.5,60],[x,14.5,104]],.8,cK,{hl:false})}),{ord:3}),
+]}},
+fdust(){return{parts:[
+ q('傳輸線纜',[25,8,-32],[0,0,0],d=>d.tube([[25,6,0],[25,6,-40]],3.4,'#2b2d31',{cap:'butt'})),
+ q('連接器本體＋對接部',[40,12,30],[0,0,0],d=>{d.box(10,0,0,30,12,40,'#3a3f45');d.box(15,3,40,20,6,8,cM)}),
+ q('防塵蓋：滑套在外、往後推就露出對接部',[44,16,20],[0,0,-22],d=>d.box(8,-2,8,34,16,42,cP,.55)),
+ q('遮擋單元（擋板開口處）',[30,12,51],[0,0,-22],d=>d.poly([[15,2,50.1],[35,2,50.1],[35,10,50.1],[15,10,50.1]],cK,sh(cK,-.4),.85)),
+]}},
+h2lens(){const fx=G(5,20,7),gx=G(5,22,5.5);return{parts:[
+ q('PIC：光柵耦合器陣列（間距較小）',[66,3,46],[0,0,0],d=>{d.box(0,0,0,70,5,56,cSi);gx.forEach(x=>{for(let i=0;i<4;i++)d.line([x-1.5,5.05,22+i*1.1],[x+1.5,5.05,22+i*1.1],cK,1.1)})}),
+ q('第二透鏡陣列：做進 PIC，間距接近耦合器',[60,7,32],[0,10,0],d=>{d.box(16,5,18,40,1.2,10,cGl,.7);d.lens(gx,6.3,23.5,1.4,cLn)}),
+ q('第一透鏡陣列：貼在 FAU 收發端面',[60,15,30],[0,24,0],d=>{d.box(14,13,17,44,1.6,12,cGl,.7);fx.slice(0,4).concat([48]).forEach((x,i)=>d.circ([x-(x-gx[i])*.5,13,23],1.7,cLn,sh(cLn,-.4)))}),
+ q('FAU：收發端面朝下，光纖間距較大',[58,24,10],[0,38,0],d=>{d.box(14,14.6,16,44,10,14,cG);fx.forEach(x=>d.tube([[x,20,22],[x,20,-30]],1,cF,{cap:'butt'}))}),
+],beams:gx.map((x,i)=>[[fx[i],20,23],[fx[i],14.6,23],[x+(fx[i]-x)*.5,13,23],[x,6.3,23.5],[x,5.1,23.5]])}},
+hmeta(){const px=G(5,22,6),pz=G(4,18,6);return{parts:[
+ q('矽光子晶片（或 FAU）：光波導',[62,3,46],[0,0,0],d=>{d.box(0,0,0,70,6,56,cSi);d.line([0,6.05,27],[30,6.05,27],'#8fd3ff',1.6)}),
+ q('反射結構：把波導的光轉向上',[34,8,27],[0,0,0],d=>d.poly([[30,6,24],[34,6,24],[34,10,24],[30,10,24]],cK,sh(cK,-.4))),
+ q('第一介電層＋超穎原子第一部位',[60,9,40],[0,12,0],d=>{d.box(16,6,14,40,3,28,cGl,.45);px.forEach(x=>pz.forEach(z=>d.box(x-.9,6,z-.9,1.8,3,1.8,'#7d8fa0')))}),
+ q('第二介電層＋第二部位：疊在第一部位上，合成高深寬比的超穎原子',[60,12.5,42],[0,26,0],d=>{d.box(16,9,14,40,3,28,cGl,.45);px.forEach(x=>pz.forEach(z=>d.box(x-.7,9,z-.7,1.4,3,1.4,cK)))}),
+],beams:[[[2,6.2,27],[32,6.2,27],[32,30,27]]]}},
+hto(){return{parts:[
+ q('TO header 平台',[60,2,40],[0,0,0],d=>d.box(0,0,0,60,5,50,'#b9bec6')),
+ q('凸台：PIC 貼在它的立面上',[36,18,14],[0,0,0],d=>d.box(24,5,14,10,26,14,cM)),
+ q('PIC 晶片：雷射、邊緣耦合器、PD 都在同一顆',[40,22,30],[12,0,0],d=>{d.box(34,7,14,2,22,14,cSi);d.circ([36.05,29,21],1,'#8fd3ff')}),
+ q('軟性電路板',[60,2,60],[0,0,24],d=>d.box(10,-2,50,40,1.5,16,'#d9a441')),
+ q('單一光纖：同一個端口收與發（雙向）',[35,48,21],[0,22,0],d=>{d.tube([[35,64,21],[35,33,21]],1.2,cF,{cap:'butt'});d.box(32,40,18,6,14,6,cLid,.9)}),
+ q('殼體',[6,30,25],[-30,0,0],d=>d.box(6,5,4,48,32,40,'#c6ccd3',.25)),
+],beams:[[[35,31,21],[35,40,21]]]}},
+hels(){const zs=[0,22,44];return{parts:[
+ q('系統基板',[90,2,70],[0,0,0],d=>d.box(0,0,-6,100,4,72,cPcb)),
+ q('發射光組件：雷射＋透鏡＋隔離器，罐狀封裝',[12,14,4],[0,0,0],d=>zs.forEach(z=>d.box(6,4,z,16,10,10,cD))),
+ q('適配器（圓形內壁，可整組平移）',[30,13,6],[8,0,0],d=>zs.forEach(z=>d.box(22,5,z+2,8,8,6,cP))),
+ q('圓形包覆件：在適配器內旋轉，對齊保偏光纖光軸',[38,14,8],[18,10,0],d=>zs.forEach(z=>{d.box(30,6,z+3,10,6,4,cK);d.circ([35,12.5,z+5],2.2,'none','#c94a37',.9)})),
+ q('保偏光纖',[60,9,26],[18,10,0],d=>zs.forEach(z=>d.tube([[40,9,z+5],[70,9,z+5],[78,9,26]],.8,cF))),
+ q('光連接元件（MPO／MTP／MT）：接到矽光子晶片',[86,12,26],[30,0,0],d=>d.box(78,4,18,14,9,16,cLid)),
+],beams:zs.map(z=>[[22,9,z+5],[40,9,z+5]])}},
+fbridge(){const zs=[18,30];return{parts:[
+ q('印刷電路板',[110,2,56],[0,0,0],d=>d.box(0,0,0,120,4,60,cPcb)),
+ q('第一、第二中介層',[20,7,52],[0,0,0],d=>{d.box(4,4,6,48,4,48,cP);d.box(68,4,6,48,4,48,cP)}),
+ q('EIC 晶片（導線接到旁邊的 PIC）',[16,13,40],[0,0,0],d=>{d.box(8,8,14,16,5,30,cD);d.box(96,8,14,16,5,30,cD)}),
+ q('第一 PIC（光往上射出）',[44,12,46],[0,0,0],d=>d.box(30,8,12,20,4,34,cSi)),
+ q('第二 PIC（光往下進入）',[86,12,46],[0,0,0],d=>d.box(70,8,12,20,4,34,cSi)),
+ q('光學中介層：上下全反射層夾住高折射率波導，兩端 45° 斜反射面',[60,21,32],[0,16,0],d=>zs.forEach(z=>{d.box(36,12,z-3,48,2,6,'#bcd7e3',.9);d.box(36,14,z-3,48,3,6,'#7fc4e0',.95);d.box(36,17,z-3,48,2,6,'#bcd7e3',.9);d.poly([[36,12,z-3],[36,12,z+3],[40,19,z+3],[40,19,z-3]],cK,sh(cK,-.4),.9);d.poly([[84,12,z-3],[84,12,z+3],[80,19,z+3],[80,19,z-3]],cK,sh(cK,-.4),.9)})),
+],beams:zs.map(z=>[[38,12,z],[38,15.5,z],[46,16.8,z],[54,14.2,z],[62,16.8,z],[70,14.2,z],[78,16.8,z],[82,15.5,z],[82,12,z]])}},
+twin(){const P=6.5,r=2.25,xb=G(6,10,P),xm=G(5,10+P/2,P),yb=8,ym=yb+P/2,yt=yb+P;return{parts:[
+ q('下 V 槽板：60° V 槽，槽距 √2·d（125 µm 光纖約 177 µm）',[56,4,20],[0,-10,0],d=>d.vbox(4,0,0,50,yb+.6,40,cG,xb,3.3,3.2)),
+ q('三排光纖：中排錯開半個槽距，被上下各兩根夾住',[xm[4],ym,-18],[0,0,0],d=>{[[xb,yb],[xm,ym],[xb,yt]].forEach(([xs,y])=>xs.forEach(x=>d.tube([[x,y,-34],[x,y,40]],r,cF,{cap:'butt'})));[[xb,yb],[xm,ym],[xb,yt]].forEach(([xs,y])=>xs.forEach(x=>{d.circ([x,y,40],r,'#f6c46a','#b07a1c');d.circ([x,y,40],.7,'#fff6d6')}))}),
+ q('上 V 槽板（倒扣）',[56,yt+3,20],[0,14,0],d=>d.vbox(4,yt-.6,0,50,6,40,cLid,xb,3.3,3.2,{flip:true,op:.62})),
+ q('2D 微透鏡陣列：與光纖同一個正方晶格',[54,ym,44],[0,0,22],d=>{d.box(4,yb-3,40,50,P+6,3,cGl,.75);[[xb,yb],[xm,ym],[xb,yt]].forEach(([xs,y])=>d.lens(xs,y,43.05,1.6))}),
+]}},
+tsfsm(){const xs=G(5,18,6);return{parts:[
+ q('PIC（光柵耦合器在 FAU 正下方）',[60,-3,40],[0,-12,0],d=>{d.box(0,-6,-10,64,6,56,cSi);xs.forEach(x=>{for(let i=0;i<3;i++)d.line([x-1.4,.05,30+i*1.1],[x+1.4,.05,30+i*1.1],cK,1)})}),
+ q('支撐板（透光）＋V 槽：光纖貼在上面',[64,4,-6],[0,0,0],d=>d.vbox(4,0,-10,56,5,46,cGl,xs,1.3,1.1,{op:.8})),
+ q('光纖',[18,6,-28],[0,0,-16],d=>xs.forEach(x=>d.tube([[x,5.6,-40],[x,5.6,12]],1,cF,{cap:'butt'}))),
+ q('外層：玻璃（透 UV，可用 UV 膠固定）',[60,16,20],[0,16,0],d=>d.box(10,5,12,44,12,16,cGl,.55)),
+ q('內層：矽（貼合面與支撐板垂直）＋抗反射層',[56,16,34],[0,16,10],d=>{d.box(10,5,28,44,12,6,'#5c6670',.55);d.box(10,5,34,44,12,.6,'#c8f3ea',.8)}),
+ q('前側鏡：矽的貼合面蝕刻成倒金字塔凹槽、鍍反射層，45° 側壁把光轉向下',[48,11,31],[0,16,10],d=>xs.forEach(x=>d.poly([[x-2.2,10,28],[x+2.2,10,28],[x+2.2,5.2,32.8],[x-2.2,5.2,32.8]],cK,sh(cK,-.4)))),
+],beams:xs.filter((x,i)=>i%2===0).map(x=>[[x,5.6,6],[x,5.6,12],[x,6,30.2],[x,0.2,30.6]])}},
+tsemb(){const xs=G(5,18,6);return{parts:[
+ q('光子封裝（PIC）',[60,-3,48],[0,-12,0],d=>{d.box(0,-6,-14,64,6,62,cSi);xs.forEach(x=>{for(let i=0;i<3;i++)d.line([x-1.4,.05,26+i*1.1],[x+1.4,.05,26+i*1.1],cK,1)})}),
+ q('承載板（透光）：撐住 FAU 與光導結構',[64,2,44],[0,0,0],d=>d.box(4,0,-14,56,4,58,cGl,.8)),
+ q('FAU：光纖夾具，光纖底部研磨平整以降低高度',[54,16,0],[0,0,-22],d=>{d.box(10,4,-8,44,14,28,cLid);xs.forEach(x=>d.tube([[x,10,-40],[x,10,20]],1,cF,{cap:'butt'}))}),
+ q('矽透鏡層：每顆矽透鏡聚焦、調整光斑；矽柱分散應力',[56,6,40],[0,0,0],d=>{d.box(10,4,20,44,4,16,'#5c6670');xs.forEach(x=>d.circ([x,8.05,27],1.5,'#8fa3b5','#3b4652'));[[12,22],[52,22],[12,34],[52,34]].forEach(p=>d.box(p[0]-.8,8,p[1]-.8,1.6,.01,1.6,'#3b4652'))}),
+ q('反射層：45° 反射鏡埋在介電層內，組裝時不會刮傷',[56,14,40],[0,12,0],d=>{d.box(10,8,20,44,8,16,cGl,.45);xs.forEach(x=>d.poly([[x-2,13,23],[x+2,13,23],[x+2,8.6,28],[x-2,8.6,28]],cK,sh(cK,-.4)))}),
+ q('玻璃蓋板：保護下方各層',[56,18,40],[0,24,0],d=>d.box(10,16,20,44,3,16,'#cfe9f3',.7)),
+],beams:xs.filter((x,i)=>i%2===0).map(x=>[[x,10,14],[x,10,20],[x,10.4,25.4],[x,.2,26.6]])}},
+ccel(){return{parts:[
+ q('PIC：兩個光子埠（相距約 1 mm 以內）',[64,3,44],[0,0,0],d=>{d.box(0,0,0,70,5,50,cSi);[22,30].forEach(z=>{for(let i=0;i<4;i++)d.line([38+i*1.3,5.05,z-2],[38+i*1.3,5.05,z+2],cK,1.1)})}),
+ q('反射鏡：兩道光一起轉向晶片',[44,20,36],[0,0,0],d=>{d.box(44,5,16,6,16,20,'#9aa3ab');d.poly([[36,21,16],[36,21,36],[44,13,36],[44,13,16]],cK,sh(cK,-.4))}),
+ q('半波片：把 p 偏振轉成 s，兩道光偏振一致',[44,9,32],[0,0,0],d=>d.box(36,8.4,27.5,8,.8,5,'#b39ddb',.9)),
+ q('雙折射晶體（或 PBS）：把光拆成 s、p 兩道平行光',[30,24,28],[-18,18,0],d=>{d.box(14,11,18,16,13,18,'#cbb8f0',.6);d.line([14,17.5,26],[30,17.5,22],'#ff6f59',1.2,'4 3');d.line([14,17.5,26],[30,17.5,30],'#ff6f59',1.2,'4 3')}),
+ q('非保偏光纖＋FAU：偏振方向隨機，比保偏光纖便宜',[4,24,26],[-18,18,0],d=>{d.box(0,12,20,12,12,12,cLid);d.tube([[-30,18,26],[6,18,26]],1.2,cF,{cap:'butt'})}),
+],beams:[[[12,17.5,26],[30,17.5,22],[40,17.5,22],[40,5.2,22]],[[12,17.5,26],[30,17.5,30],[40,17.5,30],[40,5.2,30]]]}},
+mbk(){const xs=G(4,22,8);return{parts:[
+ q('封裝基板',[70,2,46],[0,0,0],d=>d.box(0,0,0,70,4,50,cPcb)),
+ q('光子積體電路在晶片正面（朝下覆晶）：光柵＋波導',[56,5,40],[0,0,0],d=>{d.box(8,4,8,54,2,34,'#7d8fa0');xs.forEach(x=>d.line([x,6.05,25],[x+14,6.05,25],'#8fd3ff',1))}),
+ q('矽基板：從背面蝕刻空腔，對準下方的光柵',[60,20,30],[0,0,0],d=>{d.box(8,6,8,54,14,34,'#5c6670',.85);xs.forEach(x=>{d.circ([x,20.05,25],1.7,'#1f2a33');d.line([x,20,25],[x,6.4,25],'#1f2a33',1.4,'2 2')})}),
+ q('第一光纖塊：短光纖插進空腔，長度＝空腔深＋塊厚',[54,27,26],[0,16,0],d=>{xs.forEach(x=>d.tube([[x,7,25],[x,22,25]],1.3,cF,{cap:'butt'}));d.box(14,20,18,44,7,14,cG)}),
+ q('第二光纖塊：可拆，接外部光源或收光端',[54,35,26],[0,32,0],d=>{d.box(14,27,18,44,7,14,cLid);xs.forEach(x=>d.tube([[x,34,25],[x,42,25],[x,46,15],[x,46,-20]],1.1,cF,{cap:'butt'}))}),
+],beams:xs.slice(1,3).map(x=>[[x,27,25],[x,6.2,25]])}},
+luxt(){const gx=G(5,22,6);return{parts:[
+ q('矽光子晶粒：光柵耦合器陣列',[64,3,44],[0,0,0],d=>{d.box(0,0,0,70,6,50,cSi);gx.forEach(x=>{for(let i=0;i<4;i++)d.line([x-1.5,6.05,30+i*1.1],[x+1.5,6.05,30+i*1.1],cK,1.1)})}),
+ q('晶粒耦合器：透鏡陣列＋對位柱，切割前就在晶圓上貼好',[50,10,44],[0,12,0],d=>{d.box(16,6,22,38,3,18,cGl,.8);d.lens(gx,9.05,32,1.6);[19,51].forEach(x=>d.tube([[x,9,26],[x,14,26]],1.2,cM))}),
+ q('光耦合元件：一體成型透明件，內含稜鏡反射面與透鏡',[54,20,8],[0,26,0],d=>{d.box(14,9,0,42,10,40,cGl,.55);d.poly([[16,18.6,27],[54,18.6,27],[54,10,35.6],[16,10,35.6]],cK,sh(cK,-.4),.75)}),
+ q('剝皮光纖：插進導孔、頂到止擋就定位',[22,14,-22],[0,26,-14],d=>gx.forEach(x=>d.tube([[x,14,-34],[x,14,26]],1,cF,{cap:'butt'}))),
+],beams:gx.filter((x,i)=>i%2===0).map(x=>[[x,14,20],[x,14,31],[x,6.4,31]])}},
+bcoll(){const xs=G(5,20,5);return{parts:[
+ q('PIC：邊緣耦合，波導到晶片邊緣',[60,10,20],[0,0,0],d=>{d.box(0,0,0,60,10,40,cSi);xs.forEach(x=>d.line([x,10.05,10],[x,10.05,40],'#8fd3ff',1.2))},{ord:0}),
+ q('擱架：貼在 PIC 邊緣，兩側 V 槽當對位面',[60,7,52],[0,0,0],d=>d.vbox(0,0,40,60,8,24,cG,[6,54],2.6,2.4),{ord:1}),
+ q('介面透鏡：把波導出光變成準直光',[50,15,42],[0,10,0],d=>{d.box(14,8,40,32,6,3,cGl,.8);d.lens(xs,10.6,43.05,1.7)},{ord:2}),
+ q('',[0,0,0],[0,0,0],d=>{},{ord:3}),
+ q('連接器（FAU）：連接器透鏡＋兩支銷，銷落在 V 槽就對準',[58,18,64],[0,0,30],d=>{[6,54].forEach(x=>d.tube([[x,8.6,46],[x,8.6,74]],1.8,cM));d.box(10,8,46,40,12,28,cLid);d.box(14,8.6,45,32,5,1,cGl,.8);xs.forEach(x=>d.tube([[x,14,74],[x,14,100]],1,cF,{cap:'butt'}))},{ord:4}),
+],wide:xs.filter((x,i)=>i%2===0).map(x=>[[x,10.6,43],[x,10.6,46]]),wr:1.6,beams:[[[30,10.2,30],[30,10.6,43],[30,10.6,46],[30,14,60]]]}},
+};
+
+const CH=[
+ {id:'ch1',n:'第一章',s:'光纖排進 FAU',h:'V 槽不只要放得進去：要防光纖斷、要定 Z 向位置、要能混排不同光纖',i:'FAU 的精度與可靠度從基板開始。Intel 用第二台面的狹槽防止光纖彎折斷裂，台積電讓凹槽兩端寬度不同，天孚用台階定 Z 向位置，康寧用兩種槽深讓保偏光纖與單模光纖的纖芯同高；上詮則用滑軌、凹凸互扣與透鏡承靠平台，讓兩層光纖陣列和透鏡組免模具就定在焦距上；Twinstar 把槽距放寬到 √2 倍光纖外徑，讓三排光纖排成更穩的正方晶格。'},
+ {id:'ch2',n:'第二章',s:'端面光學',h:'FAU 端面：複合角研磨，以及晶圓級壓印的透鏡與稜鏡',i:'光從 FAU 端面出去前要經過研磨面、透鏡或稜鏡。天孚改研磨角度，奇景用奈米壓印在一片板子兩面做透鏡與稜鏡；上詮把透鏡、濾波片與三稜鏡做成一顆可轉 90 度的 WDM 被動元件；合聖用兩層疊出高深寬比的超穎透鏡，可做在晶片或 FAU 上；台積電兩篇在 FAU 前端做 45° 反射鏡把光轉向下；Celestial AI 在 FAU 裡做偏振分集，讓一般光纖取代保偏光纖。'},
+ {id:'ch3',n:'第三章',s:'FAU 對上晶片',h:'對位基準移出 FAU：蓋板卡晶片、玻璃適配器、晶片上的光子凸塊與壓印鏡面',i:'FAU 最後要和雷射、PD、矽光晶片或波導基板耦合。上詮兩篇是同一套方法的前後版本；康寧把對準銷從波導基板搬到適配器上；祥茂讓光纖繞開打線；Nanlitai 用厚度漸縮做光斑轉換；Teramount 在晶片表面做光子凸塊、在覆晶後的晶片背面壓印鏡面；SENKO 用衝壓鏡面讓光纖平躺對光柵耦合器；上詮用兩次全反射接側邊出光，並在 UV 膠下方加反射層縮短固化時間；合聖用兩片透鏡陣列把 FAU 的光纖間距收進更密的光柵耦合器；Mellanox 直接在晶片背面挖孔，讓光纖垂直插進去。'},
+ {id:'ch4',n:'第四章',s:'玻璃波導中介',h:'康寧的另一條路：用玻璃波導接晶片、做扇出、調模態、補熱膨脹',i:'前四篇是康寧申請，第五篇是上詮，重點不在 FAU 本體，而在 FAU 和晶片之間（或晶片和晶片之間）的玻璃波導：晶片對晶片的光子橋、轉換間距的扇出波導、降低耦合損耗的模態修改元件，以及讓連接器在工作溫度對齊的間距補償；上詮則直接在兩顆 PIC 上方長出一段像光纖的三層波導。'},
+ {id:'ch5',n:'第五章',s:'可拔可換的 FAU',h:'最密集的一章：CPO 從「黏死」轉向「可拔可換」',i:'CPO 把光引擎封在交換晶片旁，FAU 斷一根纖就可能讓整顆模組報廢，SiP 晶片還要過回焊。十七篇的共同解法是讓 FAU 可插拔、靠結構被動對位：康寧四篇從擴束、樞轉到銷釘都有，Intel 用和單模光纖一樣粗的 GRIN 透鏡做擴束，台積電把導引銷直接做進光引擎封裝，Luxtera 2013 年就在晶圓上先貼耦合器、之後才接光纖，Teramount 2019 年提出「封裝最後才插光纖」，Broadcom 用準直光把對位容差放寬到數十微米；上詮讓封裝過程完全沒有外露光纖，SENKO 把彈性平均特徵穿插在透鏡陣列之間。'},
+ {id:'ch6',n:'第六章',s:'組裝與檢測設備',h:'可拆式普及後，瓶頸移到設備：FAU 檢測、晶圓級光學探頭、夾持量測、點膠貼合、receptacle 黏著',i:'六篇都是設備或檢測方法。台積電與奇景做 FAU 的光學檢測；上詮把光纖陣列做成探頭，晶圓切割前就能測光學晶片；萬潤兩篇是夾持量測與點膠貼合設備；ADST 處理可拆式 receptacle 黏到 PIC 時的偏移。'},
+ {id:'ch7',n:'第七章',s:'接出去：MT／連接器',h:'光纖離開 FAU 之後：MT 插芯、免模具對接、VSFF 互插、外部光源',i:'光纖離開 FAU 後要經連接器接到面板或外部光源。前三篇是 MT 與擴束連接器；上詮四篇是陣列對接、一體成型接頭與防塵蓋（後兩篇是 2011–2012 年舊案）；SENKO 三篇從雙芯 MT、SN 與 MDC 互插，到外部雷射光源的先斷電後斷光；合聖讓外部雷射光源的保偏光纖逐路旋轉對位；Molex 兩篇外殼屬 H01R 電連接器，放在最後作機構對照。'},
+];
+
+const P=[
+ {ch:'ch1',dg:'intel',co:'Intel',ti:'用於光收發器產品的光纖陣列單元（FAU）的新穎設計',m:'TW I914474 B（已核准）｜申請 2022-01-19（優先權 2021-02-26）｜公告 2026-02-11',src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'光纖過了 V 形槽後，被覆段只靠軟環氧樹脂固定。組裝走線時或熱循環中，光纖在 FAU 內彎曲，應力很容易超過可靠度上限，光纖就在環氧樹脂裡斷裂，這是光子系統常見的失效模式。現行「外部支撐＋軟膠」的設計控制不了 FAU 內部的彎曲。',
+  sol:'基板做出兩段台面：靠第一端的台面刻 V 形槽定位光纖，上面壓蓋子；靠第二端的台面開狹槽，讓光纖穿過並被限制住，不能在 FAU 內彎折。V 形槽與狹槽對齊成一直線；光纖還可埋進軟環氧樹脂，樹脂錐體延伸超出基板末端，進一步吸收應力。',
+  note:'這篇解的是可靠度（光纖斷裂），不是對位精度；台面和基板可以是同一塊單片結構，不必多加零件。'},
+ {ch:'ch1',dg:'tsgroove',co:'台積電 TSMC',ti:'光學裝置及製造方法',m:'TW 202627551 A｜申請 2025-02-06（優先權 2024-12-18）｜公開 2026-07-01',src:'只有首頁摘要',inf:1,
+  pain:'摘要只寫結構，沒寫痛點。推論：凹槽兩端寬度不同，較寬的一端方便把光纖放進槽，較窄的一端做精密定位，像漏斗一樣降低排纖難度、提升良率；要讀全文確認。',
+  sol:'在光纖陣列單元基底內形成第一凹槽，凹槽靠近基底第一側的寬度（W1）與靠近第二側的寬度（W2）不同，第一根光纖放在這條凹槽內。',
+  note:'台積電連 FAU 基底的凹槽形狀都申請專利，顯示它在 CPO 光引擎（COUPE 平台）上把 FAU 細節也納入自己的設計範圍。'},
+ {ch:'ch1',dg:'tfcz',co:'蘇州天孚光通信',ti:'陣列光纖精確定位組裝裝置及精密透鏡組裝產品',m:'CN 120065430 A｜申請 2025-04-11｜公布 2025-05-30',src:'全文',inf:0,
+  pain:'單通道 100G 以上的連接，光纖端面沿光傳播方向（Z）要定到 10 µm 級，X/Y 要 1 µm 以下。現行靠顯微鏡加治具手調，耗時、良率看人；雷射切割後端面變形成「蘑菇頭」，貼不平 V 槽；量產還要買很多量測設備。',
+  sol:'V 形槽前端兩側做精密限位台階，讓最外側兩根「不通光」的定位光纖頂住台階，定出 Z 向位置；台階和 V 槽端面之間留避空區，放切割變形的端頭。透鏡陣列定位模組用 U 形槽與定位銷鎖在同一基座上，光纖陣列和透鏡陣列可一體組裝或射出成型。',
+  note:'犧牲兩根邊緣光纖，換到 Z 向被動定位，等於把「靠人調」改成「靠結構定」。'},
+ {ch:'ch1',dg:'corpm',co:'康寧 Corning',ti:'光纖陣列單元及方法（單模光纖＋保偏光纖混排）',m:'TW 202601179 A｜申請 2025-05-13（優先權 2024-05-20）｜公開 2026-01-01',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'FAU 會把單模光纖（SMF）和保偏光纖（PM）一起封裝，但基板上的 V 形槽通常大小一致。SMF 截面接近圓形，PM 截面則偏橢圓或不圓；槽一樣大時，兩種光纖的纖芯會對不齊，降低 FAU 效能。',
+  sol:'基板刻兩種深度的 V 形槽：SMF 放第一深度，PM 放第二深度，第二深度依 PM 截面的不圓程度決定，讓所有纖芯落在同一高度（組合狀態下的珊瑚色虛線）。另一實施例改用不同的 V 槽角度達到同樣效果。',
+  note:'CPO 的外部雷射光源（ELS）一般用保偏光纖把光送進光引擎，所以 SMF＋PM 混排是 CPO 常見的 FAU 規格。這是產業背景推論，專利沒寫用途。'},
+ {ch:'ch1',dg:'fstack',co:'上詮光纖',ti:'透鏡式光纖陣列堆疊結構',m:'TW 202607414 A｜申請 2024-07-31｜公開 2026-02-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'光纖陣列堆疊時，對接端與晶片端的透鏡組都要對準陣列裡每一根光纖。過去靠外部模具定位，但模具開模成本很高，每種型號結構不同又得各開一套；就算用模具組好，也無法確認透鏡是否落在正確焦距上，良率不高。',
+  sol:'基板上做兩條平行滑軌、對接端的第一透鏡承靠平台，以及晶片端的第二承靠平台。兩片光纖陣列模組其中一片上下翻轉疊在另一片上，承載板底部的凸肋卡進滑軌，兩片之間靠被動對準部的凹凸互扣；兩組透鏡底部的承靠部各自抵住平台，組裝時就落在正確焦距上，不需要外部模具。',
+  note:'和同日申請的「被動對準連接結構」（TW202607416，第七章）是同一套思路：把對位基準做進零件本身，取代每個型號各開一套模具。'},
+ {ch:'ch1',dg:'twin',co:'Twinstar',ti:'光纖陣列連接器（多排光纖排成正方晶格）',m:'US 12,436,344 B1｜申請 2025-03-21（優先權 CN 2025-02-05）｜公告 2025-10-07',src:'英文 OCR 讀全文',inf:0,
+  pain:'AI 資料中心需要被動、可插拔、能接兩組高密度光纖陣列（或光纖陣列對晶片）的光連接。多排光纖最直覺的排法是槽距約等於光纖外徑（125 µm 光纖用 127 µm 槽距），排成接近六角最密堆積；但中間那排光纖只靠上下相鄰光纖形成的「虛擬 V 槽」定位，夾角約 120°，太淺，側向固定不穩。',
+  sol:'上下兩片 V 槽板（槽角可小於 90°，例如 60°）的槽距改成約 √2·d（125 µm 光纖約 177 µm，80 µm 光纖約 113 µm）。上下兩排各躺在槽裡，中間一排錯開半個槽距，每根被上下各兩根光纖夾住，纖芯落在正方晶格（轉 45°）的節點上，虛擬 V 槽變成 90°，側向夾持更穩。端面再放一片同樣晶格的 2D 微透鏡陣列。',
+  note:'用「放寬槽距」換「多排排得更準」；文中也寫兩排光纖外徑不同時，槽距取 (d1＋d2)/√2。'},
+ {ch:'ch2',dg:'polish',co:'蘇州天孚光通信',ti:'光纖陣列研磨方法及其光纖陣列',m:'CN 120539872 A｜申請 2025-06-27｜公布 2025-08-26',src:'全文',inf:0,
+  pain:'光纖陣列的研磨面通常只有單一角度，限制了耦合效率與對位容差。',
+  sol:'底板與壓板的端面各自磨成傾斜面，而且在寬度、高度兩個方向都有傾角，形成複合角度。製程分粗磨、半精磨、精磨三段；實施例的研磨頭角度調整精度 ±0.1°，要求端面粗糙度 Ra < 0.5 µm、角度偏差 < 0.5°。',
+  note:'端面角度影響反射與耦合效率，複合角研磨讓研磨從單純工序變成光學設計的一部分。'},
+ {ch:'ch2',dg:'nil',co:'奇景光電',ti:'光纖陣列及其奈米壓印微影製程',m:'TW 202514168 A｜申請 2024-05-20（優先權 2023-09-21）｜公開 2025-04-01',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'光纖陣列（文中以分光器 PLC 模組的輸出端為例）的傳統製程有幾個限制：矽 V 形槽不透光，黏合用的 UV 光無法從槽底側照射；矽和其他材料熱膨脹係數差太多；鑽石砂輪切出的 V 槽表面粗糙；塑膠模製又受收縮率與精度限制。',
+  sol:'用奈米壓印微影在晶圓上做兩片：V 形槽板（兩端有高於槽頂的突出部）與光學元件板。光學元件板第一表面（朝光纖）壓印透鏡、第二表面壓印稜鏡，透鏡兩端有導銷，搭配槽板的突出部完成對準。可用高透光的光學級材料，表面平滑、適合量產。',
+  note:'奇景把晶圓級光學（WLO）的奈米壓印能力延伸到光纖陣列；賣點是透光材料可從底部 UV 固化，一片板子同時做出透鏡與稜鏡。'},
+ {ch:'ch2',dg:'fwdm',co:'上詮光纖',ti:'透鏡式全反射 WDM 被動元件結構',m:'TW 202627573 A｜申請 2024-12-17｜公開 2026-07-01',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'傳統 WDM 分波器用平行四邊形玻璃塊，光在濾光片與高反射膜之間呈 Z 字形水平前進，無法把光轉 90 度；輸入只有單一光束、體積大、通道數少，不能同時處理多道光束。放到矽光子封裝裡，結構太複雜，光經過太多元件也容易損耗，訊號容易受雜訊干擾。',
+  sol:'透光本體一側裝透鏡組，透鏡下方鍍全反射膜；另一側上下並列多片帶通濾波片，每片只讓一種波長通過，外面再蓋一個三稜鏡，稜鏡的垂直邊貼住本體。穿過各濾波片的光打到三稜鏡斜邊全反射，轉向從底邊分別輸出，分波和 90 度轉向在同一個元件內完成。',
+  note:'這篇是 WDM 被動元件，不是 FAU 本體；放在端面光學這章，是因為它同樣是「光離開光纖後先經過透鏡、反射面整形轉向」的元件，可接在透鏡式 FAU 後面。'},
+ {ch:'ch2',dg:'hmeta',co:'合聖科技',ti:'光學模組及形成光學模組的方法（疊層超穎透鏡）',m:'TW 202643910 A｜申請 2026-04-23（優先權 2025-04-25）｜公開 2026-11-01',src:'全文影像檔，OCR 讀至第 14 頁',inf:0,
+  pain:'矽光子電路和光纖傳輸的光束大小與分布差很多，直接耦合損耗極高。用次波長結構的超穎透鏡聚焦可以改善，深寬比越高相位調控範圍越大，但高深寬比的結構不好穩定做出來；超穎透鏡和矽光子晶片或 FAU 整合時還要次微米對準，製程公差與封裝位移都會讓光軸偏掉、良率下降。',
+  sol:'超穎原子分層做：先在第一介電層裡做出第一部位、平坦化，再沉積第二層，做出疊在上面的第二部位，兩層的投影至少部分重疊，合起來就是高深寬比的超穎原子，全部用標準薄膜沉積與微影製程。基材可以是矽光子晶片或 FAU，光從波導經反射結構轉向後進入超穎透鏡；陣列裡同時放反射型與穿透型超穎透鏡，對位時量測反射回來的光強度判斷光軸，自動化做到次微米對準，不需要顯微鏡或人工調整。',
+  note:'超穎透鏡可以做在晶片上，也可以做在 FAU 上，所以放在端面光學這章，和奇景的奈米壓印透鏡對照看。'},
+ {ch:'ch2',dg:'tsfsm',co:'台積電 TSMC',ti:'具前側鏡的光纖陣列單元',m:'US 2026/0329013 A1｜申請 2026-07-03（分割案，母案 2024-01-12）｜公開 2026-10-22',src:'英文 OCR 讀全文',inf:2,
+  pain:'光纖陣列對晶片時，需要把水平的光轉成向下，並放寬可接受的模場直徑（MFD）範圍與角度誤差，同時讓 FAU 小、能自動主動對準。（先前技術只寫 FAU 的一般用途，痛點由說明書列出的優點推回）',
+  sol:'透光支撐板上用 V 槽排光纖，前端的座體由玻璃外層與矽內層貼合而成，貼合面與支撐板垂直。矽內層的貼合面蝕刻出倒金字塔形凹槽（側壁約 45°），凹槽鍍鋁、銀或金當反射鏡：45° 側壁把光轉向下穿過支撐板，槽底則當對位反射鏡，供自動主動對準。矽的另一面鍍抗反射層。',
+  note:'說明書列的優點：蝕刻可以更深（45°、約 40 µm），能接受的 MFD 範圍變寬；不必另加透鏡；尺寸約 750 µm 玻璃加 85 µm 矽。'},
+ {ch:'ch2',dg:'tsemb',co:'台積電 TSMC',ti:'內嵌被動光學元件的整合式 FAU 結構',m:'US 12,717,096 B2｜申請 2024-01-03（臨時案 2023-12-13）｜公告 2026-08-25',src:'英文 OCR 讀全文',inf:2,
+  pain:'FAU 用光學膠黏到光子封裝上、再 UV 固化。若反射鏡直接露在元件端面，組裝時容易刮傷；光從光纖出來後光斑也需要調整。（先前技術只寫 FAU 的一般做法，痛點由實施例的說明推回）',
+  sol:'整合式 FAU 分三塊：夾光纖的 FAU（光纖底部可研磨平整以降低高度）、光導結構，以及撐住兩者的承載板。光導結構由上到下是玻璃蓋板、反射層、矽透鏡層：反射層裡的約 45° 反射鏡埋在介電層中、與光纖一對一對齊，把水平的光轉成向下；矽透鏡層的矽透鏡再把光聚焦，平均分布的矽柱用來分散應力。',
+  note:'和上一張同樣是台積電「把光轉向下」的 FAU：上一張把鏡子做在矽凹槽裡，這張把鏡子埋進介電層、下面再加一層矽透鏡。'},
+ {ch:'ch2',dg:'ccel',co:'Celestial AI',ti:'FAU 組件與使用它的 CPO（用非保偏光纖供光）',m:'WO 2025/145204 A1｜國際申請 2024-12-30（優先權 2023-12-29）｜國際公開 2025-07-03',src:'文字層，讀摘要、背景與第 4–6、16–18 圖相關段落（全文 79 頁）',inf:0,
+  pain:'PIC 多半用偏振光傳資料，所以常用保偏光纖（PMF）把外部光源送進晶片維持偏振，但保偏光纖比一般光纖貴。一般光纖不保偏，光進到 PIC 時偏振方向不固定。',
+  sol:'FAU 組件裡放偏振分集光學：一般光纖出來的光先經偏振分光鏡（PBS）或雙折射晶體拆成 s、p 兩道，反射鏡把光轉向晶片表面，其中一道經半波片把 p 轉成 s，兩道 s 光分別打進相距約 1 mm 以內的兩個光子埠。組件可拆成「可拆子組件（含 FAU）」與「固定在 PIC 上的子組件」，靠定位特徵對準，固定端還可加微調致動器。',
+  note:'這篇的重點是用便宜的一般光纖取代保偏光纖供光，偏振問題交給 FAU 裡的光學元件處理。'},
+ {ch:'ch6',dg:'tsinspect',co:'台積電 TSMC',ti:'檢查工具',m:'TW 202548213 A｜申請 2024-08-05（優先權 2024-06-14）｜公開 2025-12-16',src:'只有首頁摘要',inf:1,
+  pain:'摘要只列出檢查步驟。推論：CPO 用的 FAU 纖芯間距與出光品質若沒在組裝前確認，黏上光引擎後才發現，就可能整顆報廢。',
+  sol:'把 FAU 放進檢查設備：用高解析 CCD 拍 FAU 的細部影像，用紅外線 CCD 評估纖芯間距位置，用光束分析儀量測各光纖的出光光束品質，再用左右兩組六軸對準單元主動對準 FAU。',
+  note:'台積電把 FAU 進料檢查流程寫成專利，代表 FAU 的品質驗證會是 CPO 供應鏈的一個門檻。'},
+ {ch:'ch6',dg:'htest',co:'奇景光電',ti:'光纖陣列測試系統',m:'TW 202621067 A｜申請 2024-11-07｜公開 2026-05-16',src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'反射式 FAU 靠稜鏡把光轉向 PIC，稜鏡角度或表面一有偏差，光就打不準。現行要用光纖陣列檢查機量 V 形槽尺寸，必須先把晶圓切成單顆，或用特定設備做晶圓量測，製程複雜、成本高；90 度彎折式的 FAU 尺寸又偏大，限制應用。',
+  sol:'光源經鏡頭打出準直光，射入放在玻璃晶圓（光學基板）上的待測稜鏡：第一面入光、第二面反射、第三面出光；反射光再經可動稜鏡改變光路，打到接收器形成投影區域，投影區域偏上或偏下就代表稜鏡角度異常。可動稜鏡的位置與角度由自動化系統控制，可在同一片晶圓上逐一測多顆稜鏡；光源也能換成光纖轉接頭或斜向光源（斜向時可省掉可動稜鏡）。',
+  note:'光學基板與待測稜鏡本身就是 FAU 的一部分（厚度與長度都小於 1 mm），等於在晶圓階段做光學檢測，切割前先篩掉不良品。'},
+ {ch:'ch6',dg:'fprobe',co:'上詮光纖',ti:'光學探頭封裝結構（晶圓級光學測試）',m:'TW 202344878 A｜申請 2022-05-05｜公開 2023-11-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'晶圓級測試常靠表面耦光，但晶片要先做光柵結構，光柵耦合效率難提升，垂直耦合還要特殊結構維持光纖的水平間距與高度，成本與測試元件尺寸都變大。另一種做法是切割拋光後從端面測，成本高又費時，無法第一時間看到製程良率；人工手動耦光的測試效率也低。',
+  sol:'探頭本體厚 0.4–0.8 mm，光纖固定在光纖定位區，光先經模場轉換波導改變場型，再進入光波導；波導發射端做成帶角度的刻面，讓光全反射後向下輸出，經微透鏡進入晶圓上的光學晶片。晶圓還沒切割拋光就能逐顆測。',
+  note:'這篇是測試端的「FAU」：同樣是光纖陣列加上轉向結構，只是對象從封裝裡的 PIC 換成整片晶圓，和第六章其他檢測設備放在一起看。'},
+ {ch:'ch3',dg:'focis',co:'上詮光纖',ti:'光學元件的對準結構',m:'TW M627406 U（新型）｜申請 2022-01-12｜公告 2022-05-21',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'矽光學平台（SiOB）產品裡，矽晶片與光纖之間的光學連接成本常高於晶片或光纖本身，因為校正對準要花很多時間。',
+  sol:'蓋板一面有並排的 U 型或 V 型導槽，裸纖段先放進導槽；蓋板兩側的第一耦合部（帶斜面的凸件或凹槽）與矽晶片上的第二耦合部互相卡合，光纖就被固定在矽晶片與蓋板之間，對準一次完成。蓋板可延伸一片薄片基板固定併纖段，導槽上也可加透鏡、稜鏡或反射鏡。',
+  note:'光纖位置參考的是「蓋板＋晶片」的耦合結構，不經過另外的 FAU 外框，公差鏈比較短。'},
+ {ch:'ch3',dg:'focil',co:'上詮光纖',ti:'光學元件組裝對準結構',m:'TW M636164 U（新型）｜申請 2022-09-14｜公告 2023-01-04',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'上詮前一版設計（M627406）把對準用的耦合結構做在矽晶片上，晶片面積必須變大，而這類矽晶片的材料成本相對高。',
+  sol:'把對準結構移出晶片：蓋板安裝面有導槽（放裸纖）、階梯狀安裝槽（放長條鏡片）與第一耦合槽；晶片固定在載板上，載板有第二耦合槽。蓋板對合載板時，靠 V 或 U 型耦合槽裡的圓柱定位柱（或帶斜面的凸件／凹槽）互相定位，光纖與鏡片固定在兩者之間，光經鏡片投射到晶片的訊號接收面。鏡片的導柱插進對位槽，嵌面貼住安裝槽的對準平面。',
+  note:'和 M627406 一起看：同一套「蓋板＋耦合部」被動對位，從做在晶片上改成做在載板上，晶片可以縮小、降成本。'},
+ {ch:'ch3',dg:'corct',co:'康寧 Corning',ti:'具有高對比度基準結構之光纖陣列單元適配器',m:'TW 202615917 A｜申請 2025-05-23（優先權 2024-05-28）｜公開 2026-04-16',src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'FAU 光纖要和波導基板上的整合波導對到約 ±1 µm，主動對準（通光調功率）耗時耗資源。被動對準常見做法是把對準銷直接做進波導基板，但這會限制波導基板的設計（例如要夠厚才撐得住銷），銷與基板材料的熱膨脹差異還會造成應力。',
+  sol:'另做一片 FAU 適配器：玻璃基板先鍍不透明層，再切出穿過不透明層、進入玻璃的高精度 V 形槽。切掉不透明層的位置變成清楚的透明條紋，取放機台的機器視覺能輕易辨識，並對齊波導基板上的基準標記。V 形槽裡放對準銷與間隔銷，適配器貼上波導基板後，FAU 插上對準銷，光纖就對準波導。',
+  note:'把對準銷從波導基板搬到一片可大量切割的玻璃適配器上，波導基板（例如玻璃中介層）的設計不用再遷就對準結構。'},
+ {ch:'ch3',dg:'pwi',co:'祥茂光電',ti:'光纖與光通訊組件在空間上相隔的光模組及光耦合架構',m:'TW 202540715 A｜申請 2024-04-01｜公開 2025-10-16',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'光模組裡，雷射／PD 等光通訊單元旁有打線連到電子元件；光纖陣列若直接貼近耦合，可能碰到光通訊單元，或把金屬線壓斷、壓彎。',
+  sol:'改用彎折光纖陣列：光纖水平進來後彎向下對準光通訊單元，但位置被抬高，和光通訊單元、金屬線都保持空間間隔。另一實施例中，彎折光纖陣列可跨過第一個光通訊組件，耦合到後面的第二個。',
+  note:'背景列出的規格從 400G QSFP-DD、1.6T OSFP 一路到 3.2T CPO，可見這種彎折光纖耦合是瞄準高速可插拔模組與 CPO。'},
+ {ch:'ch3',dg:'tmnant',co:'Nantong Nanlitai（南通）',ti:'光波導耦合器及其製作方法（Optical Waveguide Coupler and Fabrication Method）',m:'US 2025/0224561 A1｜PCT 申請 2022-09-16（優先權 CN 2022-03-31）｜公開 2025-07-10',src:'全文（英文影像檔 OCR）',inf:0,
+  pain:'光纖和晶片上脊形波導的模場差很多，直接對接損耗超過 3 dB。既有做法把波導尖端做成寬度漸縮，再蓋一層較大的低折射率波導來接光纖，但製造成本高、製程容差小，不利量產。',
+  sol:'高折射率波導（矽、氮化矽、鈮酸鋰或 InP）分兩段：第二段改成「厚度」沿光路漸縮，寬度維持在一個門檻值以上；外面覆蓋氮氧化矽（SiON）低折射率波導，厚度與寬度約 2–10 µm，接近光纖模場。光纖的光先進低折射率波導，再逐漸耦合進高折射率波導。',
+  note:'申請人是南通的 Nanlitai Technology，不是 Teramount。寬度不必縮到極細，推測是為了放寬微影容差、利於量產，屬於邊緣耦合光斑轉換器的改良。'},
+ {ch:'ch3',dg:'tmwbb',co:'Teramount',ti:'寬頻表面耦合（Wideband Surface Coupling）',m:'US 2021/0165165 A1｜申請 2020-12-14（優先權 2018-04-18）｜同族：US 2025/0060535 A1（延續案）、CN 111989601 A、CN 116430521 A（分案）',src:'全文（英文 OCR＋中國同族文字層）',inf:0,
+  pain:'PIC 的矽波導是次微米尺寸，和光纖模態差很多。寬頻耦合目前多做在 PIC 邊緣，沒辦法從晶片表面接；從表面接的光柵耦合器頻寬又窄。傳統做法用低折射率波導包住輸出端，把光斑從不到 1 µm 放大到約 3–5 µm，但仍得拉到晶片邊緣。',
+  sol:'在 PIC 表面放一顆「寬頻光子凸塊（WBB）」：聚合物正錐波導接在 PIC 的倒錐波導上，把光斑進一步放大到接近單模光纖；凸塊表面的曲面鏡反射並整形光束，再由傾斜平面鏡把光導向外部光纖或光子插頭。WBB 可用灰階微影或奈米壓印製作，對位容差較寬、熱穩定。',
+  note:'這是 Teramount 整套方案的基礎元件：晶片上做 WBB，外面接光子插頭；後面三篇 Teramount 都建立在這顆「光子凸塊」上。'},
+ {ch:'ch3',dg:'tmback',co:'Teramount',ti:'背面光學連接器：單模光纖耦合到矽光晶片（Backside Optical Connector）',m:'US 2023/0194804 A1｜申請 2021-12-22｜公開 2023-06-22',src:'全文（英文影像檔 OCR）',inf:0,
+  pain:'矽光晶片和 ASIC 一樣常用覆晶接到基板或中介層，翻過去之後耦合器朝下，外面碰不到。既有做法是做「陽台」從下方接光纖、改用薄晶片加電性通孔不翻面，或用光柵耦合器從背面耦合；但光要穿過整顆較厚的晶片，損耗大，還有回反射與失真。',
+  sol:'翻面前先在晶片頂面的光學凸塊區挖空腔、鍍抗反射層，填入壓印材料，用模具壓出曲面鏡與傾斜平面鏡並硬化，再鍍金屬成鏡面；接著上微凸塊、覆晶貼到基板。光子插頭裝在晶片背面（翻面後朝上的那面），光經鏡面轉向、穿過晶片與波導耦合；插頭也可以做成可拆。',
+  note:'解的是「覆晶後光進不去」的封裝問題；鏡面在晶圓階段用壓印一次做好，和奇景、康寧的晶圓級光學思路相近。'},
+ {ch:'ch3',dg:'mbk',co:'Mellanox（NVIDIA）',ti:'光纖從背面接到矽光子晶片',m:'CN 114966962 A｜申請 2022-02-17（優先權 2021-02-26 US）｜公開 2022-08-30',src:'中國公開本文字層，讀全文',inf:0,
+  pain:'傳統用 V 槽邊緣耦合，光纖尾纖從晶片邊緣伸出去，再接到光源或輸出端；尾纖容易損壞，一壞整顆 SiP 晶片和連接的光學元件都要換，而且只能從晶片邊緣接光。',
+  sol:'光子積體電路做在晶片正面，從晶片背面蝕刻（雷射鑽孔、濕蝕刻或 DRIE）空腔，空腔對準正面的光柵或反射鏡。光纖垂直插進空腔固定，空腔截面形狀本身就是對準導引；晶片可正面朝下覆晶。光纖先固定在第一光纖塊，再和可拆的第二光纖塊對接，光源或收光端變成可插拔，而且晶片上任何位置都能接光，不限邊緣。',
+  note:'申請人是 NVIDIA 旗下的邁絡思（Mellanox）。和上方 Teramount 的背面耦合可以對照：Teramount 在覆晶晶片背面壓印鏡面，這篇直接在背面挖孔讓光纖插進去。'},
+ {ch:'ch3',dg:'sstamp',co:'SENKO 扇港',ti:'光纖對光柵耦合器的光學連接',m:'US 12,422,629 B2｜申請 2021-03-16（延續案，最早優先權 2012-03-05）｜公告 2025-09-23',src:'英文 OCR 讀全文',inf:0,
+  pain:'用光柵耦合器時，光纖通常垂直對接晶片表面，靠石英 FAU 固定；但石英 FAU 公差通常大於 1 µm，對單模應用不理想，又多半要用 CNC 研磨，量產也不太能降本；石英陣列加上光纖的彎曲半徑，會讓封裝變高。而且多數光柵耦合器是配斜角研磨光纖設計的，還得另外準備特定斜角的端面。',
+  sol:'在光纖前方放一面鏡子把光轉向，光纖就能以小角度甚至平行晶片表面的方式平躺、貼近 PIC。鏡面還把平面研磨光纖射出的光整形成接近斜角研磨光纖的模場，直接配合現有光柵耦合器的設計角度。鏡面和光纖定位槽由精密衝壓在同一個金屬件上一次成形。',
+  note:'美國能源部資助的研究成果；說明書裡的原受讓人是 nanoPrecision Products，這份公告本的申請人是 SENKO。家族從 2012 年一路延續到 2025 年才公告。'},
+ {ch:'ch3',dg:'frelfa',co:'上詮光纖',ti:'光耦合裝置',m:'TW 202443217 A｜申請 2023-04-17｜公開 2024-11-01',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'波導出光面在晶片側邊時，旁邊常有其他元件擋在光路上，FAU 無法直接放在波導正前方。改用光柵耦合器雖然能放在晶片任何位置、對錯位容忍度也較高，但繞射造成的耦合效率普遍比邊緣耦合低；若在晶片表面鍍金屬反射層改善效率，又得把晶片減薄，製程更複雜、成本更高。',
+  sol:'晶片旁的中介層上併排一個光波導元件：側邊出來的光水平進入後，被內部反射面全反射，改成向上輸出平行光。上方的光纖陣列連接器（上詮自家可耐回焊的 ReLFACon）裡有一塊光波導透鏡，一端是斜反射面、一端對準光纖，再把向上的光轉回水平耦合進光纖。',
+  note:'等於用兩次全反射，把「邊緣耦合的高效率」和「光柵耦合可放任意位置」兩個優點湊在一起。'},
+ {ch:'ch3',dg:'fuv',co:'上詮光纖',ti:'半導體結構（UV 膠下方加金屬反射層）',m:'TW 202441818 A｜申請 2023-04-07｜公開 2024-10-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'FAU 最後要用 UV 膠黏到矽基板或 PIC 上，光固化時間通常縮不短，照射不足就黏不牢、產生不良品，這一步卡住每小時產量（UPH）。',
+  sol:'在要黏 FAU 的基板表面先做一層金屬反射層當鏡面，UV 膠塗在反射層上，再放上透光的 FAU。UV 光穿過 FAU 照到膠層後，被底下的反射層打回膠層再照一次，膠吸收的光變多，固化時間縮短。',
+  note:'IPC 是 H01L33（發光元件），請求項寫的是一般「元件」，但實施例就是 FAU；屬於製程效率改良，和光學設計無關。'},
+ {ch:'ch3',dg:'h2lens',co:'合聖科技',ti:'多通道光纖傳輸界面（雙透鏡陣列做間距匹配）',m:'TW 202623220 A｜申請 2025-11-20（優先權 2024-11-22）｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 14 頁',inf:0,
+  pain:'生成式 AI 讓處理器需要大量光訊號傳輸，傳統光收發器做電光轉換的功耗可高達 25 pJ/bit，CPO 要同時提供大量光通道又降功耗。PIC 製程進步後，光柵耦合器的間距越縮越小，和 FAU 光纖間距的規格對不上。',
+  sol:'FAU 收發端面朝下對著 PIC 的光柵耦合器陣列，中間放兩片相對的透鏡陣列：第一片接在 FAU 端面，第二片做進 PIC，兩片相隔不到 1,000 µm，負責準直與對位。光纖間距與耦合器間距相同時，兩片透鏡的相位中心分別對齊纖芯與耦合器；不同時，間距由大到小排列（光纖＞第一片≧第二片＞耦合器），一路把光收進較小的間距。透鏡可以是超穎透鏡、微透鏡、繞射或電漿元件，其中一片可做成可插拔。',
+  note:'等於用兩片透鏡做「間距轉換」，讓同一種 FAU 能接上耦合器越縮越密的新一代 PIC。'},
+ {ch:'ch3',dg:'hto',co:'合聖科技',ti:'光學收發模組（TO-CAN 內的單纖雙向 PIC）',m:'TW 202605432 A｜申請 2025-06-26（優先權 2024-07-12）｜公開 2026-02-01',src:'全文影像檔，OCR 讀至第 14 頁',inf:2,
+  pain:'傳統 EIC 的資料傳輸頻寬有限，業界想把光學元件整合進電路，做電光轉換來提高頻寬。（先前技術只寫這段，以下由結論段推回）收發分開需要多個光纖連接點，連接點越多，機械不穩定與對準誤差越大。',
+  sol:'把雷射、邊緣耦合器與光感測器都做在同一顆 PIC 上，PIC 貼在 TO header 凸台的立面，遠離平台的側面就是收發端口，直接朝向單一光纖。發出的光與收到的光波長不同，經分波多工器與偏振旋轉分束器分開，同一根光纖完成雙向傳輸，裝進 TO-CAN 封裝。',
+  note:'這是單纖、TO-CAN 的收發模組，不是 FAU；收進來是為了和合聖另外三篇對照，看它在 CPO 前的產品基礎。'},
+ {ch:'ch4',dg:'cbridge',co:'康寧 Corning',ti:'具有整合波導的玻璃基光子橋',m:'TW 202613632 A｜申請 2025-03-28（優先權 2024-03-28）｜公開 2026-04-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'目前兩顆 PIC 之間靠光纖互連：波導節距受限於光纖直徑、光纖端子占空間（PIC 之間要留最小距離），元件容差又會增加連接損耗。晶片對晶片的光互連越來越短、越來越密，光纖不好擴充；現有方案封裝複雜，電與光連接不在同一平面，製程容差很小。',
+  sol:'一片薄玻璃（實施例厚 30–200 µm）在表面內做光波導，一端貼第一顆光子電路、另一端貼第二顆，光訊號經玻璃波導在兩顆晶片間傳遞。光子電路以焊球、凸塊或銅柱接到基板，玻璃橋放在基板凹部或埋入基板，讓光學與電氣連接的製程脫鉤；不需要小節距 TSV，可用晶圓級封裝、覆晶等量產技術。',
+  note:'這篇沒有 FAU：用玻璃波導取代晶片之間的光纖，屬於「光子多晶片模組（光子 MCM）」方向，看的是 FAU 未來可能被取代的那一段。'},
+ {ch:'ch4',dg:'fbridge',co:'上詮光纖',ti:'用於晶片互連之光學中介層',m:'TW M645621 U（新型）｜申請 2023-04-19｜公告 2023-09-01',src:'全文影像檔，OCR 讀全文（11 頁）',inf:0,
+  pain:'晶片之間傳統用銅等金屬導線互連。改用光纖傳輸雖然快又省電，但光纖製程要研磨、裁切，用在晶片互連這種約毫米等級的尺寸時太小，光纖結構會被破壞。',
+  sol:'用 PIC 的半導體製程（蝕刻、成長）直接在兩顆 PIC 上方依序長出「全反射層／波導／全反射層」三層，結構就像一段光纖：上下兩層折射率較低（例如低折射率玻璃或塑膠），光在高折射率波導內以之字形全反射前進。兩端做 45° 斜反射面，第一顆 PIC 往上射出的光轉成水平，到另一端再轉向下進入第二顆 PIC。多條中介層的路徑可以互相交錯，光訊號不會互相干擾。',
+  note:'和上方康寧的玻璃基光子橋目的一樣，都是拿掉晶片之間的光纖；康寧是一片內含波導的玻璃，上詮是直接在晶片上長出一段「光纖結構」。新型專利只審形式，說明書很短。'},
+ {ch:'ch4',dg:'cfanout',co:'康寧 Corning',ti:'用於高密度光學扇出之波導以及對應系統、總成及方法',m:'TW 202609370 A｜申請 2025-07-07（優先權 2024-07-08）｜公開 2026-03-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'PIC 的埠數比光纖連接器多、間距也更小，中間要靠波導扇出轉換間距，波導就必須彎。彎曲波導的損耗比直波導大很多；想降損耗又得放大彎曲半徑，占更多面積。',
+  sol:'在基板內用離子交換做波導，彎曲區段刻意做得比兩端寬；彎折改用曲率漸變的歐拉曲線或貝茲曲線，內外緣參數不同；直段與彎段之間加側向偏移或錐形過渡改善模態匹配，內緣還可加補償結構把訊號拉向內側。目標是損耗接近甚至低於直波導，面積不增加。',
+  note:'扇出波導決定一顆 PIC 能接出多少根光纖，是玻璃中介層承接部分 FAU 功能的關鍵。'},
+ {ch:'ch4',dg:'cmode',co:'康寧 Corning',ti:'具有模態修改元件之低損耗波導光纖耦合器以及對應系統、總成及方法',m:'TW 202609373 A｜申請 2025-07-08（優先權 2024-07-08）｜公開 2026-03-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'光纖與整合波導的大小、形狀和折射率分布不同，模態重疊差，介面就有損耗；波導上方的蓋板、黏膠或連接器前端造成折射率轉換，又多出散射與反射。現有解法製程複雜、要精密對準或頻寬受限；主動對準昂貴耗時，也解決不了模態不匹配。',
+  sol:'玻璃基板的波導（離子交換、雷射直寫或沉積）延伸到基板邊緣，邊緣處的波導末端上方覆蓋一層模態修改元件（例如頂部包覆材料），把波導模態調到接近光纖模態，同時減少光要經過的介面數。可與 MTP／MPO 等標準連接器相容，以被動對準搭配光纖。',
+  note:'和「高密度扇出波導」幾乎同時申請，康寧在玻璃波導端同時處理密度（扇出）與耦合損耗（模態匹配）。'},
+ {ch:'ch4',dg:'ctemp',co:'康寧 Corning',ti:'溫度補償光學總成',m:'TW 202622563 A｜申請 2025-11（優先權 2024-11-21）｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:2,
+  pain:'光纖與波導多用主動對準後永久黏死，但有些情況需要可移除的連接器（如 MT、MPO），文中要的是提升連接器與波導基板對接介面的光傳輸效率。從方程式推回：兩個組件主體熱膨脹係數不同，通道間距在室溫對齊、到工作溫度就會錯開。',
+  sol:'設計時讓第二組件的通道間距在參考溫度下刻意不同：依方程式 1，用兩者熱膨脹係數從參考溫度積分到最佳化溫度來換算間距，讓兩組通道在實際工作溫度（與參考溫度相差 20°C 以上）剛好對齊。另提供依此規則製作波導基板的方法。',
+  note:'CPO 封裝工作溫度高，連接器與玻璃波導熱膨脹不同；這篇用設計規則而不是換材料來解。拆解動畫裡波導間距會變開，示意室溫時的刻意錯位。'},
+ {ch:'ch5',dg:'huawei',co:'華為',ti:'光引擎組件、光互連系統及網路設備',m:'CN 115407464 A｜申請 2021-05-27｜公布 2022-11-29',src:'全文',inf:0,
+  pain:'以 51.2T 交換晶片、每個光引擎 6.4T 為例，一顆 FAU 要扇出 148 根光纖，一套系統 8 顆光引擎就超過 1,000 根。現行耦合座與 FAU 都用主動耦合再膠黏，效率低，而且斷一根纖整組就報廢、無法返修。',
+  sol:'耦合座固定在光引擎上，頂面有導向柱；FAU 做導向孔，插上去就完成被動耦合，再用帶彈性臂的限位件壓住。FAU 斷纖可直接拔掉換新；基板要過 260°C 回焊時，也能先拔掉 FAU，焊完再插回。',
+  note:'本批最早的可拆式 FAU（2021 年申請），痛點講得最完整，後面幾篇都在回答同一個問題。'},
+ {ch:'ch5',dg:'tmfiberless',co:'Teramount',ti:'無光纖共同封裝光學（Fiberless Co-Packaged Optics）',m:'US 2020/0278508 A1｜申請 2020-02-26（優先權 2019-02-28）｜同族：US 2023/0152538 A1、US 2025/0264675 A1（延續案，標題改為 Co-Packaged Optics）',src:'全文（英文影像檔 OCR）',inf:0,
+  pain:'共同封裝要把光纖拉到很貴的多晶片模組（MCM）上、交換晶片旁邊；既有光纖接法（邊緣對接、斜切光纖貼在晶片表面）容差差、不適合高埠數，多半要專用設備主動對準到次微米。光纖若在封裝階段就接上，也和標準晶片封裝流程與設備不相容。',
+  sol:'在 PIC（含雷射源）上用覆晶機貼一顆「無光纖的光學耦合器」，靠晶圓級的自對準光學（PIC 端的曲面鏡、偏折器、聚合物錐形波導）被動對準、容差大；耦合器一端有一對平行圓柱棒當機械對準器。光纖陣列連接器在封裝最後一步才插上，光纖和 MCM 封裝完全分開。',
+  note:'「封裝最後才插光纖」的想法和華為、台積電的可拆 FAU 一致，但 Teramount 在 2019 年就取得優先權，是本批最早的一批。'},
+ {ch:'ch5',dg:'tmdetach',co:'Teramount',ti:'共同封裝光學用的可拆式連接器（Detachable Connector for CPO）',m:'US 12,379,555 B2（已核准）｜申請 2021-10-27｜公告 2025-08-05',src:'全文（英文影像檔 OCR）',inf:0,
+  pain:'光纖與 PIC 錯位 1–2 µm 就會損失約 3 dB，既有接法都要昂貴設備或人工精密主動對準。光纖直接黏在 SiP 晶片上，就得跟著過 240–260°C 回焊，可能傷到光纖玻璃，良率低，而且是永久接合、無法維修。可拆式連接器以前只有多模光纖做得到，單模光纖容差太小。',
+  sol:'收容器先永久裝在 PIC 上方，PIC 上的光子凸塊帶精細對準特徵。可拆光子插頭由插頭晶粒與透光間隔片組成，光纖夾在兩者之間。回焊等製程完成後才把插頭插入收容器並固定，需要時可以拔下更換。',
+  note:'「收容器＋插頭」的分工和 ADST 要解決的 receptacle 黏著是同一種架構。'},
+ {ch:'ch5',dg:'luxt',co:'Luxtera',ti:'矽光子元件的光耦合器（晶圓級貼耦合器、之後再接光纖）',m:'US 11,275,225 B2｜申請 2020-02-18（延續案，最早臨時案 2013-08-02）｜公告 2022-03-15',src:'英文 OCR 讀全文',inf:2,
+  pain:'光纖若先以尾纖形式黏在晶粒上，就不能在晶圓階段一次處理，週期時間長；要做低剖面封裝，又得讓光在平行晶片的光纖與垂直晶片的光柵之間轉約 90°。（先前技術只談銅線換光通訊，痛點由說明書的優點推回）',
+  sol:'先在晶圓上、切割之前，把晶粒耦合器（透鏡或光纖短柱陣列，附對位柱）貼在每顆晶粒的光柵耦合器陣列上方，再切成單顆。光耦合元件是一體成型的透明件，內有稜鏡反射面與透鏡陣列；剝皮光纖插進導孔、頂到止擋就定位，再靠對位孔套上晶粒耦合器的對位柱。另一種做法是把多芯光纖彎約 90° 埋在塑膠裡。',
+  note:'最早臨時案是 2013 年，是本頁可拆式 FAU 思路裡最早的一篇；Luxtera 是矽光子先驅，2019 年被思科（Cisco）收購。'},
+ {ch:'ch5',dg:'bcoll',co:'Broadcom 博通',ti:'以準直光邊緣耦合的矽光子連接器',m:'US 2023/0251428 A1｜申請 2022-04-28（臨時案 2022-02-04）｜公開 2023-08-10',src:'英文 OCR 讀全文',inf:0,
+  pain:'目前多半主動對準光纖塊再用膠固定（pigtail）：尾纖難管理，一根受損整組可能報廢；CPO 交換器晶片要用 BGA 焊到 PCB 或基板，回焊高溫會傷光纖被覆。FAU 小、透明、易碎又難拿取定位，一般還要次微米對準。',
+  sol:'在 PIC 邊緣貼一個擱架，上面裝介面透鏡，把波導出光變成準直光；可拆的連接器（FAU）有對應的連接器透鏡，兩支銷落在擱架兩側的 V 槽（pin-in-groove）就被動對準。準直光讓容差放寬到 X／Y 約 5–20 µm、Z 約 50–100 µm；擱架的槽深與膠厚控制 Y 方向，V 槽角度控制 X 方向。實施例為 127 µm 間距、每個連接器最多 40 根光纖。',
+  note:'光纖不跟著 PIC 過回焊，PIC 可以直接焊在 CPO 封裝上、不用插座；連接器之後再插上。'},
+ {ch:'ch5',dg:'ceb',co:'康寧 Corning',ti:'用於共同封裝的光學元件的光學連接器和插座',m:'TW 202526400 A｜申請 2024-11-01（優先權 2023-11-02）｜公開 2025-07-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'單模光纖模場直徑約 10 µm，矽波導模態小於 1 µm，直接耦合損耗很高。光柵耦合頻寬有限、不利分波多工（WDM），光纖還得垂直於晶片；邊緣耦合若把光纖直接黏在晶片上就是永久接合，連接器無法再配對到其他矽光元件。',
+  sol:'採擴束耦合：PIC 上貼一組 PIC 微透鏡陣列，FAU（有放光纖的槽）上貼另一組 FAU 微透鏡陣列，兩組相隔一段距離、不接觸，並用至少一個對準特徵控制兩者的角度對準。插座能承受回焊高溫、先隨 PIC 過回焊，連接器之後再插上，可重複配對到不同的矽光元件。',
+  note:'本批康寧最早的一篇（優先權 2023-11），把「可回焊插座＋擴束連接器」定為 CPO 的可拆方案。'},
+ {ch:'ch5',dg:'intelgrin',co:'Intel',ti:'GRIN 透鏡擴束耦合器，用於可拆式 FAU（Graded Index Lens Expanded Beam Coupler for Detachable FAU）',m:'US 2025/0362456 A1｜申請 2024-05-23｜公開 2025-11-27',src:'全文（英文影像檔 OCR）',inf:0,
+  pain:'常見的擴束做法用凸面微透鏡陣列區塊，但透鏡直徑要幾百 µm 才能維持曲面品質，比單模光纖的 125 µm 大很多，介面變大、塞不進 CPO 封裝，只好放在封裝外再多接一段光纖，多一個介面、多一份損耗。另外，PIC 上光斑尺寸轉換器（SSC）一般只能把模場放大到約 3–5 µm，和單模光纖約 9.2–10.4 µm 不匹配，多出約 1–2 dB 損耗；超材料錐形結構可做到約 9 µm，但製程成本高，還要掏空基板再回填，影響良率與可靠度。',
+  sol:'改用漸變折射率（GRIN）透鏡：直徑和單模光纖一樣（約 125 µm），長度設計為光波長週期的整數倍，第一模場直徑對應 PIC 的 SSC，另一端對應光纖模場。GRIN 透鏡做在可拆式 GRIN FAU 區塊上，沿用業界標準的 PIC V 形槽與光纖對位製程，就能做擴束、可插拔。',
+  note:'擴束換來較寬的位移容差、較不怕灰塵，又能沿用 V 形槽製程，是「擴束＋可拆」裡尺寸最小的做法之一。'},
+ {ch:'ch5',dg:'beepi',co:'元澄半導體',ti:'半導體封裝結構',m:'TW 202615915 A｜申請 2024-12-24（優先權 2024-10-08）｜公開 2026-04-16｜美國同族 US 2026/0099018 A1（公開 2026-04-09）',fam:1,src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'FAU 若和 PIC 永久固定，一旦損壞就得連整個結構一起換；同時又要在 PIC 上做到精準對位。',
+  sol:'FAU 設計成可拆式：PIC 光柵耦合器上方的介電結構表面做第一定位件（孔洞或定位柱），光纖座底面做相配的第二定位件，插上即被動對準。光纖水平進入光纖座，座內反射鏡把光轉向下，經光纖座底面與介電層的微透鏡耦合到光柵耦合器。整組放在固定基板上，由固定支架撐住的固定件（螺絲或簧片）往下壓住光纖座。壞了只換 FAU。',
+  note:'定位件做在晶片介電層，位置由晶圓製程定義；機構件只負責下壓固定，對位精度不靠它。'},
+ {ch:'ch5',dg:'tspins',co:'台積電 TSMC',ti:'帶導引銷的可拆式光纖陣列單元配接（Detachable Fiber Array Unit Fitting with Guide Pins）',m:'US 2025/0334760 A1｜申請 2025-07-07（延續 2024-05-08 申請案；臨時申請 2024-02-28）｜公開 2025-10-30',src:'全文（英文影像檔 OCR）',inf:1,
+  pain:'背景只寫高效能運算的頻寬需求快速成長，高速光 I/O 模組用得越來越多。推論：光引擎封在封裝裡，FAU 要能插拔，又要不靠主動對準就對到晶粒上的波導。',
+  sol:'封裝基板上疊光引擎（PIC＋EIC），再疊一顆含波導的元件晶粒；晶粒從插芯插座的一側伸進插座空腔，晶粒頂面的溝槽以膠固定金屬導引銷。可拆式 FAU（插芯、插芯外殼、光纖、彈簧推力件與其他限位特徵）從插座另一側插入，導引銷插進插芯的銷孔完成對位，彈簧推力件與斜面特徵再進一步限位、對準。',
+  note:'台積電把可拆式 FAU 直接寫進自家光引擎的封裝結構，發明人包括余振華；導引銷固定在晶粒上，FAU 只要對銷就好。'},
+ {ch:'ch5',dg:'fplug',co:'上詮光纖',ti:'可插拔式光學封裝結構',m:'TW 202443211 A｜申請 2023-04-20｜公開 2024-11-01',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'同時有 EIC 與 PIC 的光學封裝，一開始就有許多光纖線外露；封裝過程要在各工作站之間移動，不小心拉扯或碰撞就會讓光纖斷裂或零件損壞。PIC、FAU 連接器、插座任何一個裝歪，都要花大量時間重新校正。',
+  sol:'基板上用承載環圍住電子晶粒與光學晶粒，插座裝在承載環的缺口。光纖只存在於封裝內部：一端接 FAU 連接器耦合到光學晶粒，另一端接到插進插座的接頭。上面再蓋一片延伸到光學晶粒上方的蓋板，中央開窗放散熱片接觸電子晶粒。封裝過程沒有外露光纖，外部光纖之後再從側邊插座插拔。',
+  note:'承載環可由封閉底環加上多片固定片堆疊而成，插座就放在固定片留出的缺口。'},
+ {ch:'ch5',dg:'tfcc',co:'蘇州天孚光通信',ti:'一種光通信裝置及其製備方法',m:'CN 120294929 A｜申請 2025-06-03｜公布 2025-07-11',src:'全文',inf:0,
+  pain:'CPO 把交換晶片、光晶片與被動光學件封在一起，成本極高，光纖與透鏡的組裝精度要求極高；任何一個被動光學件失效，都可能讓整個 CPO 模組報廢。',
+  sol:'拆成上下兩層：第一安裝單元帶光纖與第一透鏡（以最外側光纖頂住定位部定位）；第二安裝單元固定在基板上、圍住光晶片，光晶片上另貼第二透鏡。兩個安裝單元以安裝柱／安裝孔可拆卸連接；高度方向依序是光晶片、第二透鏡、第一透鏡，並限定晶片加第二透鏡的高度不超過第二安裝單元（L1+L2 ≤ H），上層拔插時不會碰到下層。',
+  note:'第二透鏡留在晶片上、第一透鏡跟著光纖走，光學對位和機構插拔分開處理。'},
+ {ch:'ch5',dg:'gaoan',co:'高安天孚光電',ti:'一種高密度、高精度 FAU 連接器及其製作方法',m:'CN 121386097 A｜申請 2025-10-30｜公布 2026-01-23',src:'全文',inf:0,
+  pain:'現有光纖陣列連接多是固定式，維修要整組拆，效率極低；又依賴主動對準，流程複雜、成本高。',
+  sol:'三級定位、基準逐級傳遞。一級：固定座上硬質合金或陶瓷的錐頭銷軸，對插拔座上「半圓槽＋V 形槽」組合的銷孔。二級：插拔座空腔兩側半圓槽、FAU 基片兩側 V 形槽，以第二銷軸對位。三級：基片上以二級 V 槽為基準加工的光纖 V 槽。插拔座前端為 75–85° 斜面，有水平與垂直兩種插接模式。FAU 壞了可以整顆抽換。',
+  note:'每一級都以上一級為加工基準，降低公差累積，這是可插拔 FAU 能做到被動對準的關鍵。'},
+ {ch:'ch5',dg:'senko',co:'SENKO 扇港',ti:'可拆卸的高密度光連接器',m:'TW 202636159 A｜申請 2025-11-14（優先權 2024-11-14）｜公開 2026-09-01',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'PIC 多半要單模連接，光纖與晶片的對準公差通常小於 1 µm；PIC 的 I/O 數量持續增加，要讓高密度陣列每一根光纖都達到可接受的插入損耗更難。把連接器永久黏在 PIC 上不實際，於是有了可拆式連接器，但多次插拔後仍要維持對準效率，是另一個挑戰。',
+  sol:'光纖區塊本體支撐 2D 光纖陣列，前方是對準的 2D 微透鏡陣列做光束整形；耦合表面的光學區旁邊配置被動對準、可拆卸的耦合特徵，和插座上的互補特徵配合，且特徵對光學區的正交軸對稱分布。',
+  note:'SENKO 延續自家「被動對準＋彈性平均」的可拆連接器專利路線，往 2D 光纖＋2D 微透鏡的高密度介面推進。'},
+ {ch:'ch5',dg:'shd',co:'SENKO 扇港',ti:'高密度光學連接器（彈性平均＋小透鏡陣列）',m:'TW 202634313 A｜申請 2025-12-09（優先權 2024-12-09）｜公開 2026-08-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'CPO 這類應用需要上百甚至上千根光纖，單平面陣列不實際，FAU 與 PIC 的對準也隨光纖數增加而變難。主動對準有效但成本高、耗時，不適合大量生產；被動對準要達到次微米精度，又會受製造公差、不同材料熱膨脹不匹配與組裝角度偏移影響，反覆插拔造成的磨損還會讓重複性變差。',
+  sol:'光纖塊從背面開通道收納光纖，前表面貼一片載體；載體上的小透鏡排成第一平面陣列，多個彼此分開的彈性平均特徵排成第二平面陣列，穿插在小透鏡之間。和外部組件配合時，許多個小特徵的誤差互相平均，提高對準重複性。',
+  note:'和上方 TW202636159 是 SENKO 相隔約一個月的兩個優先權案：上一篇把對準特徵放在光學區外圍、對稱分布，這篇把彈性平均特徵直接穿插在透鏡陣列中間。'},
+ {ch:'ch5',dg:'pivot',co:'康寧 Corning',ti:'用於將光纖接入單元（FAU）固持在共同封裝光學元件的插座中的對準和固持機構',m:'TW 202534367 A｜申請 2024-10-30（優先權 2023-10-30）｜公開 2025-09-01',src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'CPO 的 SiP 晶片常用表面發光的光柵耦合器，FAU 要接近垂直地對準晶片表面，而且必須可拆、可重新插拔；但精細對準結構在插拔過程中容易被撞壞，又得同時兼顧粗對準和精細對準。',
+  sol:'基座永久黏在 PIC 上，插座（鉸接載架）透過樞轉元件與基座的樞轉孔相連：FAU 先放進插座得到粗對準，再隨插座轉下，與基座接觸完成精細對準並被固持。另一實施例在插座周圍放金屬框架，用鉸接蓋壓住 FAU，蓋子可鎖在框架上，也能打開取出 FAU。文中搭配的是帶透鏡的光柵耦合器，產生近垂直的擴束光。',
+  note:'用旋轉動作把粗對準和精細對準分成兩段，精密結構不會在插入時被刮到。'},
+ {ch:'ch5',dg:'chd',co:'康寧 Corning',ti:'用於光學裝置之高密度光纖組件',m:'TW 202605430 A｜申請 2025-04-29（優先權 2024-04-29）｜公開 2026-02-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'下一代 102.4T 交換器有 512 個 200G I/O，ASIC 封裝邊緣的密度要求約每毫米 1 Tbps，空間又被 SiP 晶片與封裝尺寸限制。除了信號光纖，還要保偏光纖（PMF）把外部雷射送進 SiP，例如每 4 根信號光纖配 1 根 PMF，更擠。SiP 晶粒要和 ASIC 一起過回焊，不能永久黏光纖；文中直說目前沒有同時滿足密度與可拆的現成方案。',
+  sol:'含波導的玻璃橋與 SiP 晶片永久接合，當作介面；可拆的連接器組件在同一片基板表面上排兩種直徑的光纖：第一直徑的信號光纖，與第二直徑的另一組光纖（例如 PMF），一起接到玻璃橋傳輸資料。',
+  note:'102.4T 世代的設計約束（每毫米 1 Tbps、PMF 配比）寫得很具體，可以拿來估算每顆 SiP 需要的光纖數。'},
+ {ch:'ch5',dg:'cpins',co:'康寧 Corning',ti:'光學連接系統及方法',m:'TW 202622566 A｜申請 2025-11-17（優先權 2024-11-21）｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 9 頁',inf:0,
+  pain:'CPO 把光收發器直接整合進 ASIC 封裝，省掉 ASIC 與光模組之間高速電介面的功耗；資料速率越高，電 I/O 功耗越大，舊做法長期不可持續。業界需要高頻寬、低功耗，而且可拆卸、能擴展到各種應用的光連接方案。',
+  sol:'FAU 總成由 FAU 基座、光纖與蓋組成：基座刻有接腳接納凹槽，蓋附在基座上、延伸蓋住這些凹槽。複數根接腳夾在基座與蓋之間的凹槽裡，FAU 總成透過接腳可移除地接到波導晶片，光纖與波導對準；另有一個鎖，把接腳與 FAU 固定在接合位置。',
+  note:'和康寧「溫度補償光學總成」同期提出（優先權都是 2024-11-21），一篇管機構、一篇管熱膨脹。'},
+ {ch:'ch6',dg:'wrhold',co:'萬潤科技',ti:'保持機構',m:'TW 202627581 A｜申請 2025-04-02（優先權 2024-12-20）｜公開 2026-07-01',src:'只有首頁摘要',inf:1,
+  pain:'摘要只說這樣設計「利於量測」。推論：FAU 在貼合前要先量測（例如通光檢查），若夾持與量測用不同治具，就要反覆上下料；讓量測端可以接上、退開，FAU 夾著不動就能量。',
+  sol:'保持組件用保持件夾住光纖陣列元件；對接組件的對接件連到量測單元，可以和保持件相對移動，選擇性地與光纖陣列元件對接或不對接。',
+  note:'萬潤（6187）兩篇 FAU 設備專利同一天取得優先權（2024-12-20），一篇管夾持量測、一篇管點膠貼合，可以合起來看成一條 FAU 貼合產線。'},
+ {ch:'ch6',dg:'wrcouple',co:'萬潤科技',ti:'元件耦合設備',m:'TW 202627580 A｜申請 2024-12-20｜公開 2026-07-01',src:'只有首頁摘要',inf:2,
+  pain:'摘要寫出的效果是「省下驅動膠閥移到積體電路元件的機構，並確保膠材存在於光纖陣列元件與積體電路元件之間」。推回去：傳統做法要讓膠閥跑到積體電路元件上點膠，多一套移動機構，膠也不一定剛好落在兩者之間。',
+  sol:'同一機台上有第一載台（放積體電路元件）、第二載台（放光纖陣列元件）、塗膠站（第一膠閥）與元件耦合裝置。耦合裝置的保持機構夾著光纖陣列元件，依序從第二載台移到塗膠站上膠，再移到第一載台與積體電路元件耦合。膠閥不動，改成 FAU 自己去沾膠。',
+  note:'動畫的「拆解」示意保持機構把 FAU 從第二載台一路帶到第一載台；虛線是移動路徑。'},
+ {ch:'ch6',dg:'adst',co:'ADS TECH（韓）',ti:'對於 CPO 模組的光子積體電路用於可拆式光纖陣列的收容器對位裝置及方法',m:'TW 202622572 A｜申請 2025-04-02（優先權 2024-11-29）｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'可拆式設計裡，收容器（receptacle）要用環氧樹脂黏在 PIC 上，光纖陣列只靠收容器上的壓花（凹凸）結構放上去、可以分離。預對位、點膠後再重新對位時，收容器和光纖陣列之間的固定力很弱，收容器容易偏離或脫開；改用夾爪夾收容器側面，夾爪又會碰到下方的環氧樹脂，一起被固化。',
+  sol:'治具固定 PIC，夾爪夾住已裝在收容器上的光纖單元，移動模組做三軸移動；夾爪旁另設可上下移動的收容器固定單元，不用夾側面，而是持續往上拉住收容器，讓它緊貼光纖陣列直到環氧樹脂固化，同時抑制微對位時收容器的橫向與縱向移動，提高 CPO 模組良率。',
+  note:'這是設備端專利：可拆式 FAU 普及後，「把 receptacle 黏準」成為新的製程瓶頸，設備商開始卡位。'},
+ {ch:'ch7',dg:'tfcmt',co:'蘇州天孚光通信',ti:'光纖連接裝置及光纖連接方法',m:'CN 120507841 A｜申請 2025-06-27｜公布 2025-08-19',src:'全文',inf:0,
+  pain:'傳統 MT 插芯用圓形光纖孔，孔徑要比光纖大一點才插得進去，間隙讓光纖偏移；接觸面積小、膠填不均，振動或溫度變化後光纖會微移，訊號不穩。',
+  sol:'圓孔改成開放式凹槽：基體部前段第一凹槽定位裸纖、後段第二凹槽容納被覆層；在第一凹槽點膠後，把蓋板放進側部圍成的安裝腔，蓋板底面（可加定位槽）壓住裸纖，一次固化。第一連接單元有通孔讓光纖套管穿入，兩個單元都有貫穿的導引孔。',
+  note:'等於把 FAU 的「V 槽＋蓋板」工法搬進 MT 插芯，天孚把 FAU 能力延伸到連接器。'},
+ {ch:'ch7',dg:'nonc',co:'蘇州天孚光通信',ti:'具有非接觸式端面的光纖連接器及其插芯組件',m:'CN 122794592 A｜申請 2026-06-22｜公布 2026-09-22',src:'全文',inf:0,
+  pain:'MT 連接器靠彈簧把兩個插芯端面壓緊做物理接觸：反覆插拔會磨損刮傷；灰塵被壓進端面會造成永久損傷；壽命有限；接觸式對接容差很小，抗振動能力差。',
+  sol:'插芯對接端面貼上透鏡元件，把光纖出光擴束並準直；外面套控距卡扣，卡扣超出端面，兩邊對接時是卡扣互抵，透鏡之間保持固定間隙、不接觸；定位插針貫穿雙方插芯與卡扣，限制相對位移。尺寸與 MPO 相容，可直接替換。',
+  note:'本批最新的一篇（2026 年申請）。擴束、非接觸是高頻插拔、高密度外接光纖的方向。'},
+ {ch:'ch7',dg:'molexc',co:'Molex 莫仕',ti:'線纜端光纖連接器組件',m:'TW 202622570 A｜申請 2025-10-02（優先權 2024-10-09）｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 12 頁',inf:1,
+  pain:'先前技術只概述資料中心光纖互連，前 12 頁沒寫明具體痛點。從結構推回：線纜端插芯要以特定角度和互連適配器對接，在殼體內要被導正又不能亂晃，只靠平面限位很難同時控制角度與位置。',
+  sol:'線纜端殼體的接口端有上壁、下壁與兩側一對溝槽狀凹部；上壁內面兩側是第一、第二彎曲表面，另有帶彎曲表面的第一、第二插芯保險桿。插芯外表面倚靠這些彎曲面，以一個對接角度定位在殼體內；光纜的光波導穿過夾頭，終端於插芯。另一實施例在同一殼體裝兩個插芯（第三、第四保險桿），殼體外有釋放套筒。',
+  note:'外部光纖連接規格化後，連接器廠的專利重點落在機構細節。'},
+ {ch:'ch7',dg:'fpa',co:'上詮光纖',ti:'被動對準連接結構',m:'TW 202607416 A｜申請 2024-07-31｜公開 2026-02-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'兩個光纖陣列模組對接時，要靠外部模具先定位再膠合，才能讓每根光纖對準；模具開模成本非常高，每個型號結構不同又要各開一套。',
+  sol:'兩個對接器各自套住一個光纖陣列模組。第一對接器框體內有停止框部，把空間隔成兩個腔，光纖陣列模組插到抵住停止框部後膠合；兩個對接器上板各有對準部，凹凸互扣就完成對準，組裝時不必借助外部模具。模組底部的凸肋也對應框體內面的凹槽。',
+  note:'與第一章「透鏡式光纖陣列堆疊結構」同日申請，都是上詮把模具定位換成零件內建的被動對位。'},
+ {ch:'ch7',dg:'fmold',co:'上詮光纖',ti:'光纖接頭暨光纖一體成型方法（一）',m:'TW 201339673 A｜申請 2012-03-20｜公開 2013-10-01',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'常見做法是先射出成型光纖接頭（前端有凸透鏡部、後端有盲孔），再把剝掉外皮的光纖塗膠插進盲孔。光纖在孔裡沒有定位，容易歪斜，空氣也會跟著被膠包住，影響光訊號；還要等膠乾，生產效率低。',
+  sol:'把光纖直接放進接頭成型模具的公、母模之間，至少兩支定位件從模具上預留的開孔伸進模穴，夾住光纖端部對正定位；再灌入熱熔塑膠，冷卻後接頭成型，光纖同時被包覆在裡面。不用膠，也不用插孔。',
+  note:'2012 年的舊案，光纖與透鏡式接頭「一體成型」的思路，和現在透鏡式 FAU 的量產方式可以對照著看。'},
+ {ch:'ch7',dg:'smt2',co:'SENKO 扇港',ti:'雙芯 MT 套圈的連接器與適配器系統',m:'TW 201800787 A｜申請 2017-02-09（優先權 2016-06-28）｜公開 2018-01-01',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'高密度配線面板常用「一個 12 芯 MPO 扇出成 6 組雙芯連接器」的跳線。MPO 一插進收發器就同時啟用 12 芯；只要 MPO 故障或拔下來排除問題，6 組 Tx-Rx 連線會一起中斷，扇出跳線的設計、連接器尺寸與可及性也沒有為高密度面板最佳化。',
+  sol:'改用只有兩芯的微型 MT 套圈做連接器，搭配單工、雙工、四工適配器，每組 Tx-Rx 各自獨立插拔；連接器加上遠端釋放器（推拉尾套），在高密度面板上不用伸手到連接器本體就能拔出。',
+  note:'2016 年的資料中心面板連接器，和 FAU 沒有直接關係；但「縮小 MT、各通道獨立插拔」正是後來 SN-MT 這類 VSFF 連接器的方向。'},
+ {ch:'ch7',dg:'svsff',co:'SENKO 扇港',ti:'VSFF 連接器與適配器（SN 與 MDC 互插）',m:'US 2026/0186210 A1｜申請 2026-02-27（延續案，臨時案 2022-08-01）｜公開 2026-07-02',src:'英文 OCR 讀全文',inf:0,
+  pain:'次世代資料中心需要超小型（VSFF）連接器，業界主要兩大陣營是 SN／SN-MT 與 MDC／MMC。兩者外形尺寸與端面排列大致相同，但連接器和適配器彼此不相容。發明人認為若能互插，VSFF 的普及會加快。',
+  sol:'連接器殼體同時做出卡扣凹槽（給第一種適配器的卡扣臂扣住）與可按壓卡扣（扣進第二種適配器的凹槽）；適配器也反過來同時有卡扣臂與卡扣凹槽。雙卡扣設計可以和只有其中一種卡扣結構的對手件連接，支援雙芯或 MT、推拉尾套遠端釋放與極性切換。',
+  note:'SN 是 SENKO 自家規格、MDC 是 US Conec 的規格；這篇讓自家連接器能插進對手的適配器。'},
+ {ch:'ch7',dg:'fdust',co:'上詮光纖',ti:'線纜連接器之自動防塵蓋',m:'TW 201251225 A1｜申請 2011-06-03｜公開 2012-12-16',src:'全文影像檔，OCR 讀至第 8 頁',inf:0,
+  pain:'連接器的防塵蓋通常和連接器分開，使用時取下的蓋子沒地方放就容易遺失。先前有人用黏帶把防塵蓋綁在線纜上，但每次都要多一步黏回去，黏帶和蓋子會礙事，受到碰撞也容易從黏帶脫落。',
+  sol:'防塵蓋做成矩形殼體，直接滑套在連接器本體外側，可前後移動；前端擋板開口恰好讓對接部伸出，開口處裝遮擋單元。平時防塵蓋把對接部整個藏起來，往後推就露出對接部，兩側彈性扣勾與彈性元件讓它定位、回彈，蓋子不會掉。',
+  note:'2011 年的舊案，IPC 為 H01R（電連接器），講的是一般線纜連接器，與 FAU 只有間接關係。'},
+ {ch:'ch7',dg:'sels',co:'SENKO 扇港',ti:'印刷電路板的光電連接（外部雷射光源）',m:'WO 2022/174014 A3｜國際申請 2022-02-11（優先權 2021-02-12）｜國際公開 2022-08-18',src:'A3 公開本只有首頁摘要與國際檢索報告，無說明書',inf:2,
+  pain:'CPO 的雷射光源常放在模組外部（ELS），要能從外面插拔。若光路先斷、雷射還在發光，可能有雷射外洩的安全疑慮；連接器在機殼內也很難看著對準。（痛點由摘要的設計目的推回）',
+  sol:'光電連接器組件同時帶電接點與光接點，結構上讓插拔時電接點都比光接點先斷開，雷射可以在光路斷開前先關閉。連接器具備盲插特徵，部分版本完全不用互相卡扣；彈簧設計成可從側面套上線纜。',
+  note:'只有摘要可讀，示意圖中的電接點長短、插頭外形是依摘要推畫的。'},
+ {ch:'ch7',dg:'hels',co:'合聖科技',ti:'外部雷射光源（ELS）傳輸系統',m:'TW 202638106 A｜申請 2026-03-06（優先權 2025-03-14）｜公開 2026-09-16',src:'全文影像檔，OCR 讀至第 14 頁',inf:0,
+  pain:'CPO 的外部雷射光源用保偏光纖傳光，光纖光軸要對齊雷射的偏振方向。現有做法是多通道一次對接，組裝時無法逐根監看、調整每條保偏光纖的光軸；只要其中一條傳輸效率不佳，整個模組就得報廢，量產良率難提升。',
+  sol:'每一路雷射各自做成一個模組：雷射、透鏡、隔離器封在罐狀封裝裡，保偏光纖套在較大的圓形包覆件內，包覆件插進適配器的圓形內壁，可以單獨旋轉，把光軸轉到偏振消光比最佳；適配器連同光纖還能相對發射光組件平移，調到耦合最強。多個模組放在系統基板上，光纖再集中接到 MPO／MTP 或 MT 插芯，耦接矽光子晶片。',
+  note:'轉大尺寸的包覆件比直接轉細光纖容易；各模組擺放方向可不同，系統面積也能縮小。和上一張 SENKO 的 ELS 連接器一起看：一個處理插拔安全，一個處理保偏對位。'},
+ {ch:'ch7',dg:'molexs',co:'Molex 莫仕',ti:'連接器外殼（散熱窗口加大版）',m:'TW 202623113 A｜申請 2024-11-15｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 6 頁',inf:0,
+  pain:'散熱需求提高後，籠座頂部要開更大的窗口，讓水冷板等較大的散熱模組導熱部伸進殼內。窗口變大使勾扣槽往前移，彈性指部末端與勾扣末端的距離變短，安裝面板擋板（bezel）時，受壓的彈性指部末端容易和勾扣末端互相干涉。舊設計的 EMI 件還要用焊接固定。',
+  sol:'屏蔽件夾在插口邊緣：第一彈片在殼內、第二彈片在殼外，中間彎折部夾住插口邊緣。第一彈片的勾部從內往外穿過頂壁窗口後，反折貼到外壁面，末端沒入窗口和插口之間的開孔。裝上擋板後，第二彈片末端從勾部上方滑過、與勾部末端重疊，不會互相頂住。',
+  note:'IPC 為 H01R（電連接器），是可插拔模組籠座的屏蔽件；起因是散熱窗口變大，和 FAU 只有間接關係。'},
+ {ch:'ch7',dg:'molexs2',co:'Molex 莫仕',ti:'連接器外殼（細縫折片版）',m:'TW 202623123 A｜申請 2024-11-19｜公開 2026-06-01',src:'全文影像檔，OCR 讀至第 12 頁',inf:0,
+  pain:'既有屏蔽彈片用勾部扣進殼體的扣孔或安裝通孔，組裝後這些孔仍是開放的，會造成電磁干擾（EMI）；彈片末端外露，可插拔模組拔出時也可能勾扯到彈片而損壞。',
+  sol:'殼壁上開兩條沿插接方向延伸的細縫，細縫寬度對應折片厚度、把開口面積降到最小。第一彈片自由端的兩個折片部從內壁穿過細縫，再反折貼到外壁面，並可在細縫內沿插接方向滑動；殼體內壁另有凹部，第一彈片的末端緣沒入凹部，模組拔出時不會被勾到。',
+  note:'和 TW202623113 是同一組發明人的姊妹案：一篇處理散熱窗口變大後的干涉，一篇處理開孔造成的 EMI。'},
+];
+
+const NEW=new Set(['cbridge', 'cfanout', 'cmode', 'ctemp', 'ceb', 'chd', 'cpins']),NEW2=new Set(['twin','tsfsm','tsemb','ccel','mbk','luxt','bcoll']);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// hero map + nav
+const short=c=>c.replace(/光通信|光電|光纖|半導體|精密|（韓）| Corning| 莫仕| 扇港/g,'').replace('蘇州天孚','天孚').replace('高安天孚','高安天孚');
+document.getElementById('map').innerHTML=CH.map((c,i)=>{const ps=P.filter(p=>p.ch===c.id);return `<a class="st" href="#${c.id}"><span class="dot">${i+1}</span><span><h3>${esc(c.s)}</h3><span class="cnt">${ps.length} 篇</span><span class="bar"><i style="width:${ps.length/17*100}%"></i></span></span></a>`}).join('');
+document.getElementById('nav').innerHTML=CH.map((c,i)=>`<a href="#${c.id}">${i+1}｜${esc(c.s)}</a>`).join('');
+
+// cards
+let num=0;
+document.getElementById('main').innerHTML=CH.map((c,ci)=>`<section class="ch" id="${c.id}"><div class="k">${c.n}｜${esc(c.s)}</div><h2>${esc(c.h)}</h2><p class="intro">${esc(c.i)}</p>${P.filter(p=>p.ch===c.id).map((p,pi)=>{num++;p.idx=num;const n2=NEW2.has(p.dg),nw=n2;return `<article class="card${nw?' isnew':''}" id="p${num}">${n2?'<div class="stamp s2" aria-label="最新新增專利">新增<small>12/23</small></div>':''}<div class="hd"><span class="no">${ci+1}.${pi+1}</span><span class="co">${esc(p.co)}</span><h3>${esc(p.ti)}</h3></div><div class="meta"><b>${esc(p.m)}</b>｜手上資料：${esc(p.src)}</div><div class="body"><div class="viz"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(p.ti)} 結構拆解動畫" data-i="${P.indexOf(p)}"></svg><div class="ctl"><button type="button" data-a="0" aria-pressed="true">組合</button><button type="button" data-a="1" aria-pressed="false">拆解</button><button type="button" data-a="loop" aria-pressed="false">循環播放</button><input type="range" min="0" max="100" value="0" aria-label="拆解程度"></div></div><div class="txt"><h4>痛點${p.inf===1?'<span class="tag">推論</span>':p.inf===2?'<span class="tag">部分推論</span>':''}</h4><p class="pain">${esc(p.pain)}</p><h4>解法</h4><p>${esc(p.sol)}</p><div class="note">${esc(p.note)}</div></div></div></article>`}).join('')}</section>`).join('');
+
+// engine
+const ease=t=>t<.5?2*t*t:1-((-2*t+2)**2)/2;
+const ordOf=(pt,i,t)=>pt.ord===undefined?i:Array.isArray(pt.ord)?(t<.5?pt.ord[0]:pt.ord[1]):pt.ord;
+function paint(dg,t,k,ox,oy,out,lab){
+ const et=t;
+ dg.parts.map((pt,i)=>[pt,ordOf(pt,i,et)]).sort((a,b)=>a[1]-b[1]).forEach(([pt])=>{
+  const op=pt.vis==='a'?1-et*1.6:pt.vis==='e'?(et-.3)/.7:1;if(op<=.02)return;
+  const o=[];pt.g(mk(p=>proj(T(p,pt,et),k,ox,oy),k,o));
+  out.push(op<1?`<g opacity="${op.toFixed(2)}">${o.join('')}</g>`:o.join(''));
+  if(lab&&pt.lab)lab.push({t:lab.short?pt.lab.split('：')[0]:pt.lab,s:proj(T(pt.at,pt,et),k,ox,oy)})})}
+function fit(dg,W,H){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
+ const rec=p=>{const s=proj(p,1,0,0);x0=Math.min(x0,s[0]);x1=Math.max(x1,s[0]);y0=Math.min(y0,s[1]);y1=Math.max(y1,s[1]);return s};
+ [0,.5,1].forEach(t=>dg.parts.forEach(pt=>pt.g(mk(p=>rec(T(p,pt,t)),1,[]))));
+ const nar=W<700,k=Math.min((W-(nar?70:210))/(x1-x0),(H-(nar?50:70))/(y1-y0));dg.k=k;dg.ox=W/2-(x0+x1)/2*k;dg.oy=H/2-(y0+y1)/2*k+4}
+function draw(v){const W=v.W,H=v.H,dg=v.dg,et=ease(v.t),out=[],lab=[];lab.short=(v.svg.clientWidth||W)<560;
+ paint(dg,et,dg.k,dg.ox,dg.oy,out,lab);
+ const pj=p=>proj(p,dg.k,dg.ox,dg.oy).map(n=>n.toFixed(1)).join(',');
+ const bo=Math.max(0,1-et*2.4);
+ if(bo>0){if(dg.wide)out.push(dg.wide.map(b=>`<polyline class="wb" opacity="${bo}" stroke-width="${(dg.wr*2*dg.k).toFixed(1)}" points="${b.map(pj).join(' ')}"/>`).join(''));
+  if(dg.beams)out.push(dg.beams.map(b=>`<polyline class="beam" opacity="${bo}" points="${b.map(pj).join(' ')}"/>`).join(''))}
+ const lo=Math.max(0,(et-.45)/.55),fs=Math.min(26,Math.max(14,14*W/(v.svg.clientWidth||W))),gap=fs*1.45;
+ if(lo>0&&lab.length){const cx=W/2,cy=H/2;
+  const L=lab.map(l=>{let dx=l.s[0]-cx,dy=l.s[1]-cy;const m=Math.hypot(dx,dy)||1;dx/=m;dy/=m;const side=dx>=0?1:-1;const w=l.t.length*fs*1.02+6;let x=l.s[0]+dx*46+side*26,y=l.s[1]+dy*34;return{...l,side,w,x,y}});
+  for(let it=0;it<60;it++)for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++){const a=L[i],b=L[j];const ax0=a.side>0?a.x:a.x-a.w,bx0=b.side>0?b.x:b.x-b.w;if(ax0<bx0+b.w&&bx0<ax0+a.w&&Math.abs(a.y-b.y)<gap){const s=a.y<=b.y?-1:1,d=(gap-Math.abs(a.y-b.y))/2+.5;a.y+=s*d;b.y-=s*d}}
+  L.forEach(l=>{if(l.side>0)l.x=Math.min(l.x,W-4-l.w);else l.x=Math.max(l.x,4+l.w);l.y=Math.max(fs,Math.min(H-6,l.y))});
+  out.push(`<g opacity="${lo.toFixed(2)}">`+L.map(l=>`<line class="ll" x1="${l.s[0].toFixed(1)}" y1="${l.s[1].toFixed(1)}" x2="${(l.x-l.side*3).toFixed(1)}" y2="${(l.y-4).toFixed(1)}"/><circle cx="${l.s[0].toFixed(1)}" cy="${l.s[1].toFixed(1)}" r="2.6" fill="#ff6f59"/><text class="lbl" font-size="${fs.toFixed(1)}" stroke-width="${(fs*.32).toFixed(1)}" x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="${l.side>0?'start':'end'}">${esc(l.t)}</text>`).join('')+'</g>')}
+ v.svg.innerHTML=out.join('');v.rng.value=Math.round(v.t*100)}
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sizeOf=svg=>(svg.clientWidth||W)<560?[520,440]:[W,H];
+const setup=v=>{const [w,h]=sizeOf(v.svg);v.W=w;v.H=h;v.dg=DG[P[+v.svg.dataset.i].dg]();fit(v.dg,w,h);v.svg.setAttribute('viewBox',`0 0 ${w} ${h}`)};
+const V=[...document.querySelectorAll('.viz svg')].map(svg=>{const box=svg.parentElement;
+ const v={svg,t:0,to:0,loop:false,wait:0,rng:box.querySelector('input'),btn:[...box.querySelectorAll('button')]};setup(v);
+ const sync=()=>{v.btn[0].setAttribute('aria-pressed',String(!v.loop&&v.to===0));v.btn[1].setAttribute('aria-pressed',String(!v.loop&&v.to===1));v.btn[2].setAttribute('aria-pressed',String(v.loop))};
+ v.sync=sync;
+ v.btn.forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.a;if(a==='loop'){v.loop=!v.loop;if(v.loop)v.to=v.t>.5?0:1}else{v.loop=false;v.to=+a;if(reduce)v.t=v.to}v.seen=true;sync();go(v)}));
+ svg.addEventListener('click',()=>{v.loop=false;v.to=v.t>.5?0:1;if(reduce)v.t=v.to;v.seen=true;sync();go(v)});
+ v.rng.addEventListener('input',()=>{v.loop=false;v.t=v.to=v.rng.value/100;v.seen=true;sync();draw(v)});
+ draw(v);return v});
+
+const act=new Set();let last=0,raf=0;
+function go(v){act.add(v);if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}}
+function tick(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+ act.forEach(v=>{if(v.t!==v.to){const s=dt*.85;v.t=v.t<v.to?Math.min(v.to,v.t+s):Math.max(v.to,v.t-s);draw(v)}else if(v.loop){v.wait+=dt;if(v.wait>1){v.wait=0;v.to=1-v.to}}else act.delete(v)});
+ raf=act.size?requestAnimationFrame(tick):0}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=V.find(x=>x.svg===e.target);if(e.isIntersecting&&!v.seen){v.seen=true;setTimeout(()=>{if(v.to===0&&!v.loop){v.to=1;if(reduce){v.t=1;draw(v)}v.sync();go(v)}},500)}}),{threshold:.5});
+V.forEach(v=>io.observe(v.svg));
+// company filter
+const GRP=co=>/天孚/.test(co)?'天孚集團':/Nantong/.test(co)?'南通 Nanlitai':/ADS/.test(co)?'ADS TECH':co.replace(/（[^）]*）/g,'').replace(/ .*$/,'').replace('光纖','').replace('科技','').replace('光電','').replace('半導體','')||co;
+const ALIAS={'上詮':'foci 上詮光纖','康寧':'corning','SENKO':'扇港 senko','天孚集團':'tfc 天孚 高安','台積電':'tsmc','Molex':'莫仕','奇景':'himax','Intel':'英特爾','華為':'huawei','Teramount':'teramount','Broadcom':'博通 avago','Mellanox':'nvidia 輝達 邁絡思','Celestial':'celestial ai','Luxtera':'cisco 思科','ADS TECH':'adst 韓國','南通 Nanlitai':'nantong'};
+const norm=t=>String(t).toLowerCase().replace(/\s+/g,'');
+P.forEach(p=>{p.g=GRP(p.co);p.el=document.getElementById('p'+p.idx);p.el.dataset.g=p.g;p.hay=norm([p.co,p.g,ALIAS[p.g]||'',p.ti,p.m].join(' '))});
+const GS=[...new Set(P.map(p=>p.g))].map(g=>({g,n:P.filter(p=>p.g===g).length})).sort((a,b)=>b.n-a.n||a.g.localeCompare(b.g,'zh-Hant'));
+const chipsEl=document.getElementById('chips'),qEl=document.getElementById('q'),fres=document.getElementById('fres');
+chipsEl.innerHTML=`<button type="button" data-g="" aria-pressed="true">全部<small>${P.length}</small></button>`+GS.map(x=>`<button type="button" data-g="${esc(x.g)}" aria-pressed="false">${esc(x.g)}<small>${x.n}</small></button>`).join('');
+const sel=new Set();
+const main=document.getElementById('main');const empty=document.createElement('p');empty.className='fempty';empty.hidden=true;empty.textContent='找不到符合的專利，換個關鍵字或清除篩選試試。';main.appendChild(empty);
+function applyF(push){const q=norm(qEl.value);let n=0;
+ P.forEach(p=>{const ok=(!sel.size||sel.has(p.g))&&(!q||p.hay.includes(q));p.el.classList.toggle('off',!ok);if(ok)n++});
+ CH.forEach(c=>{const k=P.some(p=>p.ch===c.id&&!p.el.classList.contains('off'));document.getElementById(c.id).classList.toggle('off',!k);const a=document.querySelector(`#nav a[href="#${c.id}"]`);if(a)a.classList.toggle('off',!k)});
+ chipsEl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g?sel.has(b.dataset.g):!sel.size));
+ const on=sel.size||q;empty.hidden=n>0;
+ fres.innerHTML=on?`顯示 <b>${n}</b> / ${P.length} 篇 <button type="button" id="fclr">清除篩選</button>`:`共 <b>${P.length}</b> 篇，可複選公司`;
+ if(on){const c=document.getElementById('fclr');c.onclick=()=>{sel.clear();qEl.value='';applyF(true)}}
+ if(push){const u=new URL(location.href);sel.size?u.searchParams.set('co',[...sel].join(',')):u.searchParams.delete('co');qEl.value.trim()?u.searchParams.set('q',qEl.value.trim()):u.searchParams.delete('q');u.hash='';try{history.replaceState(null,'',u)}catch(e){}}}
+chipsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const g=b.dataset.g;if(!g)sel.clear();else sel.has(g)?sel.delete(g):sel.add(g);applyF(true)});
+let qt;qEl.addEventListener('input',()=>{clearTimeout(qt);qt=setTimeout(()=>applyF(true),120)});
+qEl.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();const f=P.find(p=>!p.el.classList.contains('off'));if(f)f.el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+try{const sp=new URL(location.href).searchParams;(sp.get('co')||'').split(',').filter(g=>GS.some(x=>x.g===g)).forEach(g=>sel.add(g));qEl.value=sp.get('q')||''}catch(e){}
+applyF(false);
+const tb=document.getElementById('totop'),nv=document.getElementById('map');addEventListener('scroll',()=>tb.classList.toggle('on',scrollY>900),{passive:true});tb.addEventListener('click',()=>nv.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}));
+const ro=new ResizeObserver(es=>es.forEach(e=>{const v=V.find(x=>x.svg===e.target);if(!v)return;const [w]=sizeOf(v.svg);if(w!==v.W){setup(v);draw(v)}else if(v.t>.4)draw(v)}));V.forEach(v=>ro.observe(v.svg));
+}
+</script>
+</body>
+</html>
